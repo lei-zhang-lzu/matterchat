@@ -196,7 +196,8 @@ PROPERTY_SPECS: tuple[PropertySpec, ...] = (
     PropertySpec(
         key="direct_bandgap",
         prompt_en="Does the material have direct or indirect bandgap?",
-        zh_keywords=("直接带隙", "间接带隙"),
+        zh_keywords=("直接带隙", "间接带隙", "direct bandgap", "indirect bandgap",
+                     "direct band gap", "indirect band gap"),
         pkl_field="direct_bandgap",
         kind="boolean",
         bool_true_en="The material has a direct bandgap.",
@@ -226,9 +227,18 @@ def get_property_spec(key: str) -> PropertySpec | None:
 
 def zh_to_en_prompt(text: str) -> tuple[str, bool]:
     t = text.strip()
+    folded = t.casefold()
+    # Prefer a specific phrase over its substring (直接带隙 vs 带隙),
+    # keeping registration priority for unrelated properties.
+    best_keyword = ""
+    best = None
     for spec in PROPERTY_SPECS:
-        if any(kw in t for kw in spec.zh_keywords):
-            return spec.prompt_en, True
+        for keyword in spec.zh_keywords:
+            key = keyword.casefold()
+            if best_keyword != key and best_keyword in key and key in folded:
+                best_keyword, best = key, spec
+    if best is not None:
+        return best.prompt_en, True
     if __import__("re").search(r"[\u4e00-\u9fff]", t):
         return t, False
     return t, True
