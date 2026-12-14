@@ -1,0 +1,75 @@
+# 风格示范（3 篇已按 GUIDELINES 标完）。标 annotate_50.txt 时对照这里，不要照抄 RAKE #hint。
+
+================================================================================
+
+W2984471195
+
+Laser cladding was applied to fabricate FeCoCrNiAlx high-entropy alloy coatings.
+Scanning electron microscopy, optical microscopy, and XRD analysis were used to
+investigate the evolution of phases and microstructures in the coatings. The
+addition of Al could promote the formation of BCC solid solutions. The
+solidification pattern of the coatings changed from columnar to equiaxed
+crystals. Furthermore, characterization of the oxidation films (using XRD, SEM,
+and EDS) after high-temperature oxidation test indicates that Al element could
+lead to the formation of a dense oxide layer on the surface of the coatings.
+This layer significantly improved the resistance of the coatings to high-
+temperature oxidation.
+
+§
+laser cladding
+high entropy alloy coating
+scanning electron microscopy
+optical microscopy
+xrd analysis
+phase evolution
+microstructure evolution
+bcc solid solution
+columnar crystal
+equiaxed crystal
+solidification pattern
+oxidation film
+high temperature oxidation
+dense oxide layer
+oxidation resistance
+§
+
+================================================================================
+
+W3021828225
+
+Abstract Spark plasma sintering was used to prepare in-situ synthesized TiC
+reinforced Al0.2Co1.5CrFeNi1.5Ti0.5 high entropy alloy matrix composites with
+adding Ti and C elements by the molar ratio of 1:1. Face-centered cubic (FCC)
+solid solution and in-situ synthesized TiC were the main components of the
+composite. The content of nanocrystals which induced by grain boundary pinning
+effect of TiC increased with increasing of Ti and C content. The micro Vickers
+hardness increased from 410 HV0.3 to 850 HV0.3 and the yield strength increased
+from 1080 MPa to 2164 MPa when the C content increase to the molar ratio of 2.0.
+Interstitial solution strengthening, dispersion strengthening, grain-boundary
+strengthening and fine grain strengthening were the main strengthening
+mechanisms for the in-situ TiC enhanced Al0.2Co1.5CrFeNi1.5Ti0.5 high entropy
+alloy matrix composites. The wear resistance of Al0.2Co1.5CrFeNi1.5Ti2.5C2.0
+composite was about 40 times higher than that of Al0.2Co1.5CrFeNi1.5Ti0.5 high
+entropy alloy. The reinforcing effect of TiC and the protective effect of TiO2
+oxide glaze layer which formed by the in-situ tribo-chemical reaction during the
+friction process were the main reasons for the improvement of wear resistance.
+
+§
+spark plasma sintering
+in situ synthesized tic
+high entropy alloy matrix composite
+fcc solid solution
+grain boundary pinning
+nanocrystal
+micro vickers hardness
+yield strength
+interstitial solution strengthening
+dispersion strengthening
+grain boundary strengthening
+fine grain strengthening
+wear resistance
+oxide glaze layer
+tribo chemical reaction
+§
+
+================================================================================

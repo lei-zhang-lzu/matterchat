@@ -1,0 +1,31 @@
+{
+  "n": 50,
+  "seed": 42,
+  "works": "F:\\cursor_project\\cursor_project\\materials_concepts\\data\\table\\high-entropy.works.csv",
+  "years": {
+    "1989": 1,
+    "1991": 1,
+    "1996": 2,
+    "2005": 1,
+    "2006": 1,
+    "2008": 1,
+    "2009": 1,
+    "2011": 2,
+    "2012": 1,
+    "2013": 1,
+    "2014": 1,
+    "2015": 2,
+    "2017": 3,
+    "2018": 3,
+    "2019": 4,
+    "2020": 4,
+    "2021": 4,
+    "2022": 4,
+    "2023": 1,
+    "2024": 5,
+    "2025": 1,
+    "2026": 6
+  },
+  "annotate_txt": "F:\\cursor_project\\cursor_project\\materials_concepts\\data\\llama_he\\annotate_50.txt",
+  "sample_csv": "F:\\cursor_project\\cursor_project\\materials_concepts\\data\\llama_he\\sample_50.csv"
+}

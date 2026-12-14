@@ -1,0 +1,2474 @@
+W2984471195
+
+Laser cladding was applied to fabricate FeCoCrNiAlx high-entropy alloy coatings.
+Scanning electron microscopy, optical microscopy, and XRD analysis were used to
+investigate the evolution of phases and microstructures in the coatings. The
+addition of Al could promote the formation of BCC solid solutions. The
+solidification pattern of the coatings changed from columnar to equiaxed
+crystals. Furthermore, characterization of the oxidation films (using XRD, SEM,
+and EDS) after high-temperature oxidation test indicates that Al element could
+lead to the formation of a dense oxide layer on the surface of the coatings.
+This layer significantly improved the resistance of the coatings to high-
+temperature oxidation.
+
+§
+laser cladding
+fecocrnialx high entropy alloy coating
+scanning electron microscopy
+optical microscopy
+xrd analysis
+phase evolution
+microstructure
+al addition
+bcc solid solution
+solidification pattern
+columnar crystal
+equiaxed crystal
+oxidation film
+sem
+eds
+high temperature oxidation test
+al element
+dense oxide layer
+high temperature oxidation resistance
+§
+
+================================================================================
+
+WOS:001675688100017
+
+Microwave dielectric ceramics are critical components in wireless
+communications. However, it is still a challenge to develop microwave dielectric
+ceramics with reduced sintering temperatures, high thermal stabilities and good
+dielectric properties at the same time. Herein, the entropy value, which is able
+to modulate the grain boundary energy and adjust the inherent sintering
+temperature, is engineered to develop high-performance microwave dielectric
+ceramics with low sintering temperatures. The structure-property relationships
+of AWO4 ceramics, including (NaCaBi)1/3/WO4, (NaCaSrBi)1/4/WO4,
+(NaLiCaBiSm)1/5/WO4 and (NaLiCaSrBiSm)1/6/WO4 with increased entropy values are
+investigated systematically. X-ray diffraction and high-resolution TEM analyses
+confirm the formation of single-phase solid solutions with the tetragonal
+scheelite structure in AWO4 ceramics. As the number of elements in the A-site
+varies, the relative permittivities, Q x f values and TCF values shift in the
+range of 12.2-16.5, 8,000-25,000 GHz and - 32.3-31.6 ppm/degrees C,
+respectively. Simultaneously, the high-entropy samples demonstrate the lowest
+sintering temperature of 750 degrees C among the four formulations. Phillips-Van
+Vechten-Levine (PVL) complex chemical bond theory reveals that the covalency,
+lattice energy and bond energy affect the relative permittivity, Q x f value and
+TCF value, respectively. Raman spectra suggest that high entropy value leads to
+increased disorder, and infrared reflectivity spectra illustrate that the
+dielectric response is dominated by polarized optical phonons of [WO4]
+tetrahedron. It is anticipated that entropy design will facilitate the
+development of microwave dielectric ceramics in low temperature co-fired ceramic
+applications.
+
+§
+microwave dielectric ceramic
+wireless communication
+sintering temperature
+thermal stability
+dielectric property
+entropy value
+grain boundary energy
+structure property relationship
+awo4 ceramic
+entropy
+x ray diffraction
+high resolution tem
+single phase solid solution
+tetragonal scheelite structure
+a site
+relative permittivity
+q x f value
+tcf value
+high entropy sample
+phillips van vechten levine complex chemical bond theory
+covalency
+lattice energy
+bond energy
+raman spectra
+disorder
+infrared reflectivity spectra
+dielectric response
+polarized optical phonon
+[wo4] tetrahedron
+entropy design
+low temperature co-fired ceramic application
+§
+
+================================================================================
+
+W3021828225
+
+Abstract Spark plasma sintering was used to prepare in-situ synthesized TiC
+reinforced Al0.2Co1.5CrFeNi1.5Ti0.5 high entropy alloy matrix composites with
+adding Ti and C elements by the molar ratio of 1:1. Face-centered cubic (FCC)
+solid solution and in-situ synthesized TiC were the main components of the
+composite. The content of nanocrystals which induced by grain boundary pinning
+effect of TiC increased with increasing of Ti and C content. The micro Vickers
+hardness increased from 410 HV0.3 to 850 HV0.3 and the yield strength increased
+from 1080 MPa to 2164 MPa when the C content increase to the molar ratio of 2.0.
+Interstitial solution strengthening, dispersion strengthening, grain-boundary
+strengthening and fine grain strengthening were the main strengthening
+mechanisms for the in-situ TiC enhanced Al0.2Co1.5CrFeNi1.5Ti0.5 high entropy
+alloy matrix composites. The wear resistance of Al0.2Co1.5CrFeNi1.5Ti2.5C2.0
+composite was about 40 times higher than that of Al0.2Co1.5CrFeNi1.5Ti0.5 high
+entropy alloy. The reinforcing effect of TiC and the protective effect of TiO2
+oxide glaze layer which formed by the in-situ tribo-chemical reaction during the
+friction process were the main reasons for the improvement of wear resistance.
+
+§
+spark plasma sintering
+in situ synthesized tic
+al0.2co1.5crfeni1.5ti0.5 high entropy alloy matrix composite
+ti
+c
+face centered cubic solid solution
+nanocrystal
+grain boundary pinning effect
+micro vickers hardness
+yield strength
+interstitial solution strengthening
+dispersion strengthening
+grain boundary strengthening
+fine grain strengthening
+strengthening mechanism
+wear resistance
+al0.2co1.5crfeni1.5ti2.5c2.0 composite
+al0.2co1.5crfeni1.5ti0.5 high entropy alloy
+tio2 oxide glaze layer
+in situ tribo chemical reaction
+friction process
+§
+
+================================================================================
+
+W4395039093
+
+Layered transition metal oxides have attracted much attention for high-energy
+density sodium ion batteries. However, most P2-type layered oxides undergo a
+large volume change when they are charged at a deep desodiated state,
+accompanied by inevitable anisotropic stress, leading to poor structural
+stability and terrible ion transfer. In this work, a high entropy (HE) material
+with a robust structure and fast ion transportation was decorated on
+P2Na2/3Ni1/3Mn2/3O2 (NM) layered oxides. The unique characteristics of HE shells
+with similar lattice constants could effectively depress particle crack and
+exfoliation through buffering severe lattice strains, thus leading to enhanced
+cycling stability and kinetic properties of the HE-NM electrode. In situ x-ray
+diffraction analysis confirms that the volume expansion of NM could be
+prominently restrained both under thermal treatments and electrochemical after
+HE decoration. The modified cathode exhibits a volume change as low as 0.5%. The
+findings highlight the significance and superiority of the HE coating layer and
+provide insight for the rational design of high-performance sodium-ion
+batteries.
+
+§
+layered transition metal oxide
+high energy density sodium ion battery
+p2 type layered oxide
+volume change
+deep desodiated state
+anisotropic stress
+structural stability
+ion transfer
+high entropy material
+ion transportation
+p2na2/3ni1/3mn2/3o2
+nm layered oxide
+he shell
+lattice constant
+particle crack
+exfoliation
+lattice strain
+cycling stability
+kinetic property
+he nm electrode
+in situ x ray diffraction
+volume expansion
+thermal treatment
+electrochemical treatment
+he decoration
+modified cathode
+he coating layer
+sodium ion battery
+§
+
+================================================================================
+
+W2963023041
+
+Abstract AlCrFeCoNiCu high entropy alloys (HEA) composite coating with and
+without graphene oxide (GO) were electrodeposited over mild steel substrate.
+Potentiodynamic polarization and electrochemical impedance spectroscopy tests
+performed in 3.5 wt% NaCl aqueous solution showed that the corrosion resistance
+of the HEA-GO composite coatings was higher than the HEA coating without GO. The
+corrosion resistance gradually increased with increase in the GO amount in the
+coating. Detailed microstructural characterization performed using transmission
+electron microscopy technique revealed that addition of GO facilitated
+microstructural and compositional homogeneity which eliminated localized
+corrosive attack due to elemental segregation induced galvanic coupling thereby
+increasing the corrosion resistance for the HEA-GO composite coatings.
+
+§
+alcrfecocunucu high entropy alloy
+graphene oxide
+composite coating
+electrodeposition
+mild steel substrate
+potentiodynamic polarization
+electrochemical impedance spectroscopy
+nacl aqueous solution
+corrosion resistance
+microstructural characterization
+transmission electron microscopy
+microstructural homogeneity
+compositional homogeneity
+localized corrosive attack
+elemental segregation
+galvanic coupling
+§
+
+================================================================================
+
+W2169058348
+
+Mechanical devices are sought to support insufficient or paralysed striated
+muscles including the failing heart. Nickel-titanium alloys (nitinol) present
+the following two properties: (i) super-elasticity, and (ii) the potential to
+assume different crystal structures depending on temperature and/or stress.
+Starting from the martensite state nitinol is able to resume the austenite form
+(state of low potential energy and high entropy) even against an external
+resistance. This one-way shape change is deployed in self-expanding vascular
+stents. Heating induces the force generating transformation from martensite to
+the austenite state while cooling induces relaxation back to the martensite
+state. This two-way shape change oscillating between the two states may be used
+in cyclically contracting support devices of silicon-coated nitinol wires. Such
+a contractile device sutured to the right atrium has been tested in vitro in a
+bench model and in vivo in sheep. The contraction properties of natural muscles,
+specifically of the myocardium, and the tight correlation with ATP production by
+oxidative phosphorylation in the mitochondria is briefly outlined. Force
+development by the nitinol device cannot be smoothly regulated as in natural
+muscle. Its mechanical impact is forced onto the natural muscle regardless of
+the actual condition with regard to metabolism and Ca2+-homeostasis. The
+development of artificial muscle on the basis of nitinol wires is still in its
+infancy. The nitinol artificial muscle will have to prove its viability in the
+various clinical settings.
+
+§
+mechanical device
+striated muscle
+failing heart
+nickel titanium alloy
+nitinol
+super elasticity
+crystal structure
+temperature
+stress
+martensite state
+nitinol
+austenite form
+potential energy
+entropy
+external resistance
+one way shape change
+self expanding vascular stent
+heating
+force generating transformation
+martensite state
+austenite state
+cooling
+relaxation
+martensite state
+two way shape change
+cyclically contracting support device
+silicon coated nitinol wire
+contractile device
+right atrium
+in vitro
+bench model
+in vivo
+sheep
+contraction property
+natural muscle
+myocardium
+atp production
+oxidative phosphorylation
+mitochondria
+force development
+nitinol device
+mechanical impact
+metabolism
+ca2 homeostasis
+artificial muscle
+nitinol wire
+clinical setting
+§
+
+================================================================================
+
+W4200175478
+
+For diesel engines, accurate prediction of NOx (Nitrogen Oxides) emission plays
+an essential role in virtual NOx sensor development and engine design under
+situations of actual road driving. However, due to the randomness and
+uncertainty in the driving process of diesel vehicles, it is difficult to make
+predictions about NOx emissions. In order to solve this problem, this paper
+proposes differential models for noise reductions of NOx emissions in time
+series. First, according to the internal fluctuation of time series, use SSA
+(Singular Spectrum Analysis) to reduce the noises of the original time series;
+second, use ICEEMDAN (Improved Complete Ensemble Empirical Mode Decomposition
+with Adaptive Noise) to decompose the noise-reducing data into several
+relatively stable subsequences; third, use the sample entropy to calculate the
+complexity of each subsequence, and divide the sequences into high-frequency
+ones and low-frequency ones; finally, use GRU (Gated Recurrent Unit) to complete
+the prediction of high-frequency sequences and SVR (Support Vector Regression)
+for the prediction of low-frequency sequences. To obtain the final models,
+integrate the prediction results of the subsequences. Make comparisons with five
+single models, SSA single-processing models, and ICEEMDAN single-processing
+models. The experimental results show that the proposed model can predict the
+instantaneous NOx emissions of diesel engines better than the single model and
+the model processed by SSA, and the differentiated model can effectively improve
+the execution speed of the model.
+
+§
+diesel engine
+nox emission
+virtual nox sensor
+engine design
+road driving
+diesel vehicle
+time series
+singular spectrum analysis
+ssa
+improved complete ensemble empirical mode decomposition with adaptive noise
+iceemdan
+noise reducing data
+subsequence
+sample entropy
+high frequency sequence
+low frequency sequence
+gated recurrent unit
+gru
+support vector regression
+svr
+single model
+ssa single processing model
+iceemdan single processing model
+instantaneous nox emission
+execution speed
+§
+
+================================================================================
+
+W3089848897
+
+Abstract In order to improve the Ti–6Al–4V (TC4) alloy's defects of low surface
+hardness and weak high-temperature oxidation resistance, an AlTiVMoNb
+lightweight refractory high-entropy alloy (RHEA) coating was developed. The
+AlTiVMoNb coating was successfully deposited on the TC4 substrate by laser
+cladding. Scanning electron microscopy (SEM), X-ray diffraction (XRD) and
+transmission electron microscopy (TEM) analysis showed that the coating and the
+TC4 substrate are metallurgically bonded, and the coating structure is composed
+of a single BCCHEA phase, and its lattice constant aXRD = 0.31246 nm,
+aTEM = 0.31234 nm. Due to the decrease of the d value has a more significant
+hindering effect on dislocation slip, the decomposition of spinodal in the bcc
+RHEA coating, the microhardness of the coating is 885.5 HV0.2, which is 2.52
+times that of the TC4 substrate, and 1.66 times of the arc-melting alloy. The
+effect of complex mixed oxides such as Al2O3, TiO2, Al0·2Nb0·2Ti0·6O2, AlMoVO7,
+and Nb10·7V2·38O32.7 makes the coating continuously oxidized in the air at
+800 °C for 120 h, and its oxidation weight is only 10.58% of the TC4 substrate.
+
+§
+ti-6al-4v alloy
+surface hardness
+high-temperature oxidation resistance
+altivmonb lightweight refractory high-entropy alloy
+rhea coating
+tc4 substrate
+laser cladding
+scanning electron microscopy
+x-ray diffraction
+transmission electron microscopy
+metallurgical bonding
+bcc hea phase
+lattice constant
+d value
+dislocation slip
+spinodal decomposition
+microhardness
+arc-melting alloy
+mixed oxide
+al2o3
+tio2
+al0.2nb0.2ti0.6o2
+almovo7
+nb10.7v2.38o32.7
+oxidation weight
+§
+
+================================================================================
+
+WOS:000624377400001
+
+Current studies of ceramic topcoat materials for thermal barrier coatings (TBCs)
+of next generation focus mainly on ternary, quaternary, and more complex oxide
+systems. The use of high-entropy ZrO2-based ceramics doped with a mixture of
+rare-earth metal (REM) oxides for TBCs was studied, and the properties of
+thermal barrier ceramic layers deposited by EB-PVD in one process cycle were
+examined. For research, a CeO2-based REM concentrate (light concentrate (LC))
+with the following composition (wt.%) was chosen: 62.4 CeO2, 13.5 La2O3, 10.9
+Nd2O3, 3.9 Pr6O11, 0.92 Sm2O3, 1.2 Gd2O3, 0.24 Eu2O3, 2.66 ZrO2, 1.2 Al2O3, and
+1.7SiO2; the total content of other oxides was 1.38. Targets for depositing the
+thermal barrier ceramic layer were produced by the ceramic synthesis method from
+the 85 wt.% M-ZrO2-15 wt.% LC mixture. Two-layer metal/ceramic TBCs were
+deposited employing the UE-174 industrial electron-beam installation operated at
+ELTECHMACH (Vinnytsia) onto model blades manufactured by directional
+crystallization from the ZhS-26VI alloy. A rough dense glossy coating was
+produced. The coating on the blade suction side and leading edge was 85 mu m
+thick and on the blade pressure side was 70 mu m thick. The coating phase
+composition represented a mixture of FZrO2 and M-ZrO2. Dense columnar
+crystallites collected into feather-like structures were observed in the ceramic
+layer. Vertical pores that formed between the crystallites were located
+perpendicularly or at an angle to the surface. A complex Al2O3-based spinel
+layer 2-2.5 mu m thick grew between the ceramic topcoat and metallic bond coat
+layers. The ceramic layer acquired a laminar structure under the synergistic
+effect of components in the ZrO2-REM concentrate mixture in the vapor deposition
+process. The microstructural features of the coating determined the
+microhardness gradient in height. Thermal cycling experiments showed that this
+coating withstood 161 thermal cycles, which was higher than the standard YSZ
+coating did (138 thermal cycles). Previous studies showed that ZrO2
+stabilization with REM oxide concentrates was promising for the microstructural
+design of the thermal barrier ceramic layer.
+
+§
+ceramic topcoat material
+thermal barrier coating
+next generation
+ternary oxide system
+quaternary oxide system
+complex oxide system
+high entropy zro2 based ceramic
+rare earth metal oxide
+thermal barrier ceramic layer
+eb pvd
+process cycle
+ceo2 based rem concentrate
+light concentrate
+ceo2
+la2o3
+nd2o3
+pr6o11
+sm2o3
+gd2o3
+eu2o3
+zro2
+al2o3
+sio2
+ceramic synthesis method
+m zro2
+two layer metal ceramic tbc
+ue 174 industrial electron beam installation
+eltechmach
+vinnytsia
+model blade
+directional crystallization
+zhs 26vi alloy
+rough dense glossy coating
+blade suction side
+leading edge
+blade pressure side
+coating phase composition
+fzro2
+dense columnar crystallite
+feather like structure
+vertical pore
+spinel layer
+metallic bond coat layer
+laminar structure
+synergistic effect
+vapor deposition process
+microstructural feature
+microhardness gradient
+thermal cycling experiment
+thermal cycle
+ysz coating
+zro2 stabilization
+microstructural design
+§
+
+================================================================================
+
+W2808403489
+
+An equiatomic CoCrFeMnNi high-entropy alloy (HEA) thin film coating has been
+successfully developed by high-vacuum Radio Frequency (RF) magnetron sputtering.
+The deposition of a smooth and homogenous thin film with uniformly distributed
+equiaxed nanograins (grain size ~ 10 nm) was achieved through this technique.
+The thin film coating exhibits a high hardness of 6.8 ± 0.6 GPa, which is
+superior compared to its bulk counterpart owing to its nanocrystalline
+structure. Furthermore, it also shows good ductility through nanoindentation,
+which demonstrates its potential to serve as an alternative to traditional
+transition metal nitride or carbide coatings for applications in micro-
+fabrication and advanced coating technologies.
+
+§
+equiatomic cocrfemnni high-entropy alloy
+thin film coating
+high-vacuum radio frequency magnetron sputtering
+deposition
+smooth thin film
+homogenous thin film
+equiaxed nanograin
+grain size
+high hardness
+bulk counterpart
+nanocrystalline structure
+ductility
+nanoindentation
+transition metal nitride coating
+carbide coating
+micro-fabrication
+advanced coating technology
+§
+
+================================================================================
+
+W2619261393
+
+Activation energy and diffusion kinetics are important in modulating the high
+temperature oxidation behavior of metals. Recently developed multi‐principal
+element alloys, also called high entropy alloys (HEAs), are promising candidate
+material for high temperature applications. However, the activation energies and
+diffusion kinetics of HEAs have been limitedly explored. We investigate the
+diffusional activation energy for oxidation of Al0.1CoCrFeNiHEA. Compared to
+conventional steels and Ni‐based super alloys, the HEA showed a significantly
+higher diffusion activation energy. This behavior is explained based on low
+potential energy of the lattice and interstitial sites which effectively trap
+the atoms, limiting their diffusion. The atomic mean jump frequency for
+interstitial diffusion of oxygen in the HEA is four‐orders of magnitude lower
+than T22 and T91 steels and seven‐orders of magnitude lower compared to pure
+iron. Al0.1CoCrFeNiHEA showed the lowest oxidation rate compared to
+conventionally used steels, super‐alloys, and coatings.
+
+§
+activation energy
+diffusion kinetics
+high temperature oxidation
+metal
+multi principal element alloy
+high entropy alloy
+high temperature application
+diffusional activation energy
+al0.1cocrfenihea
+steel
+ni based super alloy
+potential energy
+lattice
+interstitial site
+atom
+atomic mean jump frequency
+interstitial diffusion
+oxygen
+t22 steel
+t91 steel
+pure iron
+oxidation rate
+super alloy
+coating
+§
+
+================================================================================
+
+W2052699990
+
+Abstract The energy balance of a photoinduced electron transfer reaction is
+given by the Rehm-Weller equation which combines the oxidation potential E ox
+(D) of the electron donor, the reduction potential E red (A) of the electron
+acceptor, an electrostatic correction term C and the excited state energy of the
+light-absorbing species: It is shown that if light carries a thermodynamic
+entropy the excitation energy term must be given by η E *, η being the
+efficiency of the conversion of the energy of light into chemical free energy.
+Measurements of fluorescence quenching through electron transfer at very low
+light intensities show that the Rehm-Weller equation remains valid in spite of
+its implied assumption that η = 1; it is concluded that contrary to much current
+thinking light is a form of high grade energy which can be converted in
+principle entirely into chemical free energy and electrical energy.
+
+§
+energy balance
+photoinduced electron transfer reaction
+rehm weller equation
+oxidation potential
+electron donor
+reduction potential
+electron acceptor
+electrostatic correction term
+excited state energy
+light absorbing species
+thermodynamic entropy
+excitation energy term
+efficiency
+conversion of energy of light
+chemical free energy
+fluorescence quenching
+electron transfer
+low light intensity
+high grade energy
+electrical energy
+§
+
+================================================================================
+
+WOS:001150643400001
+
+High-entropy oxides (HEOs) have been considered revolutionary electrode
+materials due to their stable crystal structure and robust lithium storage
+properties. Here, we synthesize a spinel (Mg0.2Co0.2Ni0.2Cu0.2Zn0.2)Fe2O4HEO in
+several seconds. This simple and effective method enhances the preparation
+efficiency by four orders of magnitude compared to that of the common sintering
+methods. As an anode material for Li-ion storage, to our knowledge, for the
+first time, the as-prepared HEO obtained a high reversible capacity of similar
+to 812 mA h g(-1) at 50 mA g(-1) in the first cycle and an astonishing cycling
+stability over 650 cycles at 1 A g(-1). Moreover, conversion and alloying
+reaction kinetics are identified during the lithiation and de-lithiation
+processes. Another interesting finding is that the spinel structure disappears
+after lithiation but recovers in the following de-lithiation stage, suggesting a
+homogeneous conversion reaction for the charge-discharge cycle.
+
+§
+high entropy oxide
+electrode material
+crystal structure
+lithium storage property
+spinel
+mg0.2co0.2ni0.2cu0.2zn0.2fe2o4heo
+preparation efficiency
+sintering method
+anode material
+li ion storage
+reversible capacity
+cycling stability
+conversion reaction kinetics
+alloying reaction kinetics
+lithiation
+de lithiation
+homogeneous conversion reaction
+charge discharge cycle
+§
+
+================================================================================
+
+W2052062968
+
+Background: In the dark CP12 is oxidized and regulates photosynthetic GAPDH.
+Results: The disordered C terminus of oxidized CP12 gets ordered when bound to
+GAPDH. Conclusion: Transient complexes between GAPDH and selected conformations
+of CP12 evolve into a stable binary complex in which CP12 blocks GAPDH catalytic
+sites. Significance: Disordered proteins can bind structured partners through a
+synergistic combination of conformational selection and folding-upon-binding.
+Carbon assimilation in plants is regulated by the reduction of specific protein
+disulfides by light and their re-oxidation in the dark. The redox switch CP12 is
+an intrinsically disordered protein that can form two disulfide bridges. In the
+dark oxidized CP12 forms an inactive supramolecular complex with
+glyceraldehyde-3-phosphate dehydrogenase (GAPDH) and phosphoribulokinase, two
+enzymes of the carbon assimilation cycle. Here we show that binding of CP12 to
+GAPDH, the first step of ternary complex formation, follows an integrated
+mechanism that combines conformational selection with induced folding steps.
+Initially, a CP12 conformation characterized by a circular structural motif
+including the C-terminal disulfide is selected by GAPDH. Subsequently, the
+induced folding of the flexible C-terminal tail of CP12 in the active site of
+GAPDH stabilizes the binary complex. Formation of several hydrogen bonds
+compensates the entropic cost of CP12 fixation and terminates the interaction
+mechanism that contributes to carbon assimilation control.
+
+§
+cp12
+photosynthetic gapdh
+disordered c terminus
+oxidized cp12
+gapdh
+transient complex
+stable binary complex
+catalytic site
+disordered protein
+conformational selection
+folding upon binding
+carbon assimilation
+protein disulfide
+redox switch
+intrinsically disordered protein
+disulfide bridge
+inactive supramolecular complex
+glyceraldehyde 3 phosphate dehydrogenase
+phosphoribulokinase
+carbon assimilation cycle
+ternary complex formation
+induced folding
+circular structural motif
+c terminal disulfide
+flexible c terminal tail
+active site
+hydrogen bond
+entropic cost
+cp12 fixation
+interaction mechanism
+carbon assimilation control
+§
+
+================================================================================
+
+W2102887424
+
+Mixing in: Attachment of a polymer-brush layer to the surface of nanoparticles
+makes the nanoparticles miscible with the polymer matrix. Adjusting the length
+of the attached polymer chains enables exact control of the distance between
+adjacent nanoparticles (see picture).
+
+§
+polymer brush layer
+nanoparticle surface
+nanoparticle
+polymer matrix
+polymer chain
+miscibility
+distance between adjacent nanoparticles
+§
+
+================================================================================
+
+W2321823988
+
+Thermodynamic properties of n -heptane adsorbed on the MgO(100) surface were
+investigated using high-resolution, volumetric adsorption isotherms in the
+temperature range of 205–275 K. Two distinct molecular layers were observed in
+all isotherms. The heat, differential enthalpy, differential entropy, and
+isosteric heat of adsorption were determined. Using the temperature dependence
+of the two-dimensional compressibility, two phase transitions were observed at
+246.0 ± 2.0 K and 249.3 ± 1.2 K for the first and second layers, respectively.
+The average area per n -heptane molecule adsorbed on MgO was estimated to be 99
+± 10 Å 2, suggesting that the carbon backbone is preferentially oriented
+parallel to the surface. The COMPASS force field was used to calculate the
+minimum energy configurations of an n -heptane molecule on the MgO(100) surface.
+The calculations support experimental evidence of the carbon backbone oriented
+parallel to the surface and additionally suggest a preferential alignment of the
+molecule along the ⟨11⟩ and ⟨10⟩ directions in the surface (100) plane.
+
+§
+n heptane
+mgo(100) surface
+high resolution volumetric adsorption isotherm
+molecular layer
+differential enthalpy
+differential entropy
+isosteric heat of adsorption
+two dimensional compressibility
+phase transition
+carbon backbone
+compass force field
+minimum energy configuration
+preferential alignment
+§
+
+================================================================================
+
+WOS:001779782500001
+
+Lead-free(1-x)Na0.35Bi0.35Sr0.3TiO3-xNd(Mg0.2Zn0.2Al0.2Zr0.2Hf0.2)O3
+(abbreviated as NBST-x NMZAZH) ceramics were fabricated via solid-state reaction
+to investigate the effects of high-entropy Nd (Mg0.2Zn0.2Al0.2Zr0.2Hf0.2)O3
+(NMZAZH) incorporation on their microstructure, dielectric response, and energy-
+storage properties. As revealed by the results, the incorporation of the NMZAZH
+high-entropy phase effectively disrupts the ferroelectric long-range order,
+giving rise to enhanced relaxor characteristics and the formation of polar
+nanoregions. The interplay between reinforced relaxor characteristics and
+elevated breakdown strength allows the x = 0.12 ceramic to achieve a Wrec of
+6.59 J/cm3 together with an efficiency of eta-89% under a 60 kV/ mm field.
+Moreover, this ceramic exhibits superior temperature stability, as well as good
+charge-discharge performance. Microstructural analysis reveals that the enhanced
+Eb originates from grain refinement, widened bandgap, and improved electrical
+uniformity upon NMZAZH incorporation. High-entropy engineering is established as
+a viable route to lead-free dielectrics combining high energy density with
+robust temperature stability for capacitor applications.
+
+§
+lead free ceramic
+na0.35bi0.35sr0.3tio3
+nd(mg0.2zn0.2al0.2zr0.2hf0.2)o3
+nbst x nmzazh ceramic
+solid state reaction
+high entropy oxide
+microstructure
+dielectric response
+energy storage property
+ferroelectric long range order
+relaxor characteristic
+polar nanoregion
+breakdown strength
+recoverable energy density
+energy storage efficiency
+temperature stability
+charge discharge performance
+grain refinement
+bandgap
+electrical uniformity
+high entropy engineering
+lead free dielectric
+energy density
+capacitor application
+§
+
+================================================================================
+
+W4395464738
+
+Compositionally complex oxides (CCOs) are an emerging class of materials
+encompassing high entropy and entropy stabilized oxides. These promising
+advanced materials leverage tunable chemical bond structure, lattice distortion,
+and chemical disorder for unprecedented properties. Grain boundary (GB) and
+point defect segregation to GBs are relatively understudied in CCOs even though
+they can govern macroscopic material properties. For example, GB segregation can
+govern local chemical (dis)order and point defect distribution, playing a
+critical role in electrochemical reaction kinetics, and charge and mass
+transport in solid electrolytes. However, compared with conventional oxides, GBs
+in multi-cation CCO systems are expected to exhibit more complex segregation
+phenomena and, thus, prove more difficult to tune through GB design strategies.
+Here, GB segregation was studied in a model perovskite
+CCOLaFe0.7Ni0.1Co0.1Cu0.05Pd0.05O3−x textured thin film by (sub-)atomic-
+resolution scanning transmission electron microscopy imaging and spectroscopy.
+It is found that GB segregation is correlated with cation reducibility—predicted
+by an Ellingham diagram—as Pd and Cu segregate to GBs rich in oxygen vacancies
+(VO··). Furthermore, Pd and Cu segregation is highly sensitive to the
+concentration and spatial distribution of VO·· along the GB plane, as well as
+fluctuations in atomic structure and elastic strain induced by GB local
+disorder, such as dislocations. This work offers a perspective of controlling
+segregation concentration of CCO cations to GBs by tuning reducibility of CCO
+cations and oxygen deficiency, which is expected to guide GB design in CCOs.
+
+§
+compositionally complex oxide
+high entropy oxide
+entropy stabilized oxide
+chemical bond structure
+lattice distortion
+chemical disorder
+grain boundary
+point defect segregation
+point defect distribution
+electrochemical reaction kinetics
+charge transport
+mass transport
+solid electrolyte
+multi cation compositionally complex oxide
+perovskite compositionally complex oxide
+lafe0.7ni0.1co0.1cu0.05pd0.05o3−x
+textured thin film
+scanning transmission electron microscopy
+spectroscopy
+cation reducibility
+ellingham diagram
+oxygen vacancy
+pd segregation
+cu segregation
+grain boundary plane
+atomic structure
+elastic strain
+dislocation
+oxygen deficiency
+§
+
+================================================================================
+
+W7172343923
+
+Oxidative stress is a major driver of chronic disease, making natural
+polyphenols attractive scaffolds for modulating inflammation, proteostasis, and
+cell fate. However, green-tea catechins possess a twisted, conformationally
+flexible flavan-3-ol framework that limits π-conjugation, phenoxyl-radical
+stabilization, and productive interactions with biological targets. This review
+presents a structure-based framework in which conformational planarization
+serves as a strategy for functional amplification. Preorganization of the A/C–B
+inter-ring bond into a nearly coplanar arrangement reduces the conformational
+entropy penalty (−TΔS) upon binding or reaction while extending conjugation,
+strengthening π–π interactions, and facilitating redox reactions. This review
+highlights planarized catechin (PCat) architectures, including PCat–DTPA (a
+lesion-activated metal-responsive antioxidant), PCat–TrOH (a self-regenerating
+antioxidant network), procyanidin B3–PCat hybrids, and a planar silybin analog,
+illustrating how planarization and multivalent recognition enhance ROS
+regulation, inhibit amyloid-β aggregation and neurotoxicity, and suppress cancer
+cell phenotypes. Collectively, these studies establish PCat as a modular
+platform for the mechanism-informed design of disease-tailored phenolic
+antioxidants.
+
+§
+oxidative stress
+chronic disease
+natural polyphenol
+inflammation
+proteostasis
+cell fate
+green tea catechin
+flavan 3 ol framework
+π conjugation
+phenoxyl radical stabilization
+conformational planarization
+functional amplification
+preorganization
+inter ring bond
+conformational entropy penalty
+π π interaction
+redox reaction
+planarized catechin
+pcat dtpa
+metal responsive antioxidant
+pcat troh
+self regenerating antioxidant network
+procyanidin b3 pcat hybrid
+planar silybin analog
+multivalent recognition
+ros regulation
+amyloid β aggregation
+neurotoxicity
+cancer cell phenotype
+phenolic antioxidant
+§
+
+================================================================================
+
+W2982025091
+
+Diffusion of H atoms in Pd-based alloy usually takes place through octahedral
+voids for face centered cubic (FCC) metals and alloys. Transition metals are
+preferred as the alloying element for Pd-based alloy because electron removal
+and addition from Pd, and the number of vacant d-states of Pd can be regulated
+by lacking the deformation of electronic structure of Pd. In addition, the
+alloying alters a lattice constant and hydrogen permeability, thereby improving
+the mechanical, chemical stabilities of Pd-based devices and reduce the
+expensive cost of Pd raw material. High entropy alloys (HEA) have been
+investigated as an important contributor in field of microelectronics as a
+catalyst, diffusion barrier, and anode materials for a solid oxide fuel cell
+(SOFC). HEA’s of Pd, Ag, Ni, Cu, Au, Rh, Pt and Ir are designed empirically and
+their lattice constants, corresponding an octahedral void size are analyzed with
+pure Pd, thus suggesting them as a potential candidate for hydrogen storage
+applications in the future. The core reason for designing HEA is to overcome the
+problem of cost and availability of Pd and Pd-rich binary alloys. In this paper,
+we calculated the lattice parameters using the Vergards law, octahedral void
+size, lattice distortion and cost for PdAg-based HEA’s of 20 combinations.
+
+§
+h atom
+pd based alloy
+octahedral void
+face centered cubic metal
+face centered cubic alloy
+transition metal
+alloying element
+electron removal
+vacant d state
+electronic structure
+lattice constant
+hydrogen permeability
+mechanical stability
+chemical stability
+pd based device
+pd raw material
+high entropy alloy
+microelectronics
+catalyst
+diffusion barrier
+anode material
+solid oxide fuel cell
+pd
+ag
+ni
+cu
+au
+rh
+pt
+ir
+octahedral void size
+hydrogen storage application
+pd rich binary alloy
+vergards law
+lattice distortion
+pdag based hea
+§
+
+================================================================================
+
+W2558111183
+
+The objective of this research work is to understand the molecular mechanism
+involved in physical aging of amorphous glassy polymers. Free volume and
+segmental mobility arguments are commonly used to explain both the gas transport
+process and the physical aging of glassy polymers. Hence, gas permeation through
+glassy polymeric membranes is considered as an attractive tool to detect any
+time dependent changes of polymer free volume. Especially, emphasis is placed,
+in this work, on determining whether or not an experimental routine affects the
+time dependent changes of glassy polymeric membranes. In the first part (Chapter
+5), permeability data of oxygen and nitrogen were obtained from air permeation
+experiments under different pressures using dense polyphenylene oxide (PPO)
+membranes of different thicknesses, after the membranes were almost fully
+stabilized. Opposite trends were observed with respect to oxygen and nitrogen as
+their permeabilities changed with changes in feed pressure and membrane
+thickness. Moreover, the pressure effect on oxygen permeability was reversed
+when the membrane was flipped upside down. Attempts were made to interpret the
+above experimental observations within a framework of entropy and enthalpy
+effect on the energy barrier for gas permeation and the change in void space in
+the cross-sectional direction of a dense PPO membrane. In the second part
+(Chapter 6), resemblance of aging curves of gas separation membranes to visco-
+elastic response curves was observed for all the studied membranes. Membrane
+aging curves consist of elastic and viscous components. It was further concluded
+that the elastic component of polymer relaxation was enhanced when membranes
+were aged at lower pressures while the viscous component was enhanced at higher
+gas pressures. The transition from the elasticity dominant to the viscosity
+dominant region occurred more quickly for thicker membranes. In the third part
+(Chapter 7), the effect of gas pressure on membrane aging was studied thoroughly
+by applying feed gas pressure continuously or by reducing the feed gas pressure
+intermittently. The effect of pressure on the physical aging of PPO membranes
+was demonstrated by monitoring the time dependence of the permeability and
+selectivity of the membranes. In general, gas pressure decelerated the physical
+aging process, especially in earlier stages of the membrane life. Also, the
+aging of thin membranes is greater than the aging of thick membranes, under all
+applied gas pressures. In some experiments, anti-trade-off effect, i.e. the
+decrease in the selectivity together with the decrease in permeability, was
+observed. A plausible explanation was proposed based on a dual gas permeation
+model.
+
+§
+amorphous glassy polymer
+physical aging
+free volume
+segmental mobility
+gas transport
+gas permeation
+glassy polymeric membrane
+oxygen
+nitrogen
+air permeation
+dense polyphenylene oxide membrane
+membrane thickness
+feed pressure
+entropy
+enthalpy
+energy barrier
+void space
+gas separation membrane
+visco elastic response
+elastic component
+viscous component
+polymer relaxation
+permeability
+selectivity
+anti trade off effect
+dual gas permeation model
+§
+
+================================================================================
+
+W2900972657
+
+Fluorescence quenching was used to elucidate the binding interaction mechanism
+between bovine serum albumin (BSA) and graphene oxide (GO). By analyzing the
+values of Stern-Volmer quenching constant (KSV) and binding constant (KA) which
+were affected by temperature, we supposed that the quenching process between GO
+and BSA was mainly determined by static quenching, combined with dynamic
+quenching. The study of thermodynamics showed that the values of enthalpy change
+(∆H), entropy change (∆S) and Free Energy (∆G) were all negative, which implied
+that the weak interaction of the molecular between BSA and GO was Van der Waals
+interaction or hydrogen bond, and the quenching process was exothermic and
+spontaneous. The red shift in the synchronous fluorescence spectra suggested
+that the conformation of tryptophan was changed in the presence of GO. According
+to Förster's non-radiative energy transfer theory, the distance r between BSA
+(donor) and GO (acceptor) was calculated and indicated the occurrence of energy
+transfer from BSA to GO had high probability. The AFM observation and Raman
+spectroscopy revealed that the interaction between BSA and GO has occurred.
+Compared with other literatures, the explosion of surface topography about BSA
+and GO was paid more attention on in this study.
+
+§
+fluorescence quenching
+binding interaction mechanism
+bovine serum albumin
+graphene oxide
+stern volmer quenching constant
+binding constant
+temperature
+static quenching
+dynamic quenching
+thermodynamics
+enthalpy change
+entropy change
+free energy
+van der waals interaction
+hydrogen bond
+exothermic process
+spontaneous process
+red shift
+synchronous fluorescence spectra
+conformation
+tryptophan
+förster non radiative energy transfer theory
+energy transfer
+afm observation
+raman spectroscopy
+surface topography
+§
+
+================================================================================
+
+W3163940790
+
+Abstract In order to inhibit the volatilization of V and improve the high
+temperature oxidation resistance of AlTiCrVZr refractory high entropy alloy, the
+micro arc oxidation (MAO) coatings were prepared on AlTiCrVZr high entropy alloy
+in three different electrolytes: (1) Na2SiO3, (2) Na2SiO3 + (NaPO3)6 + NaOH, (3)
+Na2SiO3 + (NaPO3)6 + NaOH + Na2B4O7 + KF. The results showed that the MAO
+coating was relatively smooth and dense in Na2SiO3 + (NaPO3)6 + NaOH +
+Na2B4O7 + KF, which was better than the other two electrolytes. The MAO coating
+contained some oxides, such as Al2O3, Cr2O3, SiO2, ZrO2 and TiO2. The high
+temperature oxidation resistance of MAO coated AlTiCrVZr was improved compared
+with the uncoated substrate. After oxidation for 5 h, the high temperature
+oxidation resistance of MAO coated AlTiCrVZr in Na2SiO3 + (NaPO3)6 + NaOH was
+the best. After oxidation for 20 h, the higher quality MAO coating formed in
+Na2SiO3 + (NaPO3)6 + NaOH+ Na2B4O7 + KF made the substrate present high
+temperature oxidation resistance.
+
+§
+volatilization
+high temperature oxidation resistance
+altircrvzr refractory high entropy alloy
+micro arc oxidation coating
+electrolyte
+na2sio3
+na2sio3 (napо3)6 naoh
+na2sio3 (napо3)6 naoh na2b4o7 kf
+mao coating
+oxide
+al2o3
+cr2o3
+sio2
+zro2
+tio2
+mao coated altircrvzr
+uncoated substrate
+oxidation
+substrate
+§
+
+================================================================================
+
+W4210471931
+
+The challenges to use more varied fuels at medium and high temperatures above
+500 °C need to be addressed by tuning the materials toward a better resistance
+against increased corrosion. As a first step the corrosion processes need to be
+better understood, especially in the case of the unavoidable and highly
+corrosive sulfur‐based gases. Herein, oxidation/sulfidation of an equimolar
+CrMnFeCoNi high‐entropy alloy is studied at an early stage after hot gas
+exposure at 600 °C for 6 h in 0.5% SO2 and 99.5% Ar. The oxidation process is
+studied by means of X‐ray diffraction, scanning and transmission electron
+microscopy, and supported by thermodynamic calculations. It is found that the
+sulfur does not enter the bulk material but interacts mainly with the
+fast‐diffusing manganese at grain boundary triple junctions at the alloy
+surface. Submicrometer scaled Cr–S–O‐rich phases close to the grain boundaries
+complete the sulfur‐based phase formation. The grains are covered in different
+Fe‐, Mn‐, and Cr‐based spinels and other oxides.
+
+§
+medium temperature
+high temperature
+corrosion resistance
+corrosion process
+sulfur based gas
+oxidation
+sulfidation
+equimolar crmnfeconi high entropy alloy
+hot gas exposure
+so2
+ar
+x ray diffraction
+scanning electron microscopy
+transmission electron microscopy
+thermodynamic calculation
+sulfur
+bulk material
+manganese
+grain boundary triple junction
+alloy surface
+submicrometer scaled cr s o rich phase
+grain boundary
+sulfur based phase formation
+fe based spinel
+mn based spinel
+cr based spinel
+oxide
+§
+
+================================================================================
+
+W3094653881
+
+Abstract The CrFeCoNi high-entropy alloy (HEA) exhibits excellent mechanical
+properties at lower temperatures due to its low stacking-fault energy, however,
+its medium- and high-temperature strengths are still insufficient. In
+consideration of the potential diversified applications, more strengthening
+approaches except for the previously proposed L12 phase hardening deserve
+further exploration due to its rapid coarsening tendency at high temperatures.
+Here, we achieved significant high-temperature strengthening of the cast
+CrFeCoNiHEA by in-situ precipitation of highly thermostable carbides. Alloys
+with 0.5 at.% and 1 at.% niobium and carbon were prepared by simple casting
+processes, i.e. drop cast, solute solution and aging. A highly thermostable
+microstructure was formed, which comprises very coarse grains accompanied with
+extensive thermostable carbide precipitates embedded, including submicrometer
+coherent NbC particles in grain interiors and intergranular coherent M23C6
+carbides. This high thermostability of microstructure, which is beneficial for
+the high-temperature loading, is ascribed to the synergy of lacking growth
+driving force and Zenner pinning effect by the carbides. Tensile properties
+tested at 673, 873 and 1073 K show that the yield strength and ultimate tensile
+strength are significantly increased by Nb/C doping, along with the elongation
+escalation at higher temperatures. The strengthening is mainly due to the
+precipitation hardening of carbide particles.
+
+§
+crfeconi high entropy alloy
+low stacking fault energy
+medium temperature strength
+high temperature strength
+l12 phase hardening
+coarsening tendency
+in situ precipitation
+thermostable carbide
+niobium
+carbon
+casting process
+drop cast
+solute solution
+aging
+thermostable microstructure
+coarse grain
+carbide precipitate
+submicrometer coherent nbc particle
+grain interior
+intergranular coherent m23c6 carbide
+thermostability
+growth driving force
+zenner pinning effect
+tensile property
+yield strength
+ultimate tensile strength
+nb/c doping
+elongation
+precipitation hardening
+carbide particle
+§
+
+================================================================================
+
+W990667160
+
+When DNA is confined in a structure with dimension below the polymer’s free
+solution radius of gyration, the confining geometry will alter the DNA
+molecule’s conformation. Nanochannel structures are used to stretch out single
+DNA molecules, creating a linear extension of the genome along the channel for
+analysis. We have developed a novel nanochannel fabrication technique by using
+simple processes, including general MEMS operations and deformation of thin PDMS
+film. With these devices, we present measurements of DNA extended in
+nanochannels via fluorescence microscopy, and show that there are two different
+regimes with varying the device dimensions, which were previously predicted
+through the theories in polymer physics. [This abstract is not included in the
+PDF]
+
+§
+dna confinement
+radius of gyration
+confining geometry
+dna conformation
+nanochannel structure
+single dna molecule
+linear extension
+genome
+nanochannel fabrication technique
+mems operation
+thin pdms film
+fluorescence microscopy
+device dimension
+polymer physics
+§
+
+================================================================================
+
+W4401947912
+
+This study focuses on the successful fabrication of three distinct types of
+CoCrFeNi high entropy alloy (HEA) coatings through cold spray (CS) technology,
+with an emphasis on analyzing the impact of varying crucial CS parameters
+(spraying temperature and the range of powder particle size), on the coating's
+microstructure and tribological properties. Contrasted with conventional thermal
+spraying techniques, lower operational temperature in CS safeguards the
+materials from undergoing oxidation or phase transitions that are typically
+induced by high-temperature conditions. Additionally, the high-velocity impact
+of particles onto the substrate within CS process triggers plastic deformation,
+resulting in the creation of coatings that are characterized by heightened
+hardness, and greater density. Such coatings exhibit significantly enhanced
+performance and durability. The cocktail effect observed in CoCrFeNiHEA is
+reflected in a suite of exceptional properties that markedly surpass those
+exhibited by traditional alloys. Chiefly, this phenomenon is manifested through
+the alloy's exceptionally high hardness and dense structure, positioning
+CoCrFeNiHEA as a promising candidate for applications in high-wear scenarios.
+Experimental outcomes indicate that when smaller powder particles and higher
+spraying temperatures are employed, the porosity of CSed CoCrFeNiHEA coatings
+was observed to decrease by nearly an order of magnitude, concomitant with a
+22.46% enhancement in microhardness. This improvement in microhardness
+translates into a significant reduction of over 72% in the wear rate,
+underscoring the positive correlation between enhanced microstructural integrity
+and wear resistance properties. By meticulously tuning spraying temperature and
+powder particle size, the resulting microstructure can be rendered increasingly
+dense and refined.
+
+§
+cocrfeni high entropy alloy coating
+cold spray technology
+cold spray parameter
+spraying temperature
+powder particle size
+coating microstructure
+tribological property
+thermal spraying technique
+oxidation
+phase transition
+high temperature condition
+high velocity impact
+plastic deformation
+coating hardness
+coating density
+cocktail effect
+cocrfenihea
+high wear scenario
+porosity
+cocrcufenihea coating
+microhardness
+wear rate
+wear resistance property
+microstructural integrity
+§
+
+================================================================================
+
+W3025335422
+
+Abstract The friction-stir weld (FSW) was investigated based on the relationship
+between microstructural and mechanical properties at room and cryogenic
+temperatures for rolled and cast Co0.2Cr0.2Fe0.2Mn0.2Ni0.2 high entropy alloys
+(HEAs). The rolled and cast HEA welds exhibited good weldability without welding
+defects. The grain size (GS) of the stir zone (SZ) for rolled and cast HEAs was
+smaller than that of the base metal (BM). The W, Cr, and C particles caused by
+the wear of the WCCo tool formed fine M23C6 carbides, due to the heat generated
+during the FSW, and accelerated the recrystallization via the particle
+stimulated nucleation (PSN) effect. Therefore, the area with M23C6 carbide
+exhibited a finer grain size compared with the area without M23C6 carbide. The
+rolled HEA was fractured in the SZ owing to the thinning phenomenon, and the
+cast HEA was fractured in the BM owing to the GS of the SZ, which was much finer
+than the GS of the BM. However, both HEA welds had larger room temperature
+strength than BM, and the cryogenic strength was also improved owing to the
+primary twin, secondary twin, and tangled dislocation. The PSN effect due to the
+carbides contributed to the increase in strength. Therefore, the FSW of the
+rolled and cast HEAs produced in this study is suitable for cryogenic
+applications.
+
+§
+friction stir weld
+microstructural property
+mechanical property
+room temperature
+cryogenic temperature
+rolled co0.2cr0.2fe0.2mn0.2ni0.2 high entropy alloy
+cast co0.2cr0.2fe0.2mn0.2ni0.2 high entropy alloy
+weldability
+welding defect
+grain size
+stir zone
+base metal
+w particle
+cr particle
+c particle
+wear
+wcco tool
+m23c6 carbide
+heat
+recrystallization
+particle stimulated nucleation effect
+thinning phenomenon
+room temperature strength
+cryogenic strength
+primary twin
+secondary twin
+tangled dislocation
+carbide
+§
+
+================================================================================
+
+W4311896656
+
+In this study, two new alloys, resulting of the addition of carbon and hafnium
+to a well–known high entropy alloy (HEA) – the equimolar CoNiFeMnCr one – to
+promote the formation of HfC carbides, were produced by conventional casting
+under inert atmosphere and characterized. The as–cast microstructures of the
+obtained HEA/HfC alloys were studied by X–ray diffraction, electron microscopy,
+energy dispersion spectrometry, and Vickers indentation. These HEA/HfC alloys
+are double–phased, with an austenitic matrix and interdendritic eutectic
+script–like HfC carbides. In terms of chemical composition and of
+crystallographic network, the matrix of the alloys is identical to the
+CoNiFeMnCr alloy. In that way, the two alloys can be considered as composite
+materials resulting of a HEA matrix strengthened by hard HfC particles.
+
+§
+carbon
+hafnium
+high entropy alloy
+equimolar conifemncr alloy
+hfc carbide
+conventional casting
+inert atmosphere
+as cast microstructure
+hea hfc alloy
+x ray diffraction
+electron microscopy
+energy dispersion spectrometry
+vickers indentation
+double phased alloy
+austenitic matrix
+interdendritic eutectic script like hfc carbide
+chemical composition
+crystallographic network
+conifemncr alloy
+composite material
+hea matrix
+hard hfc particle
+§
+
+================================================================================
+
+W2144672553
+
+The crystal structure of magnesium boron nitride in the low-pressure phase,
+Mg3BN3(L), has been solved ab initio from X-ray powder data. The cell is
+hexagonal (space group P63/mmc, Z = 2) with a = 3.54453 (4), c = 16.03536 (30)
+Å. Initial positional parameters for the Mg atoms were obtained from Patterson
+functions generated by 50 integrated intensities derived from a whole-powder
+pattern decomposition. The remaining atoms were located by trial-and-error model
+building, followed by Rietveld refinements (Rwp = 8.5%). The structure can be
+described as consisting of ABB′BACC′CA... layers perpendicular to the c axis
+with linear N=B=N molecular anions at position A, Mg2+ at positions B and C and
+Mg2+ with three coordinating N atoms at positions B′ and C′, although Mg3BN3(L)
+is not a layer compound. A very similar structure has also been obtained by
+applying standard direct methods to the same intensity data. A high-quality
+electron-density map has been calculated from the structure factor data using
+the maximum-entropy method.
+
+§
+magnesium boron nitride
+low pressure phase
+mg3bn3 l
+crystal structure
+ab initio
+x ray powder data
+hexagonal cell
+space group p63 mmc
+patterson function
+integrated intensity
+whole powder pattern decomposition
+trial and error model building
+rietveld refinement
+layer
+c axis
+linear n=b=n molecular anion
+mg2+
+coordinating n atom
+direct method
+electron density map
+structure factor data
+maximum entropy method
+§
+
+================================================================================
+
+W4225108958
+
+Changes in DNA methylation (DNAm) are linked to aging. Here, we profile highly
+conserved CpGs in 339 predominantly female mice belonging to the BXD family for
+which we have deep longevity and genomic data. We use a ‘pan-mammalian’
+microarray that provides a common platform for assaying the methylome across
+mammalian clades. We computed epigenetic clocks and tested associations with
+DNAm entropy, diet, weight, metabolic traits, and genetic variation. We describe
+the multifactorial variance of methylation at these CpGs, and show that high fat
+diet augments the age-associated changes. Entropy increases with age. The
+progression to disorder, particularly at CpGs that gain methylation over time,
+was predictive of genotype-dependent life expectancy. The longer-lived BXD
+strains had comparatively lower entropy at a given age. We identified two
+genetic loci that modulate rates of epigenetic age acceleration (EAA): one on
+chromosome (Chr) 11 that encompasses the Erbb2/Her2 oncogenic region, and a
+second on Chr19 that contains a cytochrome P450 cluster. Both loci harbor genes
+associated with EAA in humans including STXBP4, NKX2-3, and CUTC. Transcriptome
+and proteome analyses revealed associations with oxidation-reduction, metabolic,
+and immune response pathways. Our results highlight concordant loci for EAA in
+humans and mice, and demonstrate a tight coupling between the metabolic state
+and epigenetic aging.
+
+§
+dna methylation
+aging
+conserved cpg
+bxd family
+longevity
+genomic data
+pan mammalian microarray
+methylome
+mammalian clade
+epigenetic clock
+dnam entropy
+diet
+weight
+metabolic trait
+genetic variation
+multifactorial variance of methylation
+high fat diet
+age associated change
+entropy
+disorder
+methylation
+genotype dependent life expectancy
+bxd strain
+genetic locus
+epigenetic age acceleration
+chromosome 11
+erbb2 her2 oncogenic region
+chromosome 19
+cytochrome p450 cluster
+gene
+human
+stxbp4
+nkx2-3
+cutc
+transcriptome
+proteome
+oxidation reduction
+immune response pathway
+metabolic state
+epigenetic aging
+§
+
+================================================================================
+
+W2028860195
+
+The assembly for EMF measurement with CaF2 single crystal or MgO partially
+stabilized zirconia as solid state electrolyte has been constructed. From the
+EMF data, the standard Gibbs energies, standard enthalpies of formation and
+standard entropies of six complex oxides in the SmBaCuO system were calculated.
+The decomposition pressures of these complex oxides were derived.
+
+§
+emf measurement
+caf2 single crystal
+mgo partially stabilized zirconia
+solid state electrolyte
+emf data
+standard gibbs energy
+standard enthalpy of formation
+standard entropy
+complex oxide
+smbacuo system
+decomposition pressure
+§
+
+================================================================================
+
+W7166357699
+
+The practical application of P2-type layered oxides for sodium-ion batteries is
+hindered by issues such as low initial Coulombic efficiency and irreversible
+P2→O2 phase transitions, the latter of which induce gliding of transition-metal-
+oxygen slabs, structural collapse, and rapid capacity fading. In this work,
+based on P2Na0.67Ni0.33Mn0.67O2, a series of cathodes,
+NaxNi0.33Mn0.4Ti0.1Fe0.07Co0.1O2(x = 0.62, 0.67, 0.70, 0.73, 0.78), were
+designed through multi-element transition-metal substitution to achieve
+performance optimization. The rational coupling of high-entropy engineering with
+a P2/O3 biphasic strategy enables precise tuning of phase ratios and uniform
+cation distribution, which effectively suppresses the detrimental P2→O2
+transition and improves the reversibility of planar gliding while enhancing Na+
+diffusion kinetics. The combining interfacial interlocking with local chemical
+homogenization by high-entropy P2/O3 biphasic architecture mitigates lattice
+strain and planar gliding, suppressing crack formation and maintaining the
+structural integrity of the cathode material during cycling. The optimized
+biphasic high-entropy Na0.7Ni0.33Mn0.4Ti0.1Fe0.07Co0.1O2 (P2/O3N0.7) electrode
+delivers prominent rate capability and good cycling stability at high rates.
+Moreover, P2/O3N0.7 also demonstrates good air and moisture environment
+stability and full-cell application potential. This high-entropy biphasic
+strategy offers an effective route toward cathode materials with both high
+capacity and long cycle life for sodium-ion batteries.
+
+§
+p2 type layered oxide
+sodium ion battery
+initial coulombic efficiency
+p2→o2 phase transition
+transition metal oxygen slab
+planar gliding
+structural collapse
+capacity fading
+p2na0.67ni0.33mn0.67o2
+cathode
+naxni0.33mn0.4ti0.1fe0.07co0.1o2
+multi element transition metal substitution
+high entropy engineering
+p2 o3 biphasic strategy
+phase ratio
+cation distribution
+na+ diffusion kinetics
+interfacial interlocking
+chemical homogenization
+high entropy p2 o3 biphasic architecture
+lattice strain
+crack formation
+structural integrity
+cathode material
+cycling
+na0.7ni0.33mn0.4ti0.1fe0.07co0.1o2
+rate capability
+cycling stability
+air stability
+moisture environment stability
+full cell
+high entropy biphasic strategy
+long cycle life
+§
+
+================================================================================
+
+W1971393964
+
+The dissolution process of silica gel in water is investigated in its dependence
+on dissolution time, pH (2 < pH < 10), and temperature (25°C, 45°C, 55°C). The
+dissolved amount of silica is depicted as a function of time and pH. A
+dissolution surface is formed. The saturation concentration at a certain
+temperature is relatively high at low pH‐levels. When the pH is increased, a
+minimum of solubility is found at pH about 4. A maximum seems to follow. Its
+position depends on the dissolution temperature. After this maximum a relatively
+constant region of amount of dissolved silica with a second small minimum is
+observed. If the pH‐value is as high as 10, the solubility increases drastically
+by the formation of an alkali silicate solution. A model is developed for the
+interpretation of the experimental results. The model consists of four reactions
+with proton transfer which are assumed to be in equilibrium. Furthermore, four
+elementary reactions of monosilicic acid addition or elimination are considered.
+The model allows for the determination of the equilibrium constants of the
+proton transfer reactions as well as the corresponding enthalpies and entropies.
+The rate constants of the elementary reactions, and the activation enthalpies
+and entropies are estimated. The expressions for the (overall) rate constants of
+dissolution and precipitation are derived, which are commonly used in the
+literature. They depend on the equilibrium constants of the proton transfer
+reactions, on the rate constants of the elementary reactions and on pH. Thus the
+course of the rate constant as a function of dissolution pH, as reported by
+several authors, could be established and interpreted. As far as appropriate
+data are available in the literature, a general good agreement of thermodynamic
+and kinetic quantities with the results obtained in this work could be observed.
+Therefore they could be a base for further investigations.
+
+§
+silica gel
+dissolution
+dissolution time
+ph
+temperature
+dissolved amount of silica
+dissolution surface
+saturation concentration
+solubility
+dissolution temperature
+alkali silicate solution
+model
+proton transfer
+equilibrium
+elementary reaction
+monosilicic acid
+equilibrium constant
+enthalpy
+entropy
+rate constant
+activation enthalpy
+activation entropy
+precipitation
+thermodynamic quantity
+kinetic quantity
+§
+
+================================================================================
+
+W1961685112
+
+Ultrafine MgH2 nanocrystalline powders were prepared by reactive ball milling of
+elemental Mg powders after 200 h of high-energy ball milling under a hydrogen
+gas pressure of 50 bar. The as-prepared metal hydride powders were contaminated
+with 2.2 wt. % of FeCr-stainless steel that was introduced to the powders upon
+using stainless steel milling tools made of the same alloy. The as-synthesized
+MgH2 was doped with previously prepared TiC nanopowders, which were contaminated
+with 2.4 wt. % FeCr (materials of the milling media), and then ball milled under
+hydrogen gas atmosphere for 50 h. The results related to the morphological
+examinations of the fabricated nanocomposite powders beyond the micro-and nano-
+levels showed excellent distributions of 5.2 wt. % TiC/4.6 wt. % FeCr
+dispersoids embedded into the fine host matrix of MgH2 powders. The as-
+fabricated nanocomposite MgH2/5.2 wt. % TiC/4.6 wt. % FeCr powders possessed
+superior hydrogenation/dehydrogenation characteristics, suggested by the low
+value of the activation energy (97.74 kJ/mol), and the short time required for
+achieving a complete absorption (6.6 min) and desorption (8.4 min) of 5.51 wt. %
+H2 at a moderate temperature of 275 °C under a hydrogen gas pressure ranging
+from 100 mbar to 8 bar. van’t Hoff approach was used to calculate the enthalpy
+(∆H) and entropy (∆S) of hydrogenation for MgH2, which was found to be −72.74
+kJ/mol and 112.79 J/mol H2/K, respectively. Moreover, van’t Hoff method was
+employed to calculate the ΔH and ΔS of dehydrogenation, which was found to be
+76.76 kJ/mol and 119.15 J/mol H2/K, respectively. This new nanocomposite system
+possessed excellent absorption/desorption cyclability of 696 complete cycles,
+achieved in a cyclic-life-time of 682 h.
+
+§
+ultrafine mgh2 nanocrystalline powder
+reactive ball milling
+elemental mg powder
+high energy ball milling
+hydrogen gas pressure
+metal hydride powder
+fecr stainless steel
+stainless steel milling tool
+tic nanopowder
+milling media
+hydrogen gas atmosphere
+morphological examination
+nanocomposite powder
+micro level
+nano level
+tic dispersoid
+fecr dispersoid
+host matrix
+nanocomposite mgh2 tic fecr powder
+hydrogenation characteristic
+dehydrogenation characteristic
+activation energy
+absorption
+desorption
+van t hoff approach
+enthalpy
+entropy
+van t hoff method
+cyclability
+cyclic life time
+§
+
+================================================================================
+
+W1978564951
+
+Nitrite reductase activity of deoxyhemoglobin (HbA) in the red blood cell has
+been proposed as a non-nitric-oxide synthase source of deliverable nitric oxide
+(NO) within the vasculature. An essential element in this scheme is the
+dependence of this reaction on the quaternary/tertiary structure of HbA. In the
+present work sol-gel encapsulation is used to trap and stabilize deoxy-HbA in
+either the T or R quaternary state, thus allowing for the clear-cut monitoring
+of nitrite reductase activity as a function of quaternary state with and without
+effectors. The results indicate that reaction is not only R-T-dependent but also
+heterotropic effector-dependent within a given quaternary state. The use of the
+maximum entropy method to analyze carbon monoxide (CO) recombination kinetics
+from fully and partially liganded sol-gel-encapsulated T-state species provides
+a framework for understanding effector modulation of T-state reactivity by
+influencing the distribution of high and low reactivity T-state conformations.
+
+§
+nitrite reductase activity
+deoxyhemoglobin
+hba
+red blood cell
+non nitric oxide synthase source
+deliverable nitric oxide
+no
+vasculature
+quaternary structure
+tertiary structure
+sol gel encapsulation
+deoxy hba
+t quaternary state
+r quaternary state
+effector
+heterotropic effector
+maximum entropy method
+carbon monoxide
+co recombination kinetics
+liganded sol gel encapsulated t state species
+t state reactivity
+t state conformation
+§
+
+================================================================================
+
+W7161586245
+
+Control rod materials for nuclear reactors require both high neutron absorption
+efficiency and good mechanical properties. However, conventional materials
+cannot withstand the harsh service environments. To address this challenge, a
+high-entropy design strategy was adopted to develop novel ceramic composites.
+Herein, low-entropy GdAlO3 -Gd2Zr2O7 (GAP-GZO) and high-entropy REAlO 3 -RE 2
+Zr2O7 (REAP-REZO, RE=Nd, Sm, Gd, Eu, Dy) ceramic composites were prepared by
+pressureless sintering. Microstructural characterization shows that both
+sintered ceramics exhibit well-defined dual-phase microstructures with no
+amorphous phase. Compared with GAP-GZO, the high-entropy REAP-REZO exhibits a
+more uniform phase distribution, finer grains, and higher density. Mechanical
+testing shows that REAP-REZO has higher Vickers hardness and an approximately
+21% improvement in fracture toughness compared to GAP-GZO. This enhancement is
+attributed to a combination of toughening mechanisms, including crack
+deflection, crack bridging, crack bifurcation, and micro-pore toughening.
+Regarding neutron absorption, Monte Carlo NParticle (MCNP) simulations
+demonstrate that REAP-REZO exhibits excellent and stable neutron absorption
+across a wide energy spectrum, especially for thermal neutrons. A 150-mm thick
+REAP-REZO sample achieves a neutron absorption rate of 93.7% against the 2.45
+MeV neutron source. This work demonstrates that the high-entropy ceramics design
+can improve both mechanical properties and neutron absorption capability,
+providing an alternative route for developing advanced generation control rod
+materials.
+
+§
+control rod material
+nuclear reactor
+neutron absorption efficiency
+mechanical property
+harsh service environment
+high entropy design strategy
+ceramic composite
+low entropy gdal o3 gd2zr2o7
+gap gzo
+high entropy real o3 re2zr2o7
+reap rezo
+nd
+sm
+gd
+eu
+dy
+pressureless sintering
+microstructural characterization
+sintered ceramic
+dual phase microstructure
+amorphous phase
+phase distribution
+finer grain
+higher density
+mechanical testing
+vickers hardness
+fracture toughness
+toughening mechanism
+crack deflection
+crack bridging
+crack bifurcation
+micro pore toughening
+neutron absorption
+monte carlo nparticle
+mcnp simulation
+wide energy spectrum
+thermal neutron
+neutron absorption rate
+mev neutron source
+high entropy ceramic design
+neutron absorption capability
+advanced generation control rod material
+§
+
+================================================================================
+
+W3119426210
+
+Abstract The high-cycle fatigue (HCF) properties and deformation behavior of
+additively manufactured equiatomic CoCrFeMnNi high-entropy alloys (HEAs),
+strengthened by in-situ formed oxides, were investigated. A CoCrFeMnNiHEA
+manufactured by selective laser melting (SLM) had a heterogeneous grain
+structure and dislocation network-induced sub-structures. Furthermore, nanosized
+oxides dispersed at the sub-structure and grain boundaries of SLM-built HEA. The
+results of tensile tests indicated that this SLM-built HEA had superior yield
+strength of 774.8 MPa with an elongation of 30.8%. The SN curves revealed that
+the resistance of the SLM-built HEA to HCF was extraordinarily high compared
+with that of a homogenized (conventional casting + hot rolling + heat treatment)
+HEA. The corresponding fatigue limits of the SLM-built and homogenized HEAs were
+570 MPa and 280 MPa, respectively. The excellent fatigue resistance of the SLM-
+built HEA is attributed to its unique microstructural characteristics (i.e.,
+heterogeneous grain structures, dislocation networks, and in-situ formed
+oxides), and the deformation twins generated during cyclic load. The un-melted
+powder generated during the additive manufacturing (AM) process also contributed
+to the HCF resistance of the SLM-built HEA. Based on these findings, the
+correlations among the unique microstructure, internal defects, HCF properties,
+and fatigue fracture mechanism of the SLM-built HEA are also discussed.
+
+§
+high cycle fatigue
+deformation behavior
+additive manufacturing
+equiatomic cocrfemnni high entropy alloy
+in situ formed oxide
+selective laser melting
+heterogeneous grain structure
+dislocation network
+sub structure
+grain boundary
+nanosized oxide
+tensile test
+yield strength
+elongation
+sn curve
+homogenized high entropy alloy
+conventional casting
+hot rolling
+heat treatment
+fatigue limit
+fatigue resistance
+microstructural characteristic
+deformation twin
+cyclic load
+un melted powder
+internal defect
+fatigue fracture mechanism
+§
+
+================================================================================
+
+WOS:000489727600002
+
+High entropy ceramics are novel materials with no less than four different
+cations or anions. The development of high entropy ceramics follows the
+'configurational entropy stabilized single phase' concept, which was first
+demonstrated for high entropy metal alloys in 2004. The advantages of high
+entropy ceramics are their compositional and structural diversity, and many of
+them have a band gap, which makes them potential functional materials for a wide
+range of applications. They have recently generated significant interest with
+the publication of 70+ related papers since 2015. In this review we have
+summarized the recent progress in this rapidly growing field. We emphasize the
+progress by researchers to answer the following three fundamental questions for
+high entropy ceramics: (1) which combinations of cations or anions can be
+synthesized as single-phase materials; (2) are the component elements truly
+random down to the atomic scale; and (3) what new physics, properties and
+applications will the incorporation of multi-elements elements bring. These
+fundamental questions are still open at this stage and warrant further studies.
+The objective of this review is to give a comprehensive overview of the
+literature to date on high entropy ceramics and to guide further investigation
+in this emerging field.
+
+§
+high entropy ceramic
+cation
+anion
+configurational entropy stabilized single phase
+high entropy metal alloy
+compositional diversity
+structural diversity
+band gap
+functional material
+single phase material
+component element
+atomic scale
+multi element
+new physics
+property
+application
+§
+
+================================================================================
+
+W4390881104
+
+Currently, previous studies of low‐temperature sintering of high‐entropy carbide
+ceramics (HECCs) have followed the traditional approach to use the
+low‐melting‐point metals, such as Co, Ni, and so forth, as sintering additives.
+However, metallic binders can cause adverse impacts on hardness of HECCs. This
+study reported an innovation processing method for low‐temperature sintering of
+HECCs, which involved the use of various contents of CrN as sintering additive
+and spark plasma sintering at 1600°C to obtain dense HECCs. In comparison to the
+grain size of pure (Ti, Zr, Nb, Ta, Mo)C bulk sintered at 2000°C
+(3.29 ± 1.02 μm), the grain size of samples with the addition of 5–15 wt.% CrN
+sintered at 1600°C was significantly smaller, ranging from 0.32 to 0.48 μm. By
+using only 5 wt.% CrN, dense (Ti, Zr, Nb, Ta, Mo)C ceramics with a high hardness
+value of 26.73 ± 0.43 GPa could be obtained. Furthermore, increasing the amount
+of CrN to 15 wt.% resulted in a fracture toughness of 3.78 ± 0.10 MPa·m1/2/. It
+is anticipated that the (Ti, Zr, Nb, Ta, Mo)C ceramic with an ideally combined
+hardness and toughness can be achieved at low sintering temperatures by the
+proper control of CrN content.
+
+§
+low temperature sintering
+high entropy carbide ceramic
+low melting point metal
+sintering additive
+metallic binder
+hardness
+crn
+spark plasma sintering
+grain size
+(ti, zr, nb, ta, mo)c
+fracture toughness
+sintering temperature
+crn content
+§
+
+================================================================================
+
+W2349323960
+
+FeCoCrNiCu high-entropy alloy coating with WC particles was prepared by the
+continuous wave CO2 laser. The effects of WC particles on the microstructure and
+hardness were investigated. Results show that the high entropy alloy coatings
+with different WC content are all composed of face-centered cubic(FCC) and body-
+centered cubic(BCC) solid solution phases. With the increase of WC content,BCC
+phase content increases and FCC phase content decreases. During the process of
+laser cladding,WC particles dissolved into the FCC and BCC phases,however,the
+addition of WC does not cause the formation of complex carbide phases. The
+microstructure of coatings with different WC content is typical dendrite.
+Element segregation between the dendrite and interdendrite can be effectively
+inhibited by laser cladding with rapid solidification. The increase of WC
+content lead to grain refinement and microhardness increasing.
+
+§
+fecocrnicu high entropy alloy coating
+wc particle
+continuous wave co2 laser
+microstructure
+hardness
+high entropy alloy coating
+wc content
+face centered cubic
+body centered cubic
+solid solution phase
+bcc phase
+fcc phase
+laser cladding
+complex carbide phase
+dendrite
+element segregation
+interdendrite
+rapid solidification
+grain refinement
+microhardness
+§
+
+================================================================================
+
+W772931555
+
+Mixed PtPd clusters deposited on oxides have been of great interest to
+catalysis. Clusters containing Pt and Pd in roughly equal proportions were found
+to be unusually stable against sintering, one of the major mechanisms of
+catalyst deactivation. After aging of such catalysts, the 50/50/ PtPd and PdO
+clusters appeared to be the two most prevalent phases. The reason for the
+enhanced stability of these equally proportioned clusters has remained unclear.
+In the following, sintering of mixed PtPd clusters on TiO2 (110) for various
+initial atomic concentrations of Pt and Pd and at a range of catalytically
+relevant temperatures was simulated. It is confirmed that equally mixed clusters
+have the relatively highest survival rate. Surprisingly, subnanoclusters
+containing Pt and Pd in all proportions have very similar geometries and
+chemical bonding, revealing no apparent explanation for favoring the 1:1 Pt/ Pd
+ratio. However, it was discovered that at high temperatures, the 50/50/ clusters
+have considerably more thermally accessible isomers than clusters containing Pt
+and Pd in other proportions. Hence, one of the reasons for stability is entropic
+stabilization. Electrostatics also plays a key role as a subtle charge
+redistribution, and a shift of electron density to the slightly more
+electronegative Pt results in the partially charged atoms being further
+stabilized by intracluster Coulomb attraction; this effect is greatest for 1:1
+mixtures.
+
+§
+ptpd cluster
+oxide
+catalysis
+sintering
+catalyst deactivation
+aging
+ptpd cluster
+pdo cluster
+phase
+tio2
+catalytically relevant temperature
+simulation
+survival rate
+subnanocluster
+geometry
+chemical bonding
+pt pd ratio
+thermally accessible isomer
+entropic stabilization
+electrostatic
+charge redistribution
+electron density
+electronegative pt
+partially charged atom
+intracluster coulomb attraction
+§
+
+================================================================================
+
+W2761788685
+
+Age hardening and re-crystallization softening of a type of high entropy alloy,
+CoCrFeMnNi, was performed to investigate the relationship between microstructure
+and the property of mechanical hardness. Equiatomic CoCrFeMnNi was produced by
+casting followed by homogenizing, cold rolling and post heat treatments. TEM
+analysis revealed that the microstructure of the as-rolled alloy was composed of
+elongated grains with twin laths and a shear band with fine grains, which
+exhibited a hardness of 371 HV. Following a 500℃ heat treatment the
+microstructure was composed of nano-twins and nano-grains, which represented age
+hardening, with 454 HV hardness. The microstructure of 700 ℃ heat treated
+samples was composed of re-crystallized grains and annealing twins, which
+represented annealed softening, with 244 HV hardness. The 700 ℃ heat treatment
+also produced spherical particles of 0.1 ㎛ maximum grain size, identified as
+Cr23C6 type carbide.
+
+§
+age hardening
+re crystallization softening
+high entropy alloy
+cocrfeni
+microstructure
+mechanical hardness
+equiatomic cocrfeni
+casting
+homogenizing
+cold rolling
+post heat treatment
+tem analysis
+as rolled alloy
+elongated grain
+twin lath
+shear band
+fine grain
+500 c heat treatment
+nano twin
+nano grain
+700 c heat treated sample
+re crystallized grain
+annealing twin
+annealed softening
+spherical particle
+cr23c6 type carbide
+§
+
+================================================================================
+
+W4386982642
+
+Developing stable and efficient electrocatalysts is vital for boosting oxygen
+evolution reaction (OER) rates in sustainable hydrogen production. High-entropy
+oxides (HEOs) consist of five or more metal cations, providing opportunities to
+tune their catalytic properties toward high OER efficiency. This work combines
+theoretical and experimental studies to scrutinize the OER activity and
+stability for spinel-type HEOs. Density functional theory confirms that randomly
+mixed metal sites show thermodynamic stability, with intermediate adsorption
+energies displaying wider distributions due to mixing-induced equatorial strain
+in active metal-oxygen bonds. The rapid sol-flame method is employed to
+synthesize HEO, comprising five 3d-transition metal cations, which exhibits
+superior OER activity and durability under alkaline conditions, outperforming
+lower-entropy oxides, even with partial surface oxidations. The study highlights
+that the enhanced activity of HEO is primarily attributed to the mixing of
+multiple elements, leading to strain effects near the active site, as well as
+surface composition and coverage.
+
+§
+electrocatalyst
+oxygen evolution reaction
+sustainable hydrogen production
+high entropy oxide
+metal cation
+catalytic property
+oer efficiency
+theoretical study
+experimental study
+oer activity
+oer stability
+spinel type heo
+density functional theory
+metal site
+thermodynamic stability
+intermediate adsorption energy
+mixing induced equatorial strain
+active metal oxygen bond
+rapid sol flame method
+3d transition metal cation
+alkaline condition
+lower entropy oxide
+partial surface oxidation
+mixing of multiple element
+strain effect
+active site
+surface composition
+surface coverage
+§
+
+================================================================================
+
+W2620491341
+
+High‐entropy alloys are suitable for use as a binder for cemented carbides duo
+to outstanding mechanical, oxidation and wear behavior. Therefore, high‐entropy
+alloy was selected to replace Co and Ni metal bond in this study. The results of
+X‐ray diffraction analysis show that CoCrNiCuMn high‐entropy alloy is stabilized
+in the cemented carbide system. Scanning electron microscope (SEM) fractural
+morphologies of the cemented carbides added with CoCrNiCuMn show that CoCrNiCuMn
+distributes in grain boundaries, and the grains are bound tightly together.
+Furthermore, SEM fractural morphologies of the cemented carbides with 5 wt%, 7
+wt%, and 10 wt% CoCrNiCuMn show that CoCrNiCuMn slows the growth of grains,
+which effectively binders the grains, prevents the generation and propagation of
+cracks, and finally, greatly improves the toughness of the cemented carbides.
+According to the results observed in the cemented carbides containing different
+amounts of CoCrNiCuMn, the hardness level gradually increases with the amount of
+CoCrNiCuMn; however, a reverse trend is seen in the toughness level. The
+cemented carbide with 10 wt% CoCrNiCuMn shows the highest toughness value of
+7.05 MPa·m 1/2/.
+
+§
+high entropy alloy
+binder
+cemented carbide
+mechanical behavior
+oxidation behavior
+wear behavior
+co
+ni
+metal bond
+x ray diffraction analysis
+cocrnicumn high entropy alloy
+scanning electron microscope
+sem fractural morphology
+grain boundary
+grain
+growth of grain
+crack
+propagation of crack
+toughness
+hardness
+wt%
+§
+
+================================================================================
+
+W1492945074
+
+The discovery of large low-field magnetocaloric effects (MCE) in polycrystalline
+Pr/sub 1-x/Pb/sub x/MnO/sub 3/ (0.1 /spl les/ x /spl les/ 0.5) is reported,
+which were prepared by the conventional ceramic technique. Upon 13.5 kOe applied
+field, the magnetic entropy change (/spl Delta/S/sub M/) reaches values of 3.91,
+3.68 and 3.34 J/kg K for x = 0.1, 0.4 and 0.5 compositions, respectively, and
+which are larger than that of the well-known magnetic refrigerant material of
+Gd, /spl Delta/S/sub M/ = 3.32 J/kg K. These new perovskites having large /spl
+Delta/S/sub M/ caused by a low applied magnetic field that can be generated by
+permanent magnets are excellent candidates, for working materials in magnetic
+refrigeration in a temperature range of 150 - 270 K. Furthermore, the peak of
+/spl Delta/S/sub M/ locates at a temperature that is higher than its Curie
+temperature and it is considerably shifted to a higher value when the magnetic
+field is increased. This observation opens a new window to explore the magnetic
+refrigeration in a high temperature regime.
+
+§
+large low field magnetocaloric effect
+polycrystalline pr1-xpbxmno3
+conventional ceramic technique
+magnetic entropy change
+magnetic refrigerant material
+gd
+perovskite
+permanent magnet
+magnetic refrigeration
+curie temperature
+high temperature regime
+§
+
+================================================================================
+
+WOS:001822982100001
+
+A cost-effective Flat Premixed Droplet-Seeded Flame (FPDSF) method enables the
+one-step synthesis and deposition of High-Entropy Oxides (HEOs) from water-
+soluble precursors, using a facility to stabilize premixed flames of gas
+reactants homogeneously seeded with micron-sized droplets of a precursor
+solution. Particle synthesis takes place during the desired advection time in
+the nearly homogeneous post-flame environment, whose temperature and composition
+can be selected according to the synthesis needs. A homogeneous crystalline
+(Fe,Ni,Mn,Co,Cr)3O4HEO powder, which is of interest as a catalyst, is
+thermophoretically deposited after describing the challenges encountered in
+synthesizing a (Fe,Ni,Mn,Co,Cu)3O4HEO, which yields the deposition of aggregates
+with sub-stoichiometric Cu content mixed with segregated CuO nanoparticles.
+Microscopy measurements reveal that all deposited samples consist of nanosized
+primary particles composing micron-sized spheroidal aggregates, with EDX mapping
+evidencing an overall excellent stoichiometric mixing of all elements, except
+for the Cu partial segregation. Importantly, XRD analyses show that the Cr-
+containing material, as synthesized, consists of a single uniform crystalline
+phase of the targeted (Fe,Ni,Mn,Co,Cr)3O4HEO with the desired cubic spinel
+structure (Fd3m), with negligible background from amorphous phases. All but one
+of the XRD peaks of such a desired crystalline phase are also observed in the
+deposited ((Fe,Ni,Mn,Co)0.63,Cu0.37)3O4 material, in addition to those of
+nanosized CuO, indicating that it consists of a Cu-substoichiometric HEO mixed
+with segregated CuO nanoparticles. Regardless, the deposition of such a
+partially imperfect product provides a cautionary tale about possible
+segregation of the most volatile element(s) when synthesizing any multicomponent
+material in flames.
+
+§
+flat premixed droplet seeded flame
+one step synthesis
+deposition
+high entropy oxide
+water soluble precursor
+premixed flame
+gas reactant
+micron sized droplet
+precursor solution
+particle synthesis
+advection time
+post flame environment
+homogeneous crystalline powder
+catalyst
+thermophoretic deposition
+aggregate
+sub stoichiometric cu content
+segregated cuo nanoparticle
+microscopy measurement
+nanosized primary particle
+micron sized spheroidal aggregate
+edx mapping
+stoichiometric mixing
+cu partial segregation
+xrd analysis
+cr containing material
+single uniform crystalline phase
+cubic spinel structure
+amorphous phase
+xrd peak
+cu substoichiometric heo
+volatile element
+multicomponent material
+flame
+§
+
+================================================================================
+
+W2897694522
+
+Abstract To improve the strength and hardness, Al-containing FeCoCrNiMn high-
+entropy alloys (HEAs) were fabricated by mechanical alloying (MA) and hot-
+pressed sintering. The effects of Al concentration on the microstructure and
+mechanical properties of the alloys were examined. It was found that the Al-
+containing alloys consisted of the matrix fcc or fcc + bcc duplex solid solution
+phases and a small quantity of M7C3 + M23C6 (where M = Cr, Mn, Fe) carbides and
+Al2O3 phases. A high Al concentration induced bcc precipitates in the alloys,
+and with the increase of Al concentration, the crystalline structure of the
+matrix solid solution phase changed from fcc to bcc. The addition of Al
+obviously strengthened the alloys, especially the alloys that contained
+fcc + bcc duplex solid solution phases. For example, the yield strength,
+compressive strength and hardness of alloy FeCoCrNiMnAl0.7 reached as high as
+2230 MPa, 2552 MPa and 622 HV, respectively. The high strength/hardness was
+attributed mainly to the finer grains and the bcc precipitation.
+
+§
+al containing fecocrnimn high entropy alloy
+mechanical alloying
+hot pressed sintering
+al concentration
+microstructure
+mechanical property
+matrix fcc solid solution phase
+fcc bcc duplex solid solution phase
+m7c3 carbide
+m23c6 carbide
+al2o3 phase
+bcc precipitate
+crystalline structure
+yield strength
+compressive strength
+hardness
+finer grain
+bcc precipitation
+§
+
+================================================================================
+
+WOS:000790250100004
+
+To explore the mechanism of phase transformation, YTa3O9 was prepared by an
+integrated one-step synthesis and sintering method at 1500 degrees C using Y2O3
+and Ta2O5 powders as starting materials. High-temperature XRD pat-terns and
+Raman spectra showed that a phase transformation from orthorhombic to tetragonal
+took place in YTa3O9 through the bond length and angle changes at 300-400
+degrees C, which caused a thermal conductivity rise. To inhibit the phase
+transformation, a high-entropy (Y0.2La0.2Ce0.2Nd0.2Gd0.2)Ta3O9 (HE RETa3O9) was
+designed and synthesized at 1550 degrees C using the integrated solid-state
+synthesis and sintering method. In tetragonal structured HE RETa3O9, phase
+transformation was inhibited by the high-entropy effect. Furthermore, HE RETa3O9
+exhibited low thermal conductivity, and its tendency to increase with
+temperature was alleviated (1.69 W/m.K, 1073 K). Good phase stability, low
+thermal conductivity and comparable fracture toughness to YSZ make HE RETa3O9
+promising as a new thermal barrier coating material.
+
+§
+phase transformation
+yta3o9
+one step synthesis
+sintering
+y2o3
+ta2o5
+high temperature xrd pattern
+raman spectra
+orthorhombic
+tetragonal
+bond length
+bond angle
+thermal conductivity
+high entropy
+(y0.2la0.2ce0.2nd0.2gd0.2)ta3o9
+he reta3o9
+solid state synthesis
+high entropy effect
+phase stability
+fracture toughness
+ysz
+thermal barrier coating
+§
+
+================================================================================
+
+W4407154717
+
+Submicron high‐entropy carbide (HEC) (TaNbTiV)C powders with various
+morphologies and properties were prepared using the molten salt method by
+adjusting structures and graphitization of carbon sources. Subsequently, the HEC
+ceramics were sintered at 1900°C using spark plasma sintering. Compared to
+traditional carbon sources (carbon black and flake graphite), powders
+synthesized using graphitic carbon microspheres with a spherical shape exhibited
+a smaller particle size of 0.45 µm, a larger specific surface area of 14.46
+m2/g, and a larger lattice constant of 0.4451 nm. Moreover, the HEC powders
+prepared using graphitic carbon microspheres enhanced the sintering of the HEC
+matrix, leading to improved mechanical properties and oxidation resistance of
+the HEC ceramics compared to those prepared using other carbon sources. Unlike
+the precursor method used to adjust the HEC powder structure, the molten salt
+method is a low‐cost and straightforward approach to regulating the HEC powder
+structure by controlling the structure of raw material.
+
+§
+submicron high entropy carbide powder
+molten salt method
+graphitization
+carbon source
+high entropy carbide ceramic
+spark plasma sintering
+carbon black
+flake graphite
+graphitic carbon microsphere
+spherical shape
+particle size
+specific surface area
+lattice constant
+high entropy carbide matrix
+mechanical property
+oxidation resistance
+precursor method
+raw material
+§
+
+================================================================================

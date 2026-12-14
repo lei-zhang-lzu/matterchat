@@ -1,0 +1,115 @@
+20:01:18 | INFO | Running with seed: 42
+20:01:18 | INFO | Running with parameters:
+20:01:18 | INFO | lr: 0.001
+20:01:18 | INFO | batch_size: 1000
+20:01:18 | INFO | num_epochs: 200
+20:01:18 | INFO | pos_ratio: 0.3
+20:01:18 | INFO | dropout: 0.1
+20:01:18 | INFO | layers: [1536, 1024, 819, 10, 1]
+20:01:18 | INFO | step_size: 40
+20:01:18 | INFO | gamma: 0.95
+20:01:18 | INFO | log_interval: 10
+20:01:18 | INFO | sliding_window: 5
+20:01:18 | INFO | use_loader: False
+20:01:18 | INFO | emb_comb_strategy: concat
+20:01:18 | INFO | Loading data
+20:01:18 | INFO | Loading compressed file data/model/heplain/word-embs.2020.pkl.gz
+20:01:19 | INFO | Loading compressed file data/model/heplain/word-embs.2023.pkl.gz
+20:01:20 | INFO | compile_threads set to 1 for win32
+20:01:21 | INFO | Training model
+20:01:21 | INFO | TorchDynamo attempted to trace the following frames: [
+
+]
+20:01:21 | INFO | TorchDynamo compilation metrics:
+Function    Runtimes (s)
+----------  --------------
+20:02:20 | INFO | Running with seed: 42
+20:02:20 | INFO | Running with parameters:
+20:02:20 | INFO | lr: 0.001
+20:02:20 | INFO | batch_size: 1000
+20:02:20 | INFO | num_epochs: 200
+20:02:20 | INFO | pos_ratio: 0.3
+20:02:20 | INFO | dropout: 0.1
+20:02:20 | INFO | layers: [1536, 1024, 819, 10, 1]
+20:02:20 | INFO | step_size: 40
+20:02:20 | INFO | gamma: 0.95
+20:02:20 | INFO | log_interval: 10
+20:02:20 | INFO | sliding_window: 5
+20:02:20 | INFO | use_loader: False
+20:02:20 | INFO | emb_comb_strategy: concat
+20:02:20 | INFO | Loading data
+20:02:20 | INFO | Loading compressed file data/model/heplain/word-embs.2020.pkl.gz
+20:02:21 | INFO | Loading compressed file data/model/heplain/word-embs.2023.pkl.gz
+20:02:22 | INFO | compile_threads set to 1 for win32
+20:02:22 | INFO | Training model
+20:02:22 | INFO | TorchDynamo attempted to trace the following frames: [
+
+]
+20:02:23 | INFO | TorchDynamo compilation metrics:
+Function    Runtimes (s)
+----------  --------------
+20:03:59 | INFO | Running with seed: 42
+20:03:59 | INFO | Running with parameters:
+20:03:59 | INFO | lr: 0.001
+20:03:59 | INFO | batch_size: 1000
+20:03:59 | INFO | num_epochs: 200
+20:03:59 | INFO | pos_ratio: 0.3
+20:03:59 | INFO | dropout: 0.1
+20:03:59 | INFO | layers: [1536, 1024, 819, 10, 1]
+20:03:59 | INFO | step_size: 40
+20:03:59 | INFO | gamma: 0.95
+20:03:59 | INFO | log_interval: 10
+20:03:59 | INFO | sliding_window: 5
+20:03:59 | INFO | use_loader: False
+20:03:59 | INFO | emb_comb_strategy: concat
+20:03:59 | INFO | Loading data
+20:03:59 | INFO | Loading compressed file data/model/heplain/word-embs.2020.pkl.gz
+20:04:00 | INFO | Loading compressed file data/model/heplain/word-embs.2023.pkl.gz
+20:04:01 | INFO | compile_threads set to 1 for win32
+20:04:02 | INFO | Training model
+20:04:02 | INFO | Epoch: 10, Loss: 0.6002, AUC: 0.6249, TP: 9, FP: 4299, FN: 1, TN: 691
+20:04:02 | INFO | Saving checkpoint to data/model/heplain/model.pt.10
+20:04:02 | INFO | Epoch: 20, Loss: 0.5563, AUC: 0.6729, TP: 9, FP: 3287, FN: 1, TN: 1703
+20:04:02 | INFO | Saving checkpoint to data/model/heplain/model.pt.20
+20:04:03 | INFO | Epoch: 30, Loss: 0.5685, AUC: 0.6987, TP: 6, FP: 1347, FN: 4, TN: 3643
+20:04:03 | INFO | Saving checkpoint to data/model/heplain/model.pt.30
+20:04:03 | INFO | Epoch: 40, Loss: 0.5477, AUC: 0.6778, TP: 4, FP: 947, FN: 6, TN: 4043
+20:04:03 | INFO | Saving checkpoint to data/model/heplain/model.pt.40
+20:04:03 | INFO | Epoch: 50, Loss: 0.5354, AUC: 0.6696, TP: 5, FP: 1324, FN: 5, TN: 3666
+20:04:03 | INFO | Saving checkpoint to data/model/heplain/model.pt.50
+20:04:04 | INFO | Epoch: 60, Loss: 0.5027, AUC: 0.6906, TP: 4, FP: 478, FN: 6, TN: 4512
+20:04:04 | INFO | Saving checkpoint to data/model/heplain/model.pt.60
+20:04:04 | INFO | Epoch: 70, Loss: 0.5106, AUC: 0.7201, TP: 4, FP: 796, FN: 6, TN: 4194
+20:04:04 | INFO | Saving checkpoint to data/model/heplain/model.pt.70
+20:04:04 | INFO | Epoch: 80, Loss: 0.5035, AUC: 0.6773, TP: 4, FP: 833, FN: 6, TN: 4157
+20:04:04 | INFO | Saving checkpoint to data/model/heplain/model.pt.80
+20:04:05 | INFO | Epoch: 90, Loss: 0.5112, AUC: 0.6985, TP: 4, FP: 819, FN: 6, TN: 4171
+20:04:05 | INFO | Saving checkpoint to data/model/heplain/model.pt.90
+20:04:05 | INFO | Epoch: 100, Loss: 0.5134, AUC: 0.6154, TP: 3, FP: 825, FN: 7, TN: 4165
+20:04:05 | INFO | Saving checkpoint to data/model/heplain/model.pt.100
+20:04:05 | INFO | Epoch: 110, Loss: 0.4981, AUC: 0.6656, TP: 3, FP: 877, FN: 7, TN: 4113
+20:04:05 | INFO | Saving checkpoint to data/model/heplain/model.pt.110
+20:04:05 | INFO | Epoch: 120, Loss: 0.4920, AUC: 0.6767, TP: 3, FP: 1006, FN: 7, TN: 3984
+20:04:05 | INFO | Saving checkpoint to data/model/heplain/model.pt.120
+20:04:06 | INFO | Epoch: 130, Loss: 0.4802, AUC: 0.6096, TP: 4, FP: 963, FN: 6, TN: 4027
+20:04:06 | INFO | Saving checkpoint to data/model/heplain/model.pt.130
+20:04:06 | INFO | Epoch: 140, Loss: 0.4780, AUC: 0.6455, TP: 4, FP: 742, FN: 6, TN: 4248
+20:04:06 | INFO | Saving checkpoint to data/model/heplain/model.pt.140
+20:04:06 | INFO | Epoch: 150, Loss: 0.4658, AUC: 0.6785, TP: 5, FP: 764, FN: 5, TN: 4226
+20:04:06 | INFO | Saving checkpoint to data/model/heplain/model.pt.150
+20:04:07 | INFO | Epoch: 160, Loss: 0.4705, AUC: 0.6521, TP: 5, FP: 724, FN: 5, TN: 4266
+20:04:07 | INFO | Saving checkpoint to data/model/heplain/model.pt.160
+20:04:07 | INFO | Epoch: 170, Loss: 0.4673, AUC: 0.6738, TP: 4, FP: 1154, FN: 6, TN: 3836
+20:04:07 | INFO | Saving checkpoint to data/model/heplain/model.pt.170
+20:04:07 | INFO | Epoch: 180, Loss: 0.4623, AUC: 0.6191, TP: 3, FP: 856, FN: 7, TN: 4134
+20:04:07 | INFO | Saving checkpoint to data/model/heplain/model.pt.180
+20:04:07 | INFO | Epoch: 190, Loss: 0.4599, AUC: 0.6373, TP: 3, FP: 807, FN: 7, TN: 4183
+20:04:07 | INFO | Saving checkpoint to data/model/heplain/model.pt.190
+20:04:08 | INFO | Epoch: 200, Loss: 0.4621, AUC: 0.7160, TP: 4, FP: 928, FN: 6, TN: 4062
+20:04:08 | INFO | Saving checkpoint to data/model/heplain/model.pt.200
+20:04:08 | INFO | TorchDynamo attempted to trace the following frames: [
+
+]
+20:04:08 | INFO | TorchDynamo compilation metrics:
+Function    Runtimes (s)
+----------  --------------

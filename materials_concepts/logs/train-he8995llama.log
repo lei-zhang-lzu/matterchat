@@ -1,0 +1,65 @@
+16:05:16 | INFO | Running with seed: 42
+16:05:16 | INFO | Running with parameters:
+16:05:16 | INFO | lr: 0.001
+16:05:16 | INFO | batch_size: 1000
+16:05:16 | INFO | num_epochs: 200
+16:05:16 | INFO | pos_ratio: 0.3
+16:05:16 | INFO | dropout: 0.1
+16:05:16 | INFO | layers: [1536, 1024, 819, 10, 1]
+16:05:16 | INFO | step_size: 40
+16:05:16 | INFO | gamma: 0.95
+16:05:16 | INFO | log_interval: 10
+16:05:16 | INFO | sliding_window: 5
+16:05:16 | INFO | use_loader: False
+16:05:16 | INFO | emb_comb_strategy: concat
+16:05:16 | INFO | Loading data
+16:05:16 | INFO | Loading compressed file data/model/he8995llama/word-embs.2020.pkl.gz
+16:05:16 | INFO | Loading compressed file data/model/he8995llama/word-embs.2023.pkl.gz
+16:05:17 | INFO | compile_threads set to 1 for win32
+16:05:17 | INFO | Training model
+16:05:18 | INFO | Epoch: 10, Loss: 0.5823, AUC: 0.6117, TP: 51, FP: 3807, FN: 8, TN: 1134
+16:05:18 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.10
+16:05:18 | INFO | Epoch: 20, Loss: 0.5377, AUC: 0.6627, TP: 43, FP: 2462, FN: 16, TN: 2479
+16:05:18 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.20
+16:05:19 | INFO | Epoch: 30, Loss: 0.5088, AUC: 0.6866, TP: 30, FP: 1233, FN: 29, TN: 3708
+16:05:19 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.30
+16:05:19 | INFO | Epoch: 40, Loss: 0.5027, AUC: 0.7187, TP: 35, FP: 1146, FN: 24, TN: 3795
+16:05:19 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.40
+16:05:19 | INFO | Epoch: 50, Loss: 0.4826, AUC: 0.6963, TP: 20, FP: 706, FN: 39, TN: 4235
+16:05:19 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.50
+16:05:20 | INFO | Epoch: 60, Loss: 0.4704, AUC: 0.6930, TP: 38, FP: 1365, FN: 21, TN: 3576
+16:05:20 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.60
+16:05:20 | INFO | Epoch: 70, Loss: 0.4766, AUC: 0.7015, TP: 30, FP: 1130, FN: 29, TN: 3811
+16:05:20 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.70
+16:05:20 | INFO | Epoch: 80, Loss: 0.4565, AUC: 0.7273, TP: 41, FP: 1486, FN: 18, TN: 3455
+16:05:20 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.80
+16:05:20 | INFO | Epoch: 90, Loss: 0.4674, AUC: 0.7136, TP: 28, FP: 879, FN: 31, TN: 4062
+16:05:20 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.90
+16:05:21 | INFO | Epoch: 100, Loss: 0.4438, AUC: 0.7089, TP: 37, FP: 1379, FN: 22, TN: 3562
+16:05:21 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.100
+16:05:21 | INFO | Epoch: 110, Loss: 0.4559, AUC: 0.7095, TP: 38, FP: 1447, FN: 21, TN: 3494
+16:05:21 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.110
+16:05:21 | INFO | Epoch: 120, Loss: 0.4368, AUC: 0.7023, TP: 36, FP: 1536, FN: 23, TN: 3405
+16:05:21 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.120
+16:05:22 | INFO | Epoch: 130, Loss: 0.4307, AUC: 0.7282, TP: 34, FP: 1202, FN: 25, TN: 3739
+16:05:22 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.130
+16:05:22 | INFO | Epoch: 140, Loss: 0.4535, AUC: 0.7058, TP: 39, FP: 1698, FN: 20, TN: 3243
+16:05:22 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.140
+16:05:22 | INFO | Epoch: 150, Loss: 0.4083, AUC: 0.6914, TP: 22, FP: 881, FN: 37, TN: 4060
+16:05:22 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.150
+16:05:22 | INFO | Epoch: 160, Loss: 0.4137, AUC: 0.7031, TP: 38, FP: 1757, FN: 21, TN: 3184
+16:05:22 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.160
+16:05:23 | INFO | Epoch: 170, Loss: 0.4073, AUC: 0.6975, TP: 33, FP: 1252, FN: 26, TN: 3689
+16:05:23 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.170
+16:05:23 | INFO | Epoch: 180, Loss: 0.4034, AUC: 0.6930, TP: 32, FP: 1158, FN: 27, TN: 3783
+16:05:23 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.180
+16:05:23 | INFO | Epoch: 190, Loss: 0.3913, AUC: 0.7145, TP: 40, FP: 1586, FN: 19, TN: 3355
+16:05:23 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.190
+16:05:24 | INFO | Epoch: 200, Loss: 0.3989, AUC: 0.7091, TP: 36, FP: 1228, FN: 23, TN: 3713
+16:05:24 | INFO | Saving checkpoint to data/model/he8995llama/model.pt.200
+16:05:24 | INFO | TorchDynamo attempted to trace the following frames: [
+
+]
+16:05:24 | INFO | TorchDynamo compilation metrics:
+Function    Runtimes (s)
+----------  --------------

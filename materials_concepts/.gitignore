@@ -1,0 +1,25 @@
+# Python / local caches
+__pycache__/
+*.py[cod]
+.DS_Store
+.pixi/
+
+# Base Qwen2.5-3B-Instruct weights. Each shard is over GitHub's 100 MB limit.
+# Download Qwen/Qwen2.5-3B-Instruct into data/llama_he/models/ before training or inference.
+data/llama_he/models/**/*.safetensors
+
+# Per-epoch link-prediction snapshots. The saved model.pt in each run is kept.
+data/model/**/model.pt.[0-9]*
+
+# Uncompressed works table is 107 MB. The gzip copy is tracked instead.
+data/table/high-entropy.works.csv
+
+# Derived embedding caches and table backups. The final model.pt, word embeddings
+# in data/model, concept tags, and the gzipped works table are kept.
+data/embeddings/
+data/embeddings_*/
+data/table/**/*bak*
+
+# Intermediate QLoRA checkpoints. The adapter at each output directory root is kept.
+data/llama_he/qlora_out_official/checkpoint-*/
+data/llama_he/qlora_out_qwen3b/checkpoint-*/

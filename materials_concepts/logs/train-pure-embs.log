@@ -1,0 +1,105 @@
+10:11:11 | INFO | Running with seed: 42
+10:11:11 | INFO | Running with parameters:
+10:11:11 | INFO | lr: 0.001
+10:11:11 | INFO | batch_size: 1000
+10:11:11 | INFO | num_epochs: 400
+10:11:11 | INFO | pos_ratio: 0.3
+10:11:11 | INFO | dropout: 0.1
+10:11:11 | INFO | layers: [1536, 1024, 819, 10, 1]
+10:11:11 | INFO | step_size: 40
+10:11:11 | INFO | gamma: 0.95
+10:11:11 | INFO | log_interval: 10
+10:11:11 | INFO | sliding_window: 5
+10:11:11 | INFO | use_loader: False
+10:11:11 | INFO | emb_comb_strategy: concat
+10:11:11 | INFO | Loading data
+10:11:11 | INFO | Loading compressed file data/model/combi/word-embs.2016.M.pkl.gz
+10:11:11 | INFO | Loading compressed file data/model/combi/word-embs.2019.M.pkl.gz
+10:11:12 | INFO | compile_threads set to 1 for win32
+10:11:13 | INFO | Training model
+10:11:13 | INFO | Epoch: 10, Loss: 0.5560, AUC: 0.6343, TP: 1, FP: 1093, FN: 0, TN: 906
+10:11:13 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.10
+10:11:13 | INFO | Epoch: 20, Loss: 0.5267, AUC: 0.8064, TP: 1, FP: 826, FN: 0, TN: 1173
+10:11:13 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.20
+10:11:14 | INFO | Epoch: 30, Loss: 0.4921, AUC: 0.8509, TP: 1, FP: 590, FN: 0, TN: 1409
+10:11:14 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.30
+10:11:14 | INFO | Epoch: 40, Loss: 0.4633, AUC: 0.9270, TP: 1, FP: 378, FN: 0, TN: 1621
+10:11:14 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.40
+10:11:14 | INFO | Epoch: 50, Loss: 0.4428, AUC: 0.9125, TP: 1, FP: 256, FN: 0, TN: 1743
+10:11:14 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.50
+10:11:14 | INFO | Epoch: 60, Loss: 0.4277, AUC: 0.9590, TP: 1, FP: 266, FN: 0, TN: 1733
+10:11:14 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.60
+10:11:15 | INFO | Epoch: 70, Loss: 0.4126, AUC: 0.9850, TP: 1, FP: 256, FN: 0, TN: 1743
+10:11:15 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.70
+10:11:15 | INFO | Epoch: 80, Loss: 0.4015, AUC: 0.9075, TP: 1, FP: 337, FN: 0, TN: 1662
+10:11:15 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.80
+10:11:15 | INFO | Epoch: 90, Loss: 0.3904, AUC: 0.9100, TP: 1, FP: 372, FN: 0, TN: 1627
+10:11:15 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.90
+10:11:15 | INFO | Epoch: 100, Loss: 0.3819, AUC: 0.9110, TP: 1, FP: 406, FN: 0, TN: 1593
+10:11:15 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.100
+10:11:15 | INFO | Epoch: 110, Loss: 0.3787, AUC: 0.9320, TP: 1, FP: 338, FN: 0, TN: 1661
+10:11:15 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.110
+10:11:16 | INFO | Epoch: 120, Loss: 0.3595, AUC: 0.9780, TP: 1, FP: 397, FN: 0, TN: 1602
+10:11:16 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.120
+10:11:16 | INFO | Epoch: 130, Loss: 0.3567, AUC: 0.9245, TP: 1, FP: 369, FN: 0, TN: 1630
+10:11:16 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.130
+10:11:16 | INFO | Epoch: 140, Loss: 0.3601, AUC: 0.9530, TP: 1, FP: 435, FN: 0, TN: 1564
+10:11:16 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.140
+10:11:16 | INFO | Epoch: 150, Loss: 0.3494, AUC: 0.9330, TP: 1, FP: 458, FN: 0, TN: 1541
+10:11:16 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.150
+10:11:17 | INFO | Epoch: 160, Loss: 0.3387, AUC: 0.9120, TP: 1, FP: 352, FN: 0, TN: 1647
+10:11:17 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.160
+10:11:17 | INFO | Epoch: 170, Loss: 0.3313, AUC: 0.9560, TP: 1, FP: 429, FN: 0, TN: 1570
+10:11:17 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.170
+10:11:17 | INFO | Epoch: 180, Loss: 0.3247, AUC: 0.9585, TP: 1, FP: 523, FN: 0, TN: 1476
+10:11:17 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.180
+10:11:17 | INFO | Epoch: 190, Loss: 0.3220, AUC: 0.9555, TP: 1, FP: 567, FN: 0, TN: 1432
+10:11:17 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.190
+10:11:18 | INFO | Epoch: 200, Loss: 0.3232, AUC: 0.9765, TP: 1, FP: 488, FN: 0, TN: 1511
+10:11:18 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.200
+10:11:18 | INFO | Epoch: 210, Loss: 0.3144, AUC: 0.9670, TP: 1, FP: 376, FN: 0, TN: 1623
+10:11:18 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.210
+10:11:18 | INFO | Epoch: 220, Loss: 0.3088, AUC: 0.9735, TP: 1, FP: 516, FN: 0, TN: 1483
+10:11:18 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.220
+10:11:18 | INFO | Epoch: 230, Loss: 0.3092, AUC: 0.9560, TP: 1, FP: 389, FN: 0, TN: 1610
+10:11:18 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.230
+10:11:18 | INFO | Epoch: 240, Loss: 0.2983, AUC: 0.9650, TP: 1, FP: 398, FN: 0, TN: 1601
+10:11:18 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.240
+10:11:19 | INFO | Epoch: 250, Loss: 0.2926, AUC: 0.9400, TP: 1, FP: 384, FN: 0, TN: 1615
+10:11:19 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.250
+10:11:19 | INFO | Epoch: 260, Loss: 0.2937, AUC: 0.9820, TP: 1, FP: 547, FN: 0, TN: 1452
+10:11:19 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.260
+10:11:19 | INFO | Epoch: 270, Loss: 0.2945, AUC: 0.9740, TP: 1, FP: 297, FN: 0, TN: 1702
+10:11:19 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.270
+10:11:19 | INFO | Epoch: 280, Loss: 0.2938, AUC: 0.9445, TP: 1, FP: 425, FN: 0, TN: 1574
+10:11:19 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.280
+10:11:20 | INFO | Epoch: 290, Loss: 0.2839, AUC: 0.9965, TP: 1, FP: 527, FN: 0, TN: 1472
+10:11:20 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.290
+10:11:20 | INFO | Epoch: 300, Loss: 0.2798, AUC: 0.9885, TP: 1, FP: 405, FN: 0, TN: 1594
+10:11:20 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.300
+10:11:20 | INFO | Epoch: 310, Loss: 0.2804, AUC: 0.9675, TP: 1, FP: 367, FN: 0, TN: 1632
+10:11:20 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.310
+10:11:20 | INFO | Epoch: 320, Loss: 0.2698, AUC: 0.9715, TP: 1, FP: 433, FN: 0, TN: 1566
+10:11:20 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.320
+10:11:21 | INFO | Epoch: 330, Loss: 0.2752, AUC: 0.9800, TP: 1, FP: 450, FN: 0, TN: 1549
+10:11:21 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.330
+10:11:21 | INFO | Epoch: 340, Loss: 0.2746, AUC: 0.9660, TP: 1, FP: 657, FN: 0, TN: 1342
+10:11:21 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.340
+10:11:21 | INFO | Epoch: 350, Loss: 0.2674, AUC: 0.9615, TP: 1, FP: 364, FN: 0, TN: 1635
+10:11:21 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.350
+10:11:21 | INFO | Epoch: 360, Loss: 0.2670, AUC: 0.9520, TP: 1, FP: 394, FN: 0, TN: 1605
+10:11:21 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.360
+10:11:22 | INFO | Epoch: 370, Loss: 0.2623, AUC: 0.9600, TP: 1, FP: 540, FN: 0, TN: 1459
+10:11:22 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.370
+10:11:22 | INFO | Epoch: 380, Loss: 0.2636, AUC: 0.9700, TP: 1, FP: 462, FN: 0, TN: 1537
+10:11:22 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.380
+10:11:22 | INFO | Epoch: 390, Loss: 0.2537, AUC: 0.9795, TP: 1, FP: 390, FN: 0, TN: 1609
+10:11:22 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.390
+10:11:22 | INFO | Epoch: 400, Loss: 0.2551, AUC: 0.9480, TP: 1, FP: 586, FN: 0, TN: 1413
+10:11:22 | INFO | Saving checkpoint to data/model/pure_embs/model.pt.400
+10:11:22 | INFO | TorchDynamo attempted to trace the following frames: [
+
+]
+10:11:22 | INFO | TorchDynamo compilation metrics:
+Function    Runtimes (s)
+----------  --------------

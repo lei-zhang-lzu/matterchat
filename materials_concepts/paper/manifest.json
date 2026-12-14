@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "generated_at": "2026-12-01T06:18:37.885Z",
+  "request": {
+    "topic": "",
+    "title": "",
+    "dois": [
+      "10.1038/s42256-026-01206-y"
+    ],
+    "pdf_url": "",
+    "si_requested": true,
+    "language_override": "",
+    "route_override": "",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 36.3
+  },
+  "results": [
+    {
+      "doi": "10.1038/s42256-026-01206-y",
+      "title": "Predicting new research directions in materials science using large language models and concept graphs",
+      "language": "en",
+      "publisher": "Springer Science and Business Media LLC",
+      "route": "open_access",
+      "route_reason": "article_level_oa",
+      "si_requested": true,
+      "status": "open_access_downloaded",
+      "provider": "open_access",
+      "accessMode": "open_access",
+      "oaEvidence": {
+        "source": "publisher_oa",
+        "url": "https://www.nature.com/articles/s42256-026-01206-y.pdf",
+        "format": "pdf",
+        "version": "publishedVersion",
+        "license": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "ok": true,
+      "file": "F:\\cursor_project\\cursor_project\\materials_concepts\\paper\\PDFs\\Predicting_new_research_directions_in_materials_science_using_large_language_models_and_concept_graphs.pdf",
+      "bytes": 3653867,
+      "sha256": "0ab6d417de47f136378f39321f0727c437c5e6cdea13375584468a4058abd681",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://www.nature.com/articles/s42256-026-01206-y.pdf",
+      "oaAttempts": [],
+      "si": {
+        "status": "fetch_failed",
+        "count": 0,
+        "reason": "CDP proxy not reachable at http://127.0.0.1:3456 (TypeError).\n  Start: node <web-access>/scripts/check-deps.mjs\n  Verify: chrome://inspect/#remote-debugging -> "
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+13:01:58 | INFO | Running with seed: 42
+13:01:58 | INFO | Running with parameters:
+13:01:58 | INFO | lr: 0.001
+13:01:58 | INFO | batch_size: 1000
+13:01:58 | INFO | num_epochs: 200
+13:01:58 | INFO | pos_ratio: 0.3
+13:01:58 | INFO | dropout: 0.1
+13:01:58 | INFO | layers: [1536, 1024, 819, 10, 1]
+13:01:58 | INFO | step_size: 40
+13:01:58 | INFO | gamma: 0.95
+13:01:58 | INFO | log_interval: 10
+13:01:58 | INFO | sliding_window: 5
+13:01:58 | INFO | use_loader: False
+13:01:58 | INFO | emb_comb_strategy: concat
+13:01:58 | INFO | Loading data
+13:01:58 | INFO | Loading compressed file data/model/he1y/word-embs.2024.pkl.gz
+13:01:59 | INFO | Loading compressed file data/model/he1y/word-embs.2025.pkl.gz
+13:02:00 | INFO | compile_threads set to 1 for win32
+13:02:00 | INFO | Training model
+13:02:01 | INFO | TorchDynamo attempted to trace the following frames: [
+
+]
+13:02:01 | INFO | TorchDynamo compilation metrics:
+Function    Runtimes (s)
+----------  --------------
+13:02:58 | INFO | Running with seed: 42
+13:02:58 | INFO | Running with parameters:
+13:02:58 | INFO | lr: 0.001
+13:02:58 | INFO | batch_size: 1000
+13:02:58 | INFO | num_epochs: 200
+13:02:58 | INFO | pos_ratio: 0.3
+13:02:58 | INFO | dropout: 0.1
+13:02:58 | INFO | layers: [1536, 1024, 819, 10, 1]
+13:02:58 | INFO | step_size: 40
+13:02:58 | INFO | gamma: 0.95
+13:02:58 | INFO | log_interval: 10
+13:02:58 | INFO | sliding_window: 5
+13:02:58 | INFO | use_loader: False
+13:02:58 | INFO | emb_comb_strategy: concat
+13:02:58 | INFO | Loading data
+13:02:58 | INFO | Loading compressed file data/model/he1y/word-embs.2024.pkl.gz
+13:02:58 | INFO | Loading compressed file data/model/he1y/word-embs.2025.pkl.gz
+13:02:59 | INFO | compile_threads set to 1 for win32
+13:03:00 | INFO | Training model
+13:03:01 | INFO | Epoch: 10, Loss: 0.6144, AUC: 0.6552, TP: 43, FP: 27885, FN: 6, TN: 7066
+13:03:01 | INFO | Saving checkpoint to data/model/he1y/model.pt.10
+13:03:02 | INFO | Epoch: 20, Loss: 0.5820, AUC: 0.6793, TP: 40, FP: 24539, FN: 9, TN: 10412
+13:03:02 | INFO | Saving checkpoint to data/model/he1y/model.pt.20
+13:03:02 | INFO | Epoch: 30, Loss: 0.5377, AUC: 0.6248, TP: 33, FP: 20549, FN: 16, TN: 14402
+13:03:02 | INFO | Saving checkpoint to data/model/he1y/model.pt.30
+13:03:03 | INFO | Epoch: 40, Loss: 0.5297, AUC: 0.6587, TP: 29, FP: 11039, FN: 20, TN: 23912
+13:03:03 | INFO | Saving checkpoint to data/model/he1y/model.pt.40
+13:03:04 | INFO | Epoch: 50, Loss: 0.4940, AUC: 0.6553, TP: 24, FP: 8406, FN: 25, TN: 26545
+13:03:04 | INFO | Saving checkpoint to data/model/he1y/model.pt.50
+13:03:05 | INFO | Epoch: 60, Loss: 0.4957, AUC: 0.6644, TP: 25, FP: 8450, FN: 24, TN: 26501
+13:03:05 | INFO | Saving checkpoint to data/model/he1y/model.pt.60
+13:03:06 | INFO | Epoch: 70, Loss: 0.4718, AUC: 0.6598, TP: 23, FP: 5928, FN: 26, TN: 29023
+13:03:06 | INFO | Saving checkpoint to data/model/he1y/model.pt.70
+13:03:07 | INFO | Epoch: 80, Loss: 0.4824, AUC: 0.6645, TP: 27, FP: 8711, FN: 22, TN: 26240
+13:03:07 | INFO | Saving checkpoint to data/model/he1y/model.pt.80
+13:03:08 | INFO | Epoch: 90, Loss: 0.4589, AUC: 0.6745, TP: 25, FP: 8269, FN: 24, TN: 26682
+13:03:08 | INFO | Saving checkpoint to data/model/he1y/model.pt.90
+13:03:09 | INFO | Epoch: 100, Loss: 0.4538, AUC: 0.6388, TP: 24, FP: 5721, FN: 25, TN: 29230
+13:03:09 | INFO | Saving checkpoint to data/model/he1y/model.pt.100
+13:03:10 | INFO | Epoch: 110, Loss: 0.4206, AUC: 0.6518, TP: 22, FP: 7029, FN: 27, TN: 27922
+13:03:10 | INFO | Saving checkpoint to data/model/he1y/model.pt.110
+13:03:11 | INFO | Epoch: 120, Loss: 0.4350, AUC: 0.6545, TP: 21, FP: 6105, FN: 28, TN: 28846
+13:03:11 | INFO | Saving checkpoint to data/model/he1y/model.pt.120
+13:03:12 | INFO | Epoch: 130, Loss: 0.4296, AUC: 0.6193, TP: 23, FP: 7742, FN: 26, TN: 27209
+13:03:12 | INFO | Saving checkpoint to data/model/he1y/model.pt.130
+13:03:13 | INFO | Epoch: 140, Loss: 0.4259, AUC: 0.6279, TP: 22, FP: 6571, FN: 27, TN: 28380
+13:03:13 | INFO | Saving checkpoint to data/model/he1y/model.pt.140
+13:03:14 | INFO | Epoch: 150, Loss: 0.4061, AUC: 0.6503, TP: 27, FP: 8441, FN: 22, TN: 26510
+13:03:14 | INFO | Saving checkpoint to data/model/he1y/model.pt.150
+13:03:15 | INFO | Epoch: 160, Loss: 0.4000, AUC: 0.6727, TP: 23, FP: 6008, FN: 26, TN: 28943
+13:03:15 | INFO | Saving checkpoint to data/model/he1y/model.pt.160
+13:03:16 | INFO | Epoch: 170, Loss: 0.3964, AUC: 0.6643, TP: 25, FP: 7145, FN: 24, TN: 27806
+13:03:16 | INFO | Saving checkpoint to data/model/he1y/model.pt.170
+13:03:17 | INFO | Epoch: 180, Loss: 0.3964, AUC: 0.6470, TP: 20, FP: 5330, FN: 29, TN: 29621
+13:03:17 | INFO | Saving checkpoint to data/model/he1y/model.pt.180
+13:03:17 | INFO | Epoch: 190, Loss: 0.3820, AUC: 0.6477, TP: 22, FP: 7198, FN: 27, TN: 27753
+13:03:17 | INFO | Saving checkpoint to data/model/he1y/model.pt.190
+13:03:18 | INFO | Epoch: 200, Loss: 0.3806, AUC: 0.6629, TP: 23, FP: 6364, FN: 26, TN: 28587
+13:03:18 | INFO | Saving checkpoint to data/model/he1y/model.pt.200
+13:03:18 | INFO | TorchDynamo attempted to trace the following frames: [
+
+]
+13:03:18 | INFO | TorchDynamo compilation metrics:
+Function    Runtimes (s)
+----------  --------------

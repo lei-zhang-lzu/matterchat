@@ -1,0 +1,15 @@
+2026-12-06 18:40:06 waiting for plain library download
+2026-12-06 20:56:56 collector not running, resuming download
+2026-12-06 23:49:34 download finished
+2026-12-06 23:49:36 3B inference on unlabeled papers
+2026-12-06 23:51:54 waiting for plain library download
+2026-12-06 23:51:54 download finished
+2026-12-06 23:51:56 3B inference on unlabeled papers
+2026-12-08 19:49:28 clean tags
+2026-12-08 19:49:39 apply tags
+2026-12-08 19:49:43 graph on 58186 works
+2026-12-08 19:49:48 create_data
+2026-12-08 19:49:56 MatSciBERT encode end=58186
+2026-12-08 19:57:09 average embeddings
+2026-12-08 20:01:16 train
+2026-12-08 20:04:17 DONE heplain

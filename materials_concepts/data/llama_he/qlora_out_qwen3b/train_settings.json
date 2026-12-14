@@ -1,0 +1,11 @@
+{
+  "train_csv": "data\\llama_he\\train_merged.csv",
+  "model": "F:\\cursor_project\\cursor_project\\materials_concepts\\data\\llama_he\\models\\models\\Qwen--Qwen2.5-3B-Instruct\\snapshots\\master",
+  "out_dir": "data\\llama_he\\qlora_out_qwen3b",
+  "epochs": 3,
+  "lr": 0.0005,
+  "max_length": 1024,
+  "batch_size": 1,
+  "grad_accum": 8,
+  "seed": 42
+}

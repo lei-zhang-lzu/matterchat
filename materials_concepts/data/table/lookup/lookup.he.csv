@@ -1,0 +1,5016 @@
+id,concept,count,in_graph
+0,"), oxygen evolution reaction",6,True
+1,.% al,3,True
+2,2d high,4,True
+3,2d materials,6,True
+4,2p band center,3,True
+5,316l stainless steel,5,True
+6,3cocrfeni high,3,True
+7,3d transition metals,4,True
+8,3o4 heo,7,True
+9,3o4 high,4,True
+10,3o4 high entropy oxide,5,True
+11,3o4 nanoparticles,3,True
+12,3o4 powders,4,True
+13,4v alloy,4,True
+14,5ni high,3,True
+15,Al0.2Co1.5CrFeNi1.5Ti0.5,3,True
+16,Al0.3CoCrFeNi,10,True
+17,Al0.3CrFeCoNi,3,True
+18,Al0.5CoCrFeNi,3,True
+19,Al0.6CoCrFeNi,3,True
+20,Al0.7CoCrFeNi,4,True
+21,Al2O3,182,True
+22,Al5O12,10,True
+23,AlB2,9,True
+24,AlC,7,True
+25,AlCoCrCu0.5FeNi,4,True
+26,AlCoCrCuFeNi,4,True
+27,AlCoCrFeNi,53,True
+28,AlCoCrFeNi2.1,15,True
+29,AlCoCrFeNiTi,10,True
+30,AlCoCrFeNiTi0.5,5,True
+31,AlCoCrNi,3,True
+32,AlCrFeCoNi,9,True
+33,AlCrFeCoNiCu,3,True
+34,AlCrFeMnNi,4,True
+35,AlCrFeNi,4,True
+36,AlCrMo,3,True
+37,AlCrNbSiTiN,6,True
+38,AlCrNbTaTi,3,True
+39,AlN,17,True
+40,AlNbO4,4,True
+41,AlNi,13,True
+42,Al₂O₃,6,True
+43,B2O17,5,True
+44,B2O3,4,True
+45,B2O7,7,True
+46,B4C,29,True
+47,BC,6,True
+48,BCN,5,True
+49,BN,12,True
+50,BaCO3,3,True
+51,BaF2,4,True
+52,BaTiO3,25,True
+53,Bi0.5Na0.5TiO3,13,True
+54,Bi2O3,7,True
+55,BiFeO3,4,True
+56,BiVO4,4,True
+57,C3H6,5,True
+58,C3N4,4,True
+59,CBS,3,True
+60,CH,9,True
+61,CH4,25,True
+62,CN,4,True
+63,CNTs,9,True
+64,CO,110,True
+65,CO2,143,True
+66,COF,10,True
+67,CO₂,5,True
+68,CP,12,True
+69,CPTi,4,True
+70,CS,9,True
+71,CSH,3,True
+72,CSP,3,True
+73,CV,11,True
+74,CaCO3,4,True
+75,CaCl2,4,True
+76,CaF2,6,True
+77,CaO,12,True
+78,CdS,4,True
+79,Ce2O7,5,True
+80,CeO,3,True
+81,CeO2,36,True
+82,Co0.1Mn0.1O2,4,True
+83,Co2B,4,True
+84,Co3O4,18,True
+85,CoAl2O4,4,True
+86,CoCr2O4,3,True
+87,CoCrCuFeNi,8,True
+88,CoCrFeMnNi,68,True
+89,CoCrFeNi,65,True
+90,CoCrFeNiAl,9,True
+91,CoCrFeNiAl0.5,3,True
+92,CoCrFeNiMn,36,True
+93,CoCrFeNiMo,6,True
+94,CoCrFeNiNb,5,True
+95,CoCrFeNiSi,3,True
+96,CoCrFeNiTi0.5,4,True
+97,CoCrNi,9,True
+98,CoF,3,True
+99,CoFe,3,True
+100,CoFe2O4,5,True
+101,CoFeNiMnCr,3,True
+102,CoNi,7,True
+103,CoNiFeMnCr,8,True
+104,CoNiV,4,True
+105,CoO,20,True
+106,CoO3,3,True
+107,CoV,3,True
+108,Cr23C6,12,True
+109,Cr2B,3,True
+110,Cr2Nb,5,True
+111,Cr2O3,106,True
+112,Cr3C2,8,True
+113,Cr5B3,4,True
+114,Cr7C3,19,True
+115,CrB,7,True
+116,CrCoNi,8,True
+117,CrFe,7,True
+118,CrFeCoNi,13,True
+119,CrFeNi,4,True
+120,CrMnFeCoNi,35,True
+121,CrMo,5,True
+122,CrN,14,True
+123,CrNbO4,8,True
+124,CrNbTaTiW,3,True
+125,CrO,3,True
+126,CrO3,3,True
+127,CrTaO4,12,True
+128,Cr₂O₃,3,True
+129,CsCl,3,True
+130,Cu2O,8,True
+131,CuNi,3,True
+132,CuO,41,True
+133,CuO4,3,True
+134,Dy2Ti2O7,3,True
+135,FC,8,True
+136,FN,4,True
+137,FSW,6,True
+138,Fe2B,7,True
+139,Fe2Nb,3,True
+140,Fe2O3,32,True
+141,Fe3O4,27,True
+142,Fe4N,3,True
+143,Fe50Mn30Co10Cr10,4,True
+144,FeB,5,True
+145,FeCl3,4,True
+146,FeCo,5,True
+147,FeCoCrNi,12,True
+148,FeCoCrNiAl,10,True
+149,FeCoCrNiAl0.3,3,True
+150,FeCoCrNiMn,9,True
+151,FeCoNi,9,True
+152,FeCoNiCr,4,True
+153,FeCoNiCrAl,5,True
+154,FeCoNiCrMn,10,True
+155,FeCoNiCrMo,5,True
+156,FeCoNiCuMn,3,True
+157,FeCoNiCuPt,3,True
+158,FeCr,10,True
+159,FeCr2O4,3,True
+160,FeN,5,True
+161,FeNi,6,True
+162,FeNiCoCrMo0.5Al1.3,3,True
+163,FeO,12,True
+164,FeSi,3,True
+165,Ga2O3,8,True
+166,Gd2O3,6,True
+167,Gd2Zr2O7,3,True
+168,Gd3Ga5O12,3,True
+169,GeO2,6,True
+170,H2O,54,True
+171,H2O2,27,True
+172,H2SO4,38,True
+173,HCP,23,True
+174,HCl,13,True
+175,HF,4,True
+176,HIP,4,True
+177,HP,3,True
+178,HPS,3,True
+179,HV,110,True
+180,HV0.1,7,True
+181,HV0.2,17,True
+182,HV0.3,4,True
+183,HV0.5,11,True
+184,HV10,6,True
+185,HV30,7,True
+186,HVOF,20,True
+187,HfB2,4,True
+188,HfC,17,True
+189,HfN,3,True
+190,HfNbTaTiZr,7,True
+191,HfO2,21,True
+192,ICP,3,True
+193,IP,3,True
+194,IVB,11,True
+195,In2O3,5,True
+196,IrO2,17,True
+197,K0.5Na0.5NbO3,3,True
+198,K2O,3,True
+199,K2SO4,3,True
+200,KIC,4,True
+201,KOH,80,True
+202,La2O3,4,True
+203,La2Zr2O7,6,True
+204,LaAlO3,3,True
+205,LaMnO3,4,True
+206,Li2CO3,6,True
+207,Li2O2,3,True
+208,Li2S,6,True
+209,LiCoO2,5,True
+210,LiFePO4,6,True
+211,LiNi0.8Co0.1Mn0.1O2,3,True
+212,LiNi0.8Mn0.1Co0.1O2,3,True
+213,LiNi1,3,True
+214,LiO2,3,True
+215,LiS,8,True
+216,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O,10,True
+217,MgAl2O4,5,True
+218,MgCoNiCuZnO,4,True
+219,MgFe2O4,4,True
+220,MgH2,3,True
+221,MgO,23,True
+222,Mn2O3,8,True
+223,Mn3O4,11,True
+224,MnCr2O4,5,True
+225,MnFeCoNiCu,4,True
+226,MnO,14,True
+227,MnO2,8,True
+228,MnO3,5,True
+229,MnO6,4,True
+230,MnS,4,True
+231,Mo2C,7,True
+232,Mo4O11,3,True
+233,MoB2,4,True
+234,MoN,3,True
+235,MoNbTaW,5,True
+236,MoO2,3,True
+237,MoO3,14,True
+238,MoO4,3,True
+239,MoO6,3,True
+240,MoS2,9,True
+241,MoSi2,4,True
+242,N2O,3,True
+243,NC,7,True
+244,NCs,4,True
+245,NF,13,True
+246,NH2,4,True
+247,NH3,24,True
+248,NH4+,3,True
+249,NO,15,True
+250,NO2,13,True
+251,NO3,10,True
+252,NP,9,True
+253,NTs,3,True
+254,Na0.5TiO3,3,True
+255,Na2O,3,True
+256,Na2SO4,5,True
+257,NaCl,111,True
+258,NaNbO3,7,True
+259,NaNi0.25Fe0.15Mn0.3Ti0.1Sn0.05Co0.05Li0.1O2,3,True
+260,NaOH,8,True
+261,Nb2O5,24,True
+262,Nb2Zr6O17,3,True
+263,Nb5Si3,7,True
+264,NbB2,4,True
+265,NbC,20,True
+266,NbMoCrTiAl,4,True
+267,NbMoTaW,4,True
+268,NbN,4,True
+269,NbO7,5,True
+270,NbTi,3,True
+271,Nd2O3,4,True
+272,Ni2Si,4,True
+273,Ni3Al,3,True
+274,NiAl,7,True
+275,NiAl2O4,3,True
+276,NiCo,8,True
+277,NiCoCr,6,True
+278,NiCoCrAlY,3,True
+279,NiCoCrAlYHf,3,True
+280,NiCr,5,True
+281,NiCr2O4,7,True
+282,NiCrAlY,3,True
+283,NiFe,10,True
+284,NiFe2O4,5,True
+285,NiMn,3,True
+286,NiO,30,True
+287,NiTi,7,True
+288,OCP,3,True
+289,OH,20,True
+290,OK,3,True
+291,ON,4,True
+292,OP2,5,True
+293,OV,4,True
+294,P25TiO2,3,True
+295,PBAs,8,True
+296,PBF,4,True
+297,PBS,5,True
+298,PC,7,True
+299,PO,5,True
+300,PS,4,True
+301,PUF,11,True
+302,PbO,6,True
+303,PbTiO3,4,True
+304,PdO,5,True
+305,PtCu,5,True
+306,PtRu,5,True
+307,RhB,4,True
+308,RuIr,4,True
+309,RuO,3,True
+310,RuO2,35,True
+311,S2O8,3,True
+312,SC,6,True
+313,SEs,7,True
+314,SIB,13,True
+315,SO2,6,True
+316,SO4,4,True
+317,SOC,4,True
+318,SOFC,23,True
+319,SOFCs,15,True
+320,Si2O7,9,True
+321,Si3N4,23,True
+322,SiC,64,True
+323,SiO,5,True
+324,SiO2,44,True
+325,SiO5,7,True
+326,SnO2,7,True
+327,SrTiO3,18,True
+328,Ta2O5,16,True
+329,TaB2,3,True
+330,TaC,27,True
+331,TaMoCrTiAl,4,True
+332,TaN,4,True
+333,TaO7,4,True
+334,Ti2AlC,5,True
+335,Ti2Ni,3,True
+336,Ti2O3,3,True
+337,Ti3C2,3,True
+338,Ti5Si3,3,True
+339,Ti6Al4V,18,True
+340,TiAl,6,True
+341,TiAlN,3,True
+342,TiB,3,True
+343,TiB2,16,True
+344,TiC,48,True
+345,TiCN,3,True
+346,TiN,27,True
+347,TiNb2O7,4,True
+348,TiO,12,True
+349,TiO2,78,True
+350,TiO3,8,True
+351,TiSi2,3,True
+352,TiZr,4,True
+353,TiZrHfNbTa,7,True
+354,TiZrNb,4,True
+355,TiZrNbTa,3,True
+356,UCS,4,True
+357,UHS,3,True
+358,UO2,5,True
+359,V2O5,19,True
+360,VB,10,True
+361,VC,3,True
+362,VI,6,True
+363,VIB,7,True
+364,VN,3,True
+365,VNbMoTaW,5,True
+366,VO,4,True
+367,VO2,3,True
+368,W2C,3,True
+369,W3C,3,True
+370,WC,74,True
+371,WCCo,19,True
+372,WO3,12,True
+373,Y2O3,29,True
+374,Y2Ti2O7,3,True
+375,YHf,5,True
+376,Yb2O3,3,True
+377,Yb2Si2O7,3,True
+378,Yb3Al5O12,3,True
+379,ZnO,33,True
+380,Zr2O7,24,True
+381,ZrB2,13,True
+382,ZrC,15,True
+383,ZrN,5,True
+384,ZrO,3,True
+385,ZrO2,59,True
+386,ZrTiO4,3,True
+387,ab initio calculations,9,True
+388,ab initio molecular dynamics,8,True
+389,ablation resistance,6,True
+390,abrasive wear,47,True
+391,abrasive wear mechanism,3,True
+392,absorption bandwidth,3,True
+393,absorption performance,3,True
+394,abstract high,28,True
+395,abstract high entropy alloys,18,True
+396,abstract high entropy materials,3,True
+397,abstract refractory high,5,True
+398,abstract selective laser melting,3,True
+399,abstract single,3,True
+400,abundant active sites,9,True
+401,abundant grain boundaries,3,True
+402,abundant oxygen vacancies,16,True
+403,abundant sodium resources,3,True
+404,accelerated durability test,3,True
+405,accelerates reaction kinetics,3,True
+406,achieving carbon neutrality,3,True
+407,achieving high,5,True
+408,acid rain,3,True
+409,acidic conditions,3,True
+410,acidic oer,5,True
+411,acidic oxygen evolution reaction,12,True
+412,activating lattice oxygen,3,True
+413,activation energies,5,True
+414,activation energy,23,True
+415,activation enthalpy,3,True
+416,activation entropy,6,True
+417,active elements,3,True
+418,active learning,3,True
+419,active metal,3,True
+420,active oxidation,3,True
+421,active oxygen species,3,True
+422,active site,4,True
+423,active site density,3,True
+424,active site exposure,3,True
+425,active sites,36,True
+426,adding elements,3,True
+427,additive manufacturing,19,True
+428,adhesion strength,4,True
+429,adhesion wear,3,True
+430,adhesive wear,28,True
+431,adiabatic temperature change,8,True
+432,adsorbate evolution mechanism,13,True
+433,adsorbed layer,3,True
+434,adsorbent dosage,4,True
+435,adsorption behavior,5,True
+436,adsorption capacity,13,True
+437,adsorption energy,6,True
+438,adsorption evolution mechanism,3,True
+439,adsorption experiments,4,True
+440,adsorption isotherm,4,True
+441,adsorption isotherms,6,True
+442,adsorption kinetics,6,True
+443,adsorption performance,5,True
+444,adsorption process,24,True
+445,adsorption properties,3,True
+446,advanced anode materials,3,True
+447,advanced applications,5,True
+448,advanced characterization techniques,9,True
+449,advanced energy storage,3,True
+450,advanced engineering applications,3,True
+451,advanced high,6,True
+452,advanced manufacturing techniques,3,True
+453,advanced materials,9,True
+454,advanced metallic alloys,3,True
+455,advanced oxidation processes,4,True
+456,advanced structural materials,3,True
+457,advanced thermal barrier coatings,3,True
+458,aerospace applications,5,True
+459,air atmosphere,7,True
+460,air batteries,5,True
+461,air electrode,7,True
+462,air electrodes,3,True
+463,air plasma spraying,5,True
+464,air stability,5,True
+465,aircraft engines,3,True
+466,al addition,4,True
+467,al content,17,True
+468,al2o3 phases,3,True
+469,al2o3 scale,6,True
+470,alcocrfeni high,6,True
+471,alcocrfeni high entropy alloy,4,True
+472,alcocrfeni powder,3,True
+473,alcohol oxidation reaction,9,True
+474,alkaline conditions,5,True
+475,alkaline hydrogen evolution reaction,5,True
+476,alkaline hydrogen oxidation reaction,4,True
+477,alkaline media,7,True
+478,alkaline oxygen evolution reaction,5,True
+479,alkaline seawater,7,True
+480,alkaline solution,3,True
+481,alkaline water electrolysis,5,True
+482,alloy composition,7,True
+483,alloy compositions,3,True
+484,alloy design,7,True
+485,alloy design methodology nice,6,True
+486,alloy formation,3,True
+487,alloy obtained,3,True
+488,alloy surface,9,True
+489,alloyed powders,3,True
+490,alloying behavior,4,True
+491,alloying elements,9,True
+492,alloys exhibit,3,True
+493,alloys increased,6,True
+494,alloys resulted,3,True
+495,also calculated,4,True
+496,also confirmed,5,True
+497,also discussed,7,True
+498,also exhibits,3,True
+499,also found,6,True
+500,also investigated,5,True
+501,also known,3,True
+502,also observed,13,True
+503,also provides,3,True
+504,also show,3,True
+505,also studied,3,True
+506,also used,3,True
+507,alumina scale,3,True
+508,aluminum alloys,4,True
+509,aluminum content,5,True
+510,ambient air,6,True
+511,ambient conditions,8,True
+512,ambient pressure,4,True
+513,ambient temperature,10,True
+514,amino acids,3,True
+515,amorphous high,6,True
+516,amorphous phase,11,True
+517,amorphous phases,4,True
+518,amorphous structure,9,True
+519,analysis revealed,5,True
+520,analysis shows,3,True
+521,analyzed using x,3,True
+522,angle annular dark,3,True
+523,angle neutron scattering,3,True
+524,anion sublattice,3,True
+525,annealing temperature,7,True
+526,annealing treatment,3,True
+527,anode active material,3,True
+528,anode material,7,True
+529,anode materials,12,True
+530,anodic oxygen evolution reaction,7,True
+531,apatite structure,3,True
+532,apparent activation energy,11,True
+533,application potential,5,True
+534,application prospects,3,True
+535,applied electric field,9,True
+536,applied magnetic field,5,True
+537,approach enables,3,True
+538,approximately one order,3,True
+539,aqueous solution,7,True
+540,aqueous solutions,6,True
+541,arc additive manufacturing,3,True
+542,arc ion plating,3,True
+543,arc melting,4,True
+544,arc melting followed,3,True
+545,argon atmosphere,4,True
+546,article presents,3,True
+547,artificial neural network,6,True
+548,atmospheric plasma spraying,11,True
+549,atom catalysts,5,True
+550,atom probe tomography,15,True
+551,atomic force microscopy,11,True
+552,atomic level,7,True
+553,atomic positions,3,True
+554,atomic scale,6,True
+555,atomic size difference,4,True
+556,atomic size mismatch,4,True
+557,atomic structure,5,True
+558,atomistic simulations,3,True
+559,attracted attention due,3,True
+560,attracted considerable attention,16,True
+561,attracted considerable interest,5,True
+562,attracted considerable interest due,5,True
+563,attracted extensive attention,5,True
+564,attracted great attention,4,True
+565,attracted great attention due,3,True
+566,attracted increasing attention,5,True
+567,attracted increasing interest,5,True
+568,attracted much attention,18,True
+569,attracted much attention due,5,True
+570,attracted significant attention,14,True
+571,attracted significant attention owing,3,True
+572,attracted widespread attention,3,True
+573,attracted widespread attention due,3,True
+574,attracting increasing attention,3,True
+575,available experimental data,4,True
+576,average crystallite size,3,True
+577,average friction coefficient,9,True
+578,average friction coefficients,3,True
+579,average grain size,40,True
+580,average grain sizes,5,True
+581,average hardness,6,True
+582,average ionic radius,5,True
+583,average microhardness,7,True
+584,average particle size,17,True
+585,average particle sizes,3,True
+586,average size,11,True
+587,azo dye degradation,3,True
+588,b site,4,True
+589,b sites,4,True
+590,b2 ceramics,5,True
+591,b2 phase,8,True
+592,ball milling,13,True
+593,band center,4,True
+594,band gap,6,True
+595,band gap energies,4,True
+596,band structure,3,True
+597,base alloy,10,True
+598,base fluid,3,True
+599,based advanced oxidation processes,3,True
+600,based alloy,3,True
+601,based alloys,8,True
+602,based anodes,3,True
+603,based catalysts,16,True
+604,based ceramic matrix composites,3,True
+605,based ceramics,13,True
+606,based composites,6,True
+607,based electrocatalysts,3,True
+608,based friction materials,3,True
+609,based heas,9,True
+610,based high,23,True
+611,based high entropy alloys,4,True
+612,based high entropy oxides,3,True
+613,based layered oxides,6,True
+614,based materials,14,True
+615,based oxide,3,True
+616,based oxides,5,True
+617,based perovskite oxides,3,True
+618,based solid solutions,3,True
+619,based superalloy,4,True
+620,based superalloys,5,True
+621,based systems,3,True
+622,batch adsorption experiments,4,True
+623,battery performance,3,True
+624,bcc crystal structure,4,True
+625,bcc lattice,3,True
+626,bcc matrix,8,True
+627,bcc matrix phase,3,True
+628,bcc phase,21,True
+629,bcc phases,6,True
+630,bcc single,3,True
+631,bcc solid solution,16,True
+632,bcc solid solutions,8,True
+633,bcc structure,6,True
+634,become one,3,True
+635,bejan number,3,True
+636,bending strength,8,True
+637,benzyl alcohol,3,True
+638,best candidates,4,True
+639,best catalytic activity,3,True
+640,best combination,3,True
+641,best comprehensive properties,3,True
+642,best corrosion resistance,12,True
+643,best electrocatalytic performance,3,True
+644,best electrochemical performance,5,True
+645,best mechanical properties,3,True
+646,best oxidation resistance,10,True
+647,best oxidation resistance among,3,True
+648,best performance,4,True
+649,best results,4,True
+650,best tribological properties,4,True
+651,best wear resistance,17,True
+652,better corrosion resistance,7,True
+653,better oxidation resistance,6,True
+654,better properties,3,True
+655,better rate capability,3,True
+656,better thermal stability,3,True
+657,better wear resistance,6,True
+658,bias voltage,5,True
+659,bifunctional catalysts,4,True
+660,bimodal distribution,3,True
+661,binary alloys,3,True
+662,binary carbides,4,True
+663,binary oxides,11,True
+664,binder phase,8,True
+665,binder phases,3,True
+666,binding constant,3,True
+667,binding energies,3,True
+668,block elements,3,True
+669,body centered cubic,4,True
+670,bond coats,4,True
+671,bond lengths,3,True
+672,bonding environment,3,True
+673,boride layer,4,True
+674,borides formed,3,True
+675,boron addition,5,True
+676,boron carbide,9,True
+677,boron content,8,True
+678,boron nitride,5,True
+679,borothermal reduction,3,True
+680,boundary sliding,3,True
+681,boundary strengthening,4,True
+682,bovine serum albumin,6,True
+683,brazing temperature,3,True
+684,breakaway oxidation,3,True
+685,breakdown electric field,3,True
+686,breakdown field strength,3,True
+687,breakdown strength,11,True
+688,bridging oxygen,3,True
+689,brief overview,3,True
+690,brittle fracture,4,True
+691,broad application prospects,6,True
+692,broad compositional space,6,True
+693,broad range,7,True
+694,broad temperature range,10,True
+695,broader applications,3,True
+696,brought new opportunities,3,True
+697,building direction,3,True
+698,built hea,3,True
+699,bulk ceramics,3,True
+700,bulk form,3,True
+701,bulk high,6,True
+702,bulk material,5,True
+703,bulk materials,3,True
+704,bulk metallic glasses,4,True
+705,bulk modulus,6,True
+706,c atoms,4,True
+707,c catalysts,3,True
+708,c ceramic,6,True
+709,c ceramics,7,True
+710,c content,4,True
+711,c exhibits,4,True
+712,c hec,4,True
+713,c high,21,True
+714,c high entropy carbide,4,True
+715,c phase,3,True
+716,c powders,4,True
+717,c system,3,True
+718,calcination process,5,True
+719,calcination temperature,6,True
+720,calculated thermodynamic parameters,3,True
+721,calculated using,5,True
+722,calculated values,3,True
+723,calculations predict,3,True
+724,calculations reveal,3,True
+725,calculations show,3,True
+726,called high,4,True
+727,candidate compositions,3,True
+728,candidate materials,6,True
+729,cantor alloy,11,True
+730,capacitive energy storage,3,True
+731,capacity decay,3,True
+732,capacity decay rate,4,True
+733,capacity fading,4,True
+734,capacity retention,37,True
+735,capacity retention rate,8,True
+736,carbide formation,5,True
+737,carbide phase,6,True
+738,carbide phases,4,True
+739,carbide precipitates,3,True
+740,carbon addition,3,True
+741,carbon black,4,True
+742,carbon content,17,True
+743,carbon content increased,3,True
+744,carbon diffusion,3,True
+745,carbon dioxide,5,True
+746,carbon dioxide reduction reaction,9,True
+747,carbon energy systems,4,True
+748,carbon monoxide,4,True
+749,carbon vacancies,7,True
+750,carbothermal reduction,13,True
+751,carbothermal reduction followed,3,True
+752,carrier concentration,3,True
+753,cast alloy,8,True
+754,cast alloys,8,True
+755,cast condition,4,True
+756,cast hea,3,True
+757,cast high entropy alloys,3,True
+758,cast state,6,True
+759,catalyst design,3,True
+760,catalyst discovery,3,True
+761,catalyst dosage,3,True
+762,catalyst surface,5,True
+763,catalytic active sites,3,True
+764,catalytic activities,3,True
+765,catalytic activity,34,True
+766,catalytic applications,11,True
+767,catalytic efficiency,5,True
+768,catalytic mechanism,3,True
+769,catalytic mechanisms,4,True
+770,catalytic oxidation,7,True
+771,catalytic performance,23,True
+772,catalytic properties,5,True
+773,catalytic reactions,5,True
+774,catalytic sites,3,True
+775,catalytic stability,3,True
+776,cathode catalysts,3,True
+777,cathode delivers,3,True
+778,cathode material,7,True
+779,cathode materials,24,True
+780,cathodic hydrogen evolution reaction,3,True
+781,cationic dye,3,True
+782,cell performance,4,True
+783,cell voltage,4,True
+784,cemented carbide,6,True
+785,cemented carbides,15,True
+786,centered cubic,36,True
+787,centered cubic high,3,True
+788,centered cubic lattice,3,True
+789,centered cubic phase,6,True
+790,centered cubic phases,7,True
+791,centered cubic structure,16,True
+792,central composite design,3,True
+793,centred cubic,3,True
+794,ceramic capacitors,4,True
+795,ceramic components,3,True
+796,ceramic composites,3,True
+797,ceramic electrolytes,3,True
+798,ceramic fibers,3,True
+799,ceramic materials,15,True
+800,ceramic matrix,3,True
+801,ceramic matrix composites,9,True
+802,ceramic particles,9,True
+803,ceramic phase,3,True
+804,ceramic powders,3,True
+805,challenging environments,3,True
+806,characterized using x,6,True
+807,characterized using xrd,3,True
+808,charge carriers,4,True
+809,charge compensation mechanism,5,True
+810,charge transfer,8,True
+811,charge transfer resistance,9,True
+812,charge transport,4,True
+813,chemical affinity,3,True
+814,chemical bonding,3,True
+815,chemical compatibility,3,True
+816,chemical complexity,5,True
+817,chemical composition,33,True
+818,chemical compositions,4,True
+819,chemical disorder,10,True
+820,chemical diversity,3,True
+821,chemical elements,3,True
+822,chemical homogeneity,4,True
+823,chemical order,4,True
+824,chemical properties,19,True
+825,chemical reaction,5,True
+826,chemical reactions,5,True
+827,chemical segregation,4,True
+828,chemical short,3,True
+829,chemical stability,7,True
+830,chemical vapor deposition,5,True
+831,chloride ion penetration,3,True
+832,citric acid,3,True
+833,cladding layer,5,True
+834,cladding layers,4,True
+835,clean energy conversion,3,True
+836,clean energy technologies,3,True
+837,close thermal expansion coefficient,4,True
+838,cmas corrosion,3,True
+839,co cemented carbide,3,True
+840,co content,5,True
+841,co conversion,3,True
+842,co oxidation,7,True
+843,co oxidation reaction,3,True
+844,co poisoning,6,True
+845,co sites,4,True
+846,co2 conversion,6,True
+847,co2 hydrogenation,3,True
+848,co2 reduction reaction,4,True
+849,coated samples,3,True
+850,coating exhibits,3,True
+851,coating formed,3,True
+852,coating hardness,3,True
+853,coating increased,3,True
+854,coating layer,5,True
+855,coating mainly consists,3,True
+856,coating materials,3,True
+857,coating prepared,3,True
+858,coating surface,7,True
+859,coatings consist,3,True
+860,coatings deposited,4,True
+861,coatings increased,4,True
+862,coatings increases,3,True
+863,coatings produced,4,True
+864,coatings showed,3,True
+865,cocktail effect,9,True
+866,cocktail effects,3,True
+867,cocrfemnni hea,4,True
+868,cocrfemnni high,4,True
+869,cocrfemnni high entropy alloy,5,True
+870,cocrfemnni high entropy alloys,3,True
+871,cocrfeni alloy,3,True
+872,cocrfeni hea,4,True
+873,cocrfeni high,4,True
+874,cocrfenial high,3,True
+875,cocrfenimn hea coating,3,True
+876,cocrfenimn hea coatings,4,True
+877,cocrfenimn high,5,True
+878,cocrfenimn high entropy alloy,3,True
+879,cold rolled,3,True
+880,cold rolling,11,True
+881,cold welding,4,True
+882,columnar grains,3,True
+883,combined effects,5,True
+884,combined experimental,3,True
+885,combined experimental characterization,4,True
+886,combining density functional theory,3,True
+887,combustion synthesis,8,True
+888,commercial pd,3,True
+889,commercial pt,9,True
+890,comparatively investigated,3,True
+891,competing chlorine evolution reaction,3,True
+892,complete oxidation,3,True
+893,complex composition,3,True
+894,complex compositions,4,True
+895,complex concentrated alloys,7,True
+896,complex materials,5,True
+897,complex oxide,3,True
+898,complex oxides,14,True
+899,complex phase transition,4,True
+900,complex phase transitions,6,True
+901,complex systems,3,True
+902,complicated phase transition,3,True
+903,component alloys,7,True
+904,component entropy,3,True
+905,component high,6,True
+906,component oxides,3,True
+907,composite cermets,3,True
+908,composite coating,9,True
+909,composite coatings,12,True
+910,composite layers,3,True
+911,composite materials,9,True
+912,composition design,7,True
+913,compositional complexity,8,True
+914,compositional design,5,True
+915,compositional homogeneity,4,True
+916,compositional space,6,True
+917,compositional uniformity,3,True
+918,compositional variation,3,True
+919,compositionally complex,5,True
+920,compositionally complex alloys,5,True
+921,compositionally complex ceramics,9,True
+922,compositionally complex high,3,True
+923,compositionally complex materials,6,True
+924,compositionally complex nitride,3,True
+925,compositionally complex oxides,10,True
+926,compositionally complex perovskite oxides,4,True
+927,compositionally complex steels,3,True
+928,comprehensive analysis,3,True
+929,comprehensive evaluation,3,True
+930,comprehensive mechanical properties,6,True
+931,comprehensive properties,4,True
+932,comprehensive understanding,3,True
+933,compression properties,3,True
+934,compressive mechanical properties,5,True
+935,compressive residual stress,5,True
+936,compressive strength,15,True
+937,compressive yield strength,11,True
+938,computational methods,6,True
+939,computational study,3,True
+940,computational thermodynamic approaches,3,True
+941,concentrated solar power,3,True
+942,concentrating solar power,4,True
+943,condensed matter physics,3,True
+944,conducted using,3,True
+945,conducting fuel cells,3,True
+946,conduction band,3,True
+947,configuration entropy,15,True
+948,configurational disorder,4,True
+949,configurational entropy,93,True
+950,configurational mixing entropy,3,True
+951,considered promising candidates,3,True
+952,constituent elements,9,True
+953,contact time,4,True
+954,containing alloys,7,True
+955,containing functional groups,3,True
+956,containing high,3,True
+957,continuous operation,5,True
+958,controllable synthesis,5,True
+959,controlled synthesis,9,True
+960,conventional adsorbate evolution mechanism,7,True
+961,conventional alloys,8,True
+962,conventional casting,4,True
+963,conventional ceramics,3,True
+964,conventional high,6,True
+965,conventional low,3,True
+966,conventional materials,7,True
+967,conventional metal oxides,3,True
+968,conventional oxides,3,True
+969,conventional sintering,6,True
+970,conventional solid,6,True
+971,conversion devices,3,True
+972,conversion efficiency,3,True
+973,convolutional neural network,4,True
+974,cooled fast reactors,3,True
+975,cooling rate,4,True
+976,coordination environment,3,True
+977,copper content,3,True
+978,copper oxide,3,True
+979,corresponding high,4,True
+980,corresponding single,3,True
+981,corrosion behavior,44,True
+982,corrosion behaviors,3,True
+983,corrosion behaviour,8,True
+984,corrosion current density,20,True
+985,corrosion mechanism,4,True
+986,corrosion performance,6,True
+987,corrosion potential,11,True
+988,corrosion process,8,True
+989,corrosion products,11,True
+990,corrosion properties,15,True
+991,corrosion protection,5,True
+992,corrosion rate,14,True
+993,corrosion rates,4,True
+994,corrosion resistance,130,True
+995,corrosion resistance properties,6,True
+996,corrosion test,5,True
+997,corrosion tests,4,True
+998,corrosive environments,4,True
+999,coupled electron transfer,4,True
+1000,covalent organic frameworks,3,True
+1001,cr content,6,True
+1002,cr element,3,True
+1003,cr oxides,4,True
+1004,crack deflection,7,True
+1005,crack resistance,4,True
+1006,creep behavior,4,True
+1007,creep resistance,8,True
+1008,critical challenge,6,True
+1009,critical importance,4,True
+1010,critical raw materials,4,True
+1011,critical role,6,True
+1012,critical temperature,5,True
+1013,crmnfeconi high,3,True
+1014,crmnfeconi high entropy alloy,3,True
+1015,crucial role,8,True
+1016,cryogenic temperature,3,True
+1017,cryogenic temperatures,4,True
+1018,crystal growth,3,True
+1019,crystal lattice,6,True
+1020,crystal structure,70,True
+1021,crystal structures,10,True
+1022,crystal x,3,True
+1023,crystalline structure,13,True
+1024,crystallite size,4,True
+1025,cu content,3,True
+1026,cubic phase,4,True
+1027,cubic spinel structure,7,True
+1028,cubic structure,8,True
+1029,cuprous oxide,3,True
+1030,curie temperature,9,True
+1031,current challenges,5,True
+1032,current challenges associated,3,True
+1033,current densities,8,True
+1034,current density,69,True
+1035,current rate,5,True
+1036,current state,8,True
+1037,current study,4,True
+1038,current work,6,True
+1039,cutting performance,3,True
+1040,cutting tool,5,True
+1041,cutting tools,6,True
+1042,cycle life,5,True
+1043,cycle stability,6,True
+1044,cyclic stability,4,True
+1045,cyclic voltammetry,4,True
+1046,cycling performance,3,True
+1047,cycling stability,18,True
+1048,d10 cations,3,True
+1049,data obtained,4,True
+1050,decreasing temperature,4,True
+1051,deeper understanding,4,True
+1052,defect chemistry,3,True
+1053,defect engineering,10,True
+1054,deformation behavior,5,True
+1055,deformation mechanisms,12,True
+1056,deformation twins,3,True
+1057,delamination wear,14,True
+1058,delayed polarization saturation,6,True
+1059,demonstrated using,3,True
+1060,demonstrating significant potential,3,True
+1061,dendritic structure,3,True
+1062,dense microstructure,3,True
+1063,dense oxide film,3,True
+1064,dense oxide layer,5,True
+1065,dense oxide scale,3,True
+1066,densification behavior,5,True
+1067,density function theory,3,True
+1068,density functional theory,125,True
+1069,density functional theory calculation,4,True
+1070,density functional theory calculations,29,True
+1071,density functional theory simulations,3,True
+1072,dependent thermodynamic properties,3,True
+1073,deposited coatings,4,True
+1074,deposition rate,3,True
+1075,deposition time,3,True
+1076,design high,5,True
+1077,design materials,5,True
+1078,design principles,4,True
+1079,design space,3,True
+1080,design strategy,5,True
+1081,designing high,16,True
+1082,desirable properties,4,True
+1083,despite significant progress,3,True
+1084,detailed analysis,4,True
+1085,detailed magnetization measurements,3,True
+1086,detection limit,4,True
+1087,detrimental effect,3,True
+1088,develop high,7,True
+1089,develop new materials,3,True
+1090,developed heo,3,True
+1091,developing advanced materials,4,True
+1092,developing high,16,True
+1093,developing highly active,3,True
+1094,dft calculations,6,True
+1095,dft calculations confirm,3,True
+1096,dft calculations reveal,5,True
+1097,diamond anvil cell,3,True
+1098,dielectric capacitors,10,True
+1099,dielectric ceramic capacitors,5,True
+1100,dielectric ceramics,8,True
+1101,dielectric constant,9,True
+1102,dielectric energy storage ceramics,3,True
+1103,dielectric layers,3,True
+1104,dielectric loss,9,True
+1105,dielectric materials,5,True
+1106,dielectric properties,12,True
+1107,different carbon contents,4,True
+1108,different combinations,4,True
+1109,different compositions,4,True
+1110,different concentrations,4,True
+1111,different conditions,5,True
+1112,different content,3,True
+1113,different crystal structures,7,True
+1114,different elemental compositions,3,True
+1115,different elements,6,True
+1116,different ionic radii,3,True
+1117,different loads,3,True
+1118,different mass ratios,3,True
+1119,different metals,4,True
+1120,different morphologies,3,True
+1121,different reaction conditions,3,True
+1122,different sintering temperatures,4,True
+1123,different temperatures,22,True
+1124,different types,3,True
+1125,different valence states,3,True
+1126,different wc contents,3,True
+1127,differential scanning calorimetry,34,True
+1128,differential thermal analysis,6,True
+1129,diffusion barrier,3,True
+1130,diffusion coefficient,4,True
+1131,diffusion coefficients,4,True
+1132,diffusion kinetics,9,True
+1133,diffusion mechanism,3,True
+1134,diffusion rate,4,True
+1135,dimensional composition space,3,True
+1136,dimensional high,6,True
+1137,dimensional transition metal carbides,3,True
+1138,direct alcohol fuel cells,4,True
+1139,direct current,3,True
+1140,direct current magnetron sputtering,3,True
+1141,direct ethanol fuel cells,3,True
+1142,direct methanol fuel cells,6,True
+1143,direct seawater electrolysis,3,True
+1144,directed energy deposition,4,True
+1145,discharge capacity,8,True
+1146,discharge performance,4,True
+1147,discharge rates,3,True
+1148,dislocation density,3,True
+1149,dislocation networks,3,True
+1150,dislocation slip,4,True
+1151,dislocation strengthening,4,True
+1152,disorder transition,4,True
+1153,disordered structure,3,True
+1154,dispersion strengthening,10,True
+1155,dispersive spectroscopy,3,True
+1156,dispersive x,21,True
+1157,diverse active sites,6,True
+1158,diverse compositions,3,True
+1159,diverse fields,3,True
+1160,diverse functional properties,3,True
+1161,diverse range,3,True
+1162,dominant reactive species,3,True
+1163,dominant wear mechanism,8,True
+1164,dominant wear mechanisms,5,True
+1165,doped alcocrfeni high,4,True
+1166,doping strategy,3,True
+1167,driven design,5,True
+1168,driven model,3,True
+1169,driven stabilization,3,True
+1170,driven water splitting,3,True
+1171,drop calorimetry,3,True
+1172,dry air,6,True
+1173,dry reforming,4,True
+1174,dry sliding condition,3,True
+1175,dry sliding wear,3,True
+1176,dual phase,3,True
+1177,ductile fracture,3,True
+1178,ductile rheas,3,True
+1179,ductility trade,5,True
+1180,durable catalysts,4,True
+1181,dye removal,3,True
+1182,dynamic light scattering,3,True
+1183,early stage,6,True
+1184,early stages,3,True
+1185,earth cations,4,True
+1186,earth element,3,True
+1187,earth elements,9,True
+1188,earth high,4,True
+1189,earth oxides,4,True
+1190,ec response,3,True
+1191,eds analysis,3,True
+1192,effective absorption bandwidth,12,True
+1193,effective approach,7,True
+1194,effective diffusion barrier,3,True
+1195,effective high,3,True
+1196,effective method,5,True
+1197,effective pathway,4,True
+1198,effective solution,3,True
+1199,effective strategy,26,True
+1200,effectively improve,7,True
+1201,efficient approach,3,True
+1202,efficient electrocatalysts,6,True
+1203,efficient energy transfer,3,True
+1204,efficient hydrogen production,5,True
+1205,efficient strategy,4,True
+1206,elastic constants,6,True
+1207,elastic moduli,3,True
+1208,elastic modulus,25,True
+1209,elastic properties,6,True
+1210,electric field,21,True
+1211,electric fields,7,True
+1212,electrical ceramics,3,True
+1213,electrical conductivity,14,True
+1214,electrical energy,4,True
+1215,electrical properties,21,True
+1216,electrical resistivity,8,True
+1217,electrocaloric effect,9,True
+1218,electrocatalysis due,3,True
+1219,electrocatalytic activity,8,True
+1220,electrocatalytic applications,4,True
+1221,electrocatalytic oxygen evolution reaction,4,True
+1222,electrocatalytic performance,18,True
+1223,electrocatalytic reactions,3,True
+1224,electrocatalytic water splitting,8,True
+1225,electrochemical activity,4,True
+1226,electrochemical applications,5,True
+1227,electrochemical behavior,10,True
+1228,electrochemical conditions,3,True
+1229,electrochemical conversion,3,True
+1230,electrochemical corrosion,3,True
+1231,electrochemical cycling,3,True
+1232,electrochemical energy conversion,5,True
+1233,electrochemical energy storage,11,True
+1234,electrochemical impedance spectroscopy,35,True
+1235,electrochemical kinetics,3,True
+1236,electrochemical measurements,5,True
+1237,electrochemical measurements reveal,3,True
+1238,electrochemical measurements revealed,3,True
+1239,electrochemical methods,3,True
+1240,electrochemical nitrate reduction,3,True
+1241,electrochemical oxidation,5,True
+1242,electrochemical performance,42,True
+1243,electrochemical properties,18,True
+1244,electrochemical reactions,6,True
+1245,electrochemical reduction,4,True
+1246,electrochemical stability,6,True
+1247,electrochemical test results show,3,True
+1248,electrochemical tests,7,True
+1249,electrochemical tests demonstrate,3,True
+1250,electrochemical water splitting,7,True
+1251,electrochemically active surface area,4,True
+1252,electrode material,8,True
+1253,electrode materials,16,True
+1254,electrolysis cell mode,3,True
+1255,electrolysis mode,5,True
+1256,electrolyte interface,3,True
+1257,electromagnetic wave absorption,4,True
+1258,electron backscatter diffraction,6,True
+1259,electron backscattered diffraction,3,True
+1260,electron diffraction,5,True
+1261,electron energy loss spectroscopy,9,True
+1262,electron microscopy,9,True
+1263,electron paramagnetic resonance,5,True
+1264,electron reduction,4,True
+1265,electron spin resonance,4,True
+1266,electron transfer,7,True
+1267,electron transport,4,True
+1268,electronegativity difference,3,True
+1269,electronic band structure,3,True
+1270,electronic conductivity,10,True
+1271,electronic devices,7,True
+1272,electronic properties,12,True
+1273,electronic structure,46,True
+1274,electronic structure modulation,4,True
+1275,electronic structures,4,True
+1276,electronic transport properties,3,True
+1277,electrospinning method,4,True
+1278,element alloys,3,True
+1279,element composition,4,True
+1280,element high,3,True
+1281,element synergistic effects,3,True
+1282,elemental analysis,3,True
+1283,elemental composition,13,True
+1284,elemental diffusion,3,True
+1285,elemental distributions,4,True
+1286,elemental mapping,4,True
+1287,elemental powders,3,True
+1288,elemental segregation,3,True
+1289,elemental valence states,3,True
+1290,elevated temperature,8,True
+1291,elevated temperature applications,3,True
+1292,elevated temperatures,43,True
+1293,em wave absorption,3,True
+1294,emerging class,5,True
+1295,emerging field,4,True
+1296,emerging high,8,True
+1297,emerging materials,4,True
+1298,emission scanning electron microscopy,5,True
+1299,employing high,3,True
+1300,energy applications,10,True
+1301,energy ball,5,True
+1302,energy ball milling,24,True
+1303,energy barrier,14,True
+1304,energy barriers,3,True
+1305,energy consumption,4,True
+1306,energy conversion,17,True
+1307,energy conversion applications,5,True
+1308,energy conversion devices,4,True
+1309,energy density,37,True
+1310,energy dispersive spectrometer,3,True
+1311,energy dispersive spectroscopy,19,True
+1312,energy dispersive x,35,True
+1313,energy distribution,3,True
+1314,energy efficiency,3,True
+1315,energy materials,6,True
+1316,energy production,5,True
+1317,energy storage,33,True
+1318,energy storage applications,3,True
+1319,energy storage characteristics,3,True
+1320,energy storage density,6,True
+1321,energy storage devices,3,True
+1322,energy storage efficiency,5,True
+1323,energy storage performance,17,True
+1324,energy storage properties,7,True
+1325,engineering applications,3,True
+1326,engineering materials,4,True
+1327,enhance catalytic activity,3,True
+1328,enhance mechanical properties,4,True
+1329,enhance structural stability,5,True
+1330,enhanced activity,4,True
+1331,enhanced catalytic activity,9,True
+1332,enhanced catalytic performance,3,True
+1333,enhanced corrosion resistance,6,True
+1334,enhanced cycling stability,3,True
+1335,enhanced fracture toughness,3,True
+1336,enhanced lattice distortion,3,True
+1337,enhanced mechanical properties,11,True
+1338,enhanced oxidation resistance,6,True
+1339,enhanced performance,4,True
+1340,enhanced performance originates,4,True
+1341,enhanced properties,3,True
+1342,enhanced reaction kinetics,3,True
+1343,enhanced stability,4,True
+1344,enhanced structural stability,5,True
+1345,enhanced thermal stability,4,True
+1346,enhanced wear resistance,4,True
+1347,enhances catalytic performance,3,True
+1348,enhancing catalytic activity,5,True
+1349,enhancing catalytic performance,3,True
+1350,enhancing corrosion resistance,3,True
+1351,enhancing mechanical properties,6,True
+1352,enhancing structural stability,3,True
+1353,enriched surface layer,3,True
+1354,enthalpy change,7,True
+1355,enthalpy changes,3,True
+1356,entire oxidation process,3,True
+1357,entire temperature range,3,True
+1358,entropic effects,4,True
+1359,entropic potential measurements,3,True
+1360,entropic stabilization,4,True
+1361,entropy alloy,217,True
+1362,entropy alloy aerogels,5,True
+1363,entropy alloy catalyst,3,True
+1364,entropy alloy catalysts,6,True
+1365,entropy alloy coating,13,True
+1366,entropy alloy coatings,29,True
+1367,entropy alloy composite coatings,4,True
+1368,entropy alloy composites,5,True
+1369,entropy alloy nanoparticles,16,True
+1370,entropy alloy nanowires,3,True
+1371,entropy alloy nitride,4,True
+1372,entropy alloy particles,3,True
+1373,entropy alloy powders,4,True
+1374,entropy alloys,316,True
+1375,entropy alloys based,5,True
+1376,entropy approach,5,True
+1377,entropy boride,5,True
+1378,entropy boride ceramics,7,True
+1379,entropy borides,10,True
+1380,entropy carbide,30,True
+1381,entropy carbide ceramics,17,True
+1382,entropy carbide phase,3,True
+1383,entropy carbides,38,True
+1384,entropy catalyst,3,True
+1385,entropy catalysts,8,True
+1386,entropy cathode,4,True
+1387,entropy ceramic,26,True
+1388,entropy ceramic coatings,3,True
+1389,entropy ceramic materials,6,True
+1390,entropy ceramics,116,True
+1391,entropy ceramics exhibit,3,True
+1392,entropy change,13,True
+1393,entropy changes,6,True
+1394,entropy coating,5,True
+1395,entropy coatings,12,True
+1396,entropy composition,4,True
+1397,entropy compositions,5,True
+1398,entropy compound,3,True
+1399,entropy compounds,10,True
+1400,entropy concept,8,True
+1401,entropy configuration,6,True
+1402,entropy counterparts,5,True
+1403,entropy descriptor,3,True
+1404,entropy design,26,True
+1405,entropy design strategy,10,True
+1406,entropy diboride ceramics,3,True
+1407,entropy diborides,3,True
+1408,entropy doping,4,True
+1409,entropy doping strategy,4,True
+1410,entropy effect,28,True
+1411,entropy effects,10,True
+1412,entropy electrocatalysts,3,True
+1413,entropy engineering,31,True
+1414,entropy engineering approach,4,True
+1415,entropy engineering offers,3,True
+1416,entropy engineering strategies,3,True
+1417,entropy engineering strategy,7,True
+1418,entropy feature,3,True
+1419,entropy films,5,True
+1420,entropy fluorite,4,True
+1421,entropy fluorite oxide,5,True
+1422,entropy fluorite oxides,5,True
+1423,entropy forming ability,5,True
+1424,entropy generation,8,True
+1425,entropy hydroxides,4,True
+1426,entropy increases,3,True
+1427,entropy intermetallic compounds,4,True
+1428,entropy lattice,3,True
+1429,entropy layered double hydroxide,4,True
+1430,entropy layered double hydroxides,5,True
+1431,entropy layered oxide,3,True
+1432,entropy layered oxides,8,True
+1433,entropy lead,3,True
+1434,entropy li,3,True
+1435,entropy material,8,True
+1436,entropy materials,122,True
+1437,entropy matrix,3,True
+1438,entropy max,3,True
+1439,entropy max phase,3,True
+1440,entropy max phases,4,True
+1441,entropy metal,5,True
+1442,entropy metal diborides,4,True
+1443,entropy metal oxide,4,True
+1444,entropy metal oxides,8,True
+1445,entropy method,6,True
+1446,entropy mxenes,5,True
+1447,entropy nature,3,True
+1448,entropy nitride,9,True
+1449,entropy nitride coatings,5,True
+1450,entropy nitride films,7,True
+1451,entropy nitrides,8,True
+1452,entropy o3,3,True
+1453,entropy oxide,84,True
+1454,entropy oxide catalyst,5,True
+1455,entropy oxide catalysts,6,True
+1456,entropy oxide films,4,True
+1457,entropy oxide nanoparticles,3,True
+1458,entropy oxide perovskites,3,True
+1459,entropy oxide systems,3,True
+1460,entropy oxide thin films,3,True
+1461,entropy oxides,188,True
+1462,entropy oxides represent,3,True
+1463,entropy perovskite,7,True
+1464,entropy perovskite ceramics,5,True
+1465,entropy perovskite oxide,13,True
+1466,entropy perovskite oxides,33,True
+1467,entropy perovskites,7,True
+1468,entropy phase,14,True
+1469,entropy phases,5,True
+1470,entropy plays,4,True
+1471,entropy pyrochlore,5,True
+1472,entropy pyrochlore oxide,3,True
+1473,entropy pyrochlores,4,True
+1474,entropy rare,11,True
+1475,entropy regulation,4,True
+1476,entropy silicide,3,True
+1477,entropy single,5,True
+1478,entropy solid solution,3,True
+1479,entropy solid solutions,3,True
+1480,entropy source,3,True
+1481,entropy spinel,6,True
+1482,entropy spinel ferrites,3,True
+1483,entropy spinel oxide,21,True
+1484,entropy spinel oxides,10,True
+1485,entropy spinels,3,True
+1486,entropy stabilization,32,True
+1487,entropy stabilization effect,12,True
+1488,entropy stabilized,5,True
+1489,entropy stabilized oxides,7,True
+1490,entropy state,5,True
+1491,entropy strategies,4,True
+1492,entropy strategy,27,True
+1493,entropy structure,10,True
+1494,entropy sulfides,3,True
+1495,entropy system,4,True
+1496,entropy systems,10,True
+1497,entropy transition metal carbides,4,True
+1498,entropy ultrahigh temperature ceramics,4,True
+1499,entropy values,3,True
+1500,entropy weight method,7,True
+1501,environmental barrier coating,5,True
+1502,environmental barrier coatings,19,True
+1503,environmental friendliness,7,True
+1504,environmental pollution,4,True
+1505,environmental sustainability,3,True
+1506,epitaxial strain,4,True
+1507,epitaxial thin films,4,True
+1508,equal atomic ratios,3,True
+1509,equal molar ratio,6,True
+1510,equiatomic amounts,3,True
+1511,equiatomic cocrfemnni high,4,True
+1512,equiatomic composition,3,True
+1513,equiatomic high,3,True
+1514,equiatomic high entropy alloy,3,True
+1515,equiatomic ratios,3,True
+1516,equilibrium constants,5,True
+1517,equilibrium data,3,True
+1518,equilibrium thermodynamics,3,True
+1519,equimolar compositions,5,True
+1520,equimolar high,5,True
+1521,equimolar proportions,3,True
+1522,equimolar ratio,4,True
+1523,equimolar ratios,3,True
+1524,essential role,3,True
+1525,estimated using,3,True
+1526,ethanol oxidation reaction,14,True
+1527,ethylene glycol oxidation reaction,4,True
+1528,ethylene oxide,4,True
+1529,eutectic high entropy alloys,4,True
+1530,eutectic microstructure,3,True
+1531,eutectic structure,7,True
+1532,evaluated using,4,True
+1533,evolution reactions,4,True
+1534,ex situ characterizations,3,True
+1535,examined using,3,True
+1536,examined using x,3,True
+1537,excellent activity,3,True
+1538,excellent agreement,4,True
+1539,excellent air stability,3,True
+1540,excellent catalytic activity,5,True
+1541,excellent catalytic performance,3,True
+1542,excellent chemical homogeneity,3,True
+1543,excellent combination,6,True
+1544,excellent comprehensive properties,3,True
+1545,excellent corrosion,4,True
+1546,excellent corrosion resistance,19,True
+1547,excellent cycling stability,9,True
+1548,excellent durability,3,True
+1549,excellent electrical conductivity,4,True
+1550,excellent electrocatalytic performance,3,True
+1551,excellent electrocatalytic properties,3,True
+1552,excellent electrochemical performance,5,True
+1553,excellent electrochemical stability,4,True
+1554,excellent hardness,3,True
+1555,excellent high,7,True
+1556,excellent mechanical,4,True
+1557,excellent mechanical properties,40,True
+1558,excellent oer performance,3,True
+1559,excellent oxidation resistance,8,True
+1560,excellent performance,6,True
+1561,excellent physicochemical properties,3,True
+1562,excellent platform,3,True
+1563,excellent properties,17,True
+1564,excellent rate capability,5,True
+1565,excellent rate performance,5,True
+1566,excellent resistance,7,True
+1567,excellent softening resistance,3,True
+1568,excellent stability,9,True
+1569,excellent temperature stability,5,True
+1570,excellent thermal,5,True
+1571,excellent thermal stability,22,True
+1572,excellent tribological performances,3,True
+1573,excellent tribological properties,3,True
+1574,excellent wear resistance,6,True
+1575,exceptional activity,3,True
+1576,exceptional cycling stability,5,True
+1577,exceptional electrochemical performance,3,True
+1578,exceptional mechanical performance,4,True
+1579,exceptional mechanical properties,5,True
+1580,exceptional oxidation resistance,3,True
+1581,exceptional performance,7,True
+1582,exceptional properties,11,True
+1583,exceptional thermal stability,9,True
+1584,exceptional wear resistance,4,True
+1585,exhibit high activity,4,True
+1586,experimental alloys,3,True
+1587,experimental approach,3,True
+1588,experimental characterization,3,True
+1589,experimental conditions,4,True
+1590,experimental data,16,True
+1591,experimental findings,3,True
+1592,experimental methods,3,True
+1593,experimental observations,5,True
+1594,experimental results,20,True
+1595,experimental results confirm,3,True
+1596,experimental results demonstrate,5,True
+1597,experimental results indicate,9,True
+1598,experimental results indicated,4,True
+1599,experimental results reveal,3,True
+1600,experimental results revealed,3,True
+1601,experimental results show,18,True
+1602,experimental results showed,8,True
+1603,experimental studies,5,True
+1604,experimental study,3,True
+1605,exploring high,3,True
+1606,exposed active sites,3,True
+1607,exposure time,3,True
+1608,extensive applications,3,True
+1609,extensively investigated,4,True
+1610,extensively studied,6,True
+1611,external electric field,5,True
+1612,extraordinary properties,3,True
+1613,extreme chemical disorder,5,True
+1614,extreme conditions,21,True
+1615,extreme disorder,3,True
+1616,extreme environment applications,3,True
+1617,extreme environments,26,True
+1618,extreme high,4,True
+1619,extreme service conditions,3,True
+1620,extreme service environments,3,True
+1621,extreme temperatures,5,True
+1622,extreme thermal environments,4,True
+1623,extremely high hardness,3,True
+1624,extremely low oxidation rate,3,True
+1625,extremely low wear rate,4,True
+1626,fabricated using,6,True
+1627,fabricated via,6,True
+1628,fabricated via high,3,True
+1629,fabricating high,5,True
+1630,fabrication techniques,3,True
+1631,face centered cubic,5,True
+1632,facile method,3,True
+1633,facile strategy,4,True
+1634,facile synthesis,4,True
+1635,failure mechanism,3,True
+1636,failure mechanisms,3,True
+1637,faradaic efficiency,13,True
+1638,fascinating properties,5,True
+1639,fatigue wear,8,True
+1640,favorable mechanical properties,4,True
+1641,fcc crystal structure,8,True
+1642,fcc lattice,4,True
+1643,fcc matrix,15,True
+1644,fcc matrix phase,3,True
+1645,fcc phase,31,True
+1646,fcc phases,8,True
+1647,fcc single,3,True
+1648,fcc solid solution,14,True
+1649,fcc structure,12,True
+1650,fe content,4,True
+1651,fecocrni high,3,True
+1652,feconicral hea,3,True
+1653,feconicral high,3,True
+1654,fermi level,13,True
+1655,ferroelectric properties,5,True
+1656,field change,3,True
+1657,filler metal,4,True
+1658,film growth,4,True
+1659,film properties,4,True
+1660,film surface,3,True
+1661,film thickness,3,True
+1662,films deposited,7,True
+1663,films exhibited,5,True
+1664,final product,4,True
+1665,findings demonstrate,13,True
+1666,findings highlight,14,True
+1667,findings indicate,6,True
+1668,findings offer,4,True
+1669,findings offer valuable insights,3,True
+1670,findings provide,4,True
+1671,findings provide new insights,3,True
+1672,findings provide valuable insights,6,True
+1673,findings reveal,3,True
+1674,findings show,3,True
+1675,findings suggest,6,True
+1676,findings underscore,8,True
+1677,fine grain size,6,True
+1678,fine grain sizes,3,True
+1679,fine grain strengthening,7,True
+1680,fine grains,3,True
+1681,fine particle size,4,True
+1682,finite element analysis,6,True
+1683,finite element method,3,True
+1684,first demonstrated,3,True
+1685,first examples,4,True
+1686,first high,4,True
+1687,first order,5,True
+1688,first principles,3,True
+1689,first principles calculations,6,True
+1690,first report,7,True
+1691,first stage,5,True
+1692,first step,4,True
+1693,first time,69,True
+1694,five cations,4,True
+1695,five elements,6,True
+1696,five kinds,3,True
+1697,five metal elements,10,True
+1698,flexural strength,17,True
+1699,flow rate,4,True
+1700,flow stress,3,True
+1701,fluorescence quenching,3,True
+1702,fluorite crystal structure,3,True
+1703,fluorite oxides,3,True
+1704,fluorite structure,5,True
+1705,fluorite structures,4,True
+1706,form high,4,True
+1707,formation energy,6,True
+1708,formation enthalpies,3,True
+1709,formation enthalpy,3,True
+1710,formation mechanism,3,True
+1711,formation temperature,3,True
+1712,formed due,3,True
+1713,formic acid,4,True
+1714,formic acid oxidation reaction,8,True
+1715,formidable challenge due,4,True
+1716,fossil fuels,3,True
+1717,four core effects,8,True
+1718,four high,3,True
+1719,fourier transform infrared,4,True
+1720,fourier transform infrared spectroscopy,6,True
+1721,fracture behavior,5,True
+1722,fracture mechanism,6,True
+1723,fracture strain,6,True
+1724,fracture toughness,75,True
+1725,fracture toughness increased,4,True
+1726,fracture toughness values,3,True
+1727,free aerobic oxidation,3,True
+1728,free alloy,4,True
+1729,free bulk ceramics,3,True
+1730,free ceramics,3,True
+1731,free dielectric ceramics,4,True
+1732,free energies,3,True
+1733,free energy,26,True
+1734,free energy landscape,3,True
+1735,free ferroelectric ceramics,4,True
+1736,free high,9,True
+1737,free relaxor ferroelectrics,3,True
+1738,frequency stability,4,True
+1739,frequently observed,3,True
+1740,freundlich model,3,True
+1741,friction coefficient,34,True
+1742,friction coefficients,3,True
+1743,friction process,5,True
+1744,friction stir welding,8,True
+1745,friendly solution,3,True
+1746,fuel cell,6,True
+1747,fuel cell mode,10,True
+1748,fuel cells,12,True
+1749,fuel electrode,3,True
+1750,functional applications,8,True
+1751,functional ceramics,3,True
+1752,functional materials,15,True
+1753,functional performance,4,True
+1754,functional properties,23,True
+1755,fundamental understanding,10,True
+1756,future design,3,True
+1757,future development,8,True
+1758,future development direction,3,True
+1759,future development directions,3,True
+1760,future directions,9,True
+1761,future exploration,3,True
+1762,future high,3,True
+1763,future research,10,True
+1764,future research directions,18,True
+1765,gained increasing attention,3,True
+1766,gained significant attention,8,True
+1767,gained significant interest,5,True
+1768,galvanostatic intermittent titration technique,3,True
+1769,garnered considerable interest,3,True
+1770,garnered significant attention,14,True
+1771,garnered significant interest,5,True
+1772,gas atomization,3,True
+1773,gas pressure sintering,4,True
+1774,gas sensing,4,True
+1775,gas sensors,3,True
+1776,gas shift,3,True
+1777,gas turbine engines,4,True
+1778,gas turbines,4,True
+1779,gel method,10,True
+1780,general formula,5,True
+1781,general strategy,4,True
+1782,generalizable strategy,5,True
+1783,generating reactive oxygen species,3,True
+1784,generation advanced high,3,True
+1785,generation energy storage devices,5,True
+1786,generation high,6,True
+1787,generation li,3,True
+1788,giant recoverable energy density,3,True
+1789,gibbs energy,11,True
+1790,gibbs free energies,4,True
+1791,gibbs free energy,60,True
+1792,gibbs free energy change,3,True
+1793,given material,3,True
+1794,glass transition temperature,3,True
+1795,go amount,3,True
+1796,go composites,3,True
+1797,goldschmidt tolerance factor,3,True
+1798,good agreement,13,True
+1799,good catalytic activity,4,True
+1800,good corrosion resistance,5,True
+1801,good cycling stability,4,True
+1802,good ductility,6,True
+1803,good electrical conductivity,4,True
+1804,good high,5,True
+1805,good mechanical properties,9,True
+1806,good metallurgical bonding,4,True
+1807,good oxidation resistance,7,True
+1808,good phase stability,5,True
+1809,good rate performance,3,True
+1810,good resistance,5,True
+1811,good stability,10,True
+1812,good structural stability,3,True
+1813,good temperature stability,3,True
+1814,good thermal stability,16,True
+1815,good wear resistance,7,True
+1816,governed primarily,4,True
+1817,grain boundaries,45,True
+1818,grain boundary,13,True
+1819,grain boundary engineering,4,True
+1820,grain boundary sliding,4,True
+1821,grain boundary strengthening,15,True
+1822,grain growth,20,True
+1823,grain refinement,16,True
+1824,grain refinement strengthening,3,True
+1825,grain size,60,True
+1826,grain size decreased,3,True
+1827,grain sizes,6,True
+1828,grain strengthening,3,True
+1829,grain structure,5,True
+1830,grained structure,3,True
+1831,grand challenge,5,True
+1832,graph neural networks,5,True
+1833,graphene oxide,26,True
+1834,graphical abstract,16,True
+1835,great application potential,4,True
+1836,great challenge,5,True
+1837,great importance,4,True
+1838,great interest,7,True
+1839,great potential,22,True
+1840,great potential application,3,True
+1841,great potential applications,3,True
+1842,great promise,3,True
+1843,great significance,9,True
+1844,green hydrogen,6,True
+1845,green hydrogen production,13,True
+1846,greenhouse effect,3,True
+1847,ground state,3,True
+1848,group iv,5,True
+1849,group ivb,3,True
+1850,group metals,3,True
+1851,growth conditions,3,True
+1852,growth kinetics,4,True
+1853,growth mechanism,3,True
+1854,growth rate,3,True
+1855,growth temperature,3,True
+1856,h bond cleavage,3,True
+1857,h13 steel,3,True
+1858,h2 evolution rate,3,True
+1859,h2 production,4,True
+1860,h2so4 solution,5,True
+1861,hard laves phase,3,True
+1862,hard magnetic materials,3,True
+1863,hard phase,9,True
+1864,hard phases,4,True
+1865,hardness increased,5,True
+1866,hardness increases,3,True
+1867,hardness value,3,True
+1868,hardness values,11,True
+1869,harsh conditions,5,True
+1870,harsh environments,7,True
+1871,harsh operating conditions,3,True
+1872,hea binder,5,True
+1873,hea binders,3,True
+1874,hea catalysts,3,True
+1875,hea cemented carbide,3,True
+1876,hea cemented carbides,4,True
+1877,hea coating,20,True
+1878,hea coatings,34,True
+1879,hea composite,4,True
+1880,hea content increases,3,True
+1881,hea film,3,True
+1882,hea films,4,True
+1883,hea matrix,16,True
+1884,hea nanoparticles,11,True
+1885,hea nps,15,True
+1886,hea particles,3,True
+1887,hea powder,3,True
+1888,hea powders,3,True
+1889,hea sample,4,True
+1890,hea samples,7,True
+1891,hea surface,8,True
+1892,hea thin films,5,True
+1893,healing mechanisms,3,True
+1894,heat capacities,5,True
+1895,heat capacity,18,True
+1896,heat exchangers,4,True
+1897,heat generation,3,True
+1898,heat resistance,3,True
+1899,heat transfer,4,True
+1900,heat transfer performance,3,True
+1901,heat transfer rate,5,True
+1902,heat transmission rate,3,True
+1903,heat treated,6,True
+1904,heat treatment,30,True
+1905,heavy metals,3,True
+1906,hec ceramics,4,True
+1907,hec phase,3,True
+1908,helmholtz free energy,3,True
+1909,heo anode,3,True
+1910,heo anodes,4,True
+1911,heo catalysts,4,True
+1912,heo lattice,4,True
+1913,heo materials,4,True
+1914,heo nanocrystals,3,True
+1915,heo nanoparticles,11,True
+1916,heo nps,6,True
+1917,heo surface,4,True
+1918,heo system,3,True
+1919,heo systems,3,True
+1920,heo thin films,6,True
+1921,heterogeneous catalysis,4,True
+1922,hexagonal boron nitride,6,True
+1923,hexagonal close,7,True
+1924,hexagonal close packed,3,True
+1925,hexagonal structure,8,True
+1926,hf co,3,True
+1927,high accuracy,6,True
+1928,high activation energy,3,True
+1929,high activity,23,True
+1930,high adsorption capacity,4,True
+1931,high affinity,6,True
+1932,high al,3,True
+1933,high breakdown strength,4,True
+1934,high capacity,19,True
+1935,high capacity retention,4,True
+1936,high catalytic activity,23,True
+1937,high catalytic efficiency,3,True
+1938,high chemical stability,6,True
+1939,high compositional uniformity,7,True
+1940,high compressive strength,3,True
+1941,high concentration,10,True
+1942,high concentrations,4,True
+1943,high conductivity,3,True
+1944,high configuration entropy,11,True
+1945,high configurational entropies,4,True
+1946,high configurational entropy,59,True
+1947,high content,12,True
+1948,high corrosion resistance,13,True
+1949,high cost,8,True
+1950,high cr content,3,True
+1951,high crystallinity,4,True
+1952,high curie temperature,6,True
+1953,high current densities,15,True
+1954,high current density,26,True
+1955,high defect density,3,True
+1956,high degree,18,True
+1957,high density,28,True
+1958,high dielectric constant,4,True
+1959,high discharge capacity,3,True
+1960,high dislocation density,8,True
+1961,high ductility,5,True
+1962,high durability,3,True
+1963,high efficiency,36,True
+1964,high elastic modulus,3,True
+1965,high electric field,4,True
+1966,high electric fields,6,True
+1967,high electrical conductivity,5,True
+1968,high electrical resistivity,4,True
+1969,high energy,4,True
+1970,high energy consumption,5,True
+1971,high energy conversion efficiency,4,True
+1972,high energy density,44,True
+1973,high energy efficiency,8,True
+1974,high energy storage density,4,True
+1975,high energy storage performance,9,True
+1976,high entropy,88,True
+1977,high entropy alloy,56,True
+1978,high entropy alloy coatings,3,True
+1979,high entropy alloy nanoparticles,3,True
+1980,high entropy alloys,173,True
+1981,high entropy borides,3,True
+1982,high entropy carbide,8,True
+1983,high entropy carbide ceramics,5,True
+1984,high entropy carbides,11,True
+1985,high entropy ceramic materials,4,True
+1986,high entropy ceramics,22,True
+1987,high entropy change,3,True
+1988,high entropy compounds,5,True
+1989,high entropy design,5,True
+1990,high entropy effect,18,True
+1991,high entropy material,3,True
+1992,high entropy materials,45,True
+1993,high entropy metal oxides,3,True
+1994,high entropy mxenes,3,True
+1995,high entropy nitrides,5,True
+1996,high entropy oxide,38,True
+1997,high entropy oxides,126,True
+1998,high entropy perovskite,3,True
+1999,high entropy perovskite oxide,4,True
+2000,high entropy perovskite oxides,4,True
+2001,high entropy phase,4,True
+2002,high entropy spinel oxides,6,True
+2003,high entropy strategy,7,True
+2004,high entropy structure,3,True
+2005,high entropy superalloys,3,True
+2006,high faradaic efficiency,3,True
+2007,high fracture toughness,3,True
+2008,high hardness,67,True
+2009,high initial capacity,5,True
+2010,high initial discharge capacity,4,True
+2011,high interest,3,True
+2012,high ionic conductivity,16,True
+2013,high level,3,True
+2014,high li,3,True
+2015,high mass activity,10,True
+2016,high mechanical properties,8,True
+2017,high mechanical strength,7,True
+2018,high melting point,13,True
+2019,high melting points,7,True
+2020,high melting temperature,3,True
+2021,high mixing entropy,12,True
+2022,high number,4,True
+2023,high operating temperatures,4,True
+2024,high oxidation resistance,5,True
+2025,high performance,9,True
+2026,high phase stability,3,True
+2027,high plasticity,3,True
+2028,high polarization,10,True
+2029,high porosity,3,True
+2030,high potential,16,True
+2031,high potentials,4,True
+2032,high power densities,3,True
+2033,high power density,6,True
+2034,high precision,4,True
+2035,high pressure,12,True
+2036,high purity,9,True
+2037,high quality,5,True
+2038,high rate,7,True
+2039,high reactivity,3,True
+2040,high recoverable energy density,11,True
+2041,high relative densities,3,True
+2042,high relative density,8,True
+2043,high resistance,10,True
+2044,high resistivity,3,True
+2045,high reversible capacity,17,True
+2046,high selectivity,3,True
+2047,high sensitivity,3,True
+2048,high solubility,3,True
+2049,high sorption capacity,3,True
+2050,high specific capacitance,4,True
+2051,high specific capacity,35,True
+2052,high specific energy,3,True
+2053,high specific surface area,16,True
+2054,high stability,26,True
+2055,high strength,62,True
+2056,high stresses,3,True
+2057,high structural stability,4,True
+2058,high surface area,12,True
+2059,high temperature,71,True
+2060,high temperature applications,18,True
+2061,high temperature ceramic,4,True
+2062,high temperature ceramics,19,True
+2063,high temperature conditions,3,True
+2064,high temperature materials,5,True
+2065,high temperature oxidation,6,True
+2066,high temperature oxidation behavior,5,True
+2067,high temperature oxidation resistance,11,True
+2068,high temperature properties,3,True
+2069,high temperature resistance,5,True
+2070,high temperature stability,10,True
+2071,high temperature strength,4,True
+2072,high temperatures,108,True
+2073,high temperatures due,5,True
+2074,high tensile strength,5,True
+2075,high theoretical capacity,11,True
+2076,high theoretical specific capacity,8,True
+2077,high thermal,3,True
+2078,high thermal conductivity,8,True
+2079,high thermal expansion coefficient,5,True
+2080,high thermal stability,14,True
+2081,high throughput,3,True
+2082,high tolerance,3,True
+2083,high toughness,8,True
+2084,high vacuum,3,True
+2085,high value,7,True
+2086,high values,5,True
+2087,high velocity oxy,4,True
+2088,high voltage,6,True
+2089,high voltages,6,True
+2090,high wear,3,True
+2091,high wear resistance,7,True
+2092,high wrec,3,True
+2093,high yield strength,10,True
+2094,higher annealing temperatures,3,True
+2095,higher catalytic activity,4,True
+2096,higher coefficient,3,True
+2097,higher concentration,4,True
+2098,higher configurational entropy,5,True
+2099,higher current densities,3,True
+2100,higher discharge capacity,3,True
+2101,higher energies,3,True
+2102,higher energy density,5,True
+2103,higher entropy,3,True
+2104,higher fracture toughness,4,True
+2105,higher hardness,12,True
+2106,higher ionic conductivity,4,True
+2107,higher mixing entropy,3,True
+2108,higher surface area,3,True
+2109,higher temperature,5,True
+2110,higher temperatures,19,True
+2111,higher thermal conductivity,3,True
+2112,highest among,3,True
+2113,highest average microhardness,3,True
+2114,highest catalytic activity,3,True
+2115,highest conductivity,3,True
+2116,highest corrosion resistance,4,True
+2117,highest fracture toughness,3,True
+2118,highest hardness,19,True
+2119,highest hardness values,3,True
+2120,highest microhardness,4,True
+2121,highest strength,3,True
+2122,highest ultimate tensile strength,3,True
+2123,highest value,4,True
+2124,highly active,14,True
+2125,highly dense,4,True
+2126,highly desirable,4,True
+2127,highly efficient,8,True
+2128,highly efficient electrocatalysts,5,True
+2129,highly promising,4,True
+2130,highly sensitive,3,True
+2131,highly stable,3,True
+2132,hold great promise,4,True
+2133,holding time,10,True
+2134,hole doping,3,True
+2135,hole recombination,4,True
+2136,homogeneous distribution,18,True
+2137,homogeneous elemental distribution,7,True
+2138,homogeneous microstructure,7,True
+2139,homogeneous single,3,True
+2140,homogeneous structure,3,True
+2141,homogeneously distributed,5,True
+2142,homotopy analysis method,3,True
+2143,hot corrosion,4,True
+2144,hot corrosion tests,3,True
+2145,hot extrusion,4,True
+2146,hot isostatic pressing,6,True
+2147,hot pressing,8,True
+2148,hot topic,3,True
+2149,human body,3,True
+2150,human health,3,True
+2151,hvof coating,3,True
+2152,hvof coatings,5,True
+2153,hybrid monte carlo,3,True
+2154,hybrid nanofluid,4,True
+2155,hybrid nanofluids,3,True
+2156,hydrazine oxidation reaction,6,True
+2157,hydrocarbon fuels,3,True
+2158,hydrogen absorption,4,True
+2159,hydrogen adsorption,3,True
+2160,hydrogen bonding,4,True
+2161,hydrogen embrittlement,3,True
+2162,hydrogen energy,6,True
+2163,hydrogen evolution,8,True
+2164,hydrogen evolution reaction,59,True
+2165,hydrogen evolution reactions,4,True
+2166,hydrogen fuel,3,True
+2167,hydrogen generation,4,True
+2168,hydrogen oxidation reaction,6,True
+2169,hydrogen oxidation reactions,4,True
+2170,hydrogen production,23,True
+2171,hydrogen storage,3,True
+2172,hydrothermal method,6,True
+2173,hydroxymethylfurfural oxidation reaction,3,True
+2174,hypersonic aircraft,3,True
+2175,ideal configurational entropy,3,True
+2176,immiscible elements,3,True
+2177,impact strength,3,True
+2178,impedance matching,4,True
+2179,impedance spectroscopy,4,True
+2180,important role,12,True
+2181,improved electrochemical performance,3,True
+2182,improved hardness,3,True
+2183,improved high,3,True
+2184,improved mechanical properties,12,True
+2185,improved oxidation resistance,11,True
+2186,improved performance,4,True
+2187,improved rate performance,3,True
+2188,improved wear resistance,3,True
+2189,including arc melting,3,True
+2190,including density functional theory,3,True
+2191,including high,7,True
+2192,including high entropy alloys,3,True
+2193,including high hardness,3,True
+2194,including hydrogen evolution reaction,3,True
+2195,including oxides,3,True
+2196,increased amount,3,True
+2197,increased configurational entropy,7,True
+2198,increased entropy,5,True
+2199,increased hardness,4,True
+2200,increasing al content,11,True
+2201,increasing compositional complexity,4,True
+2202,increasing configurational entropy,3,True
+2203,increasing cr content,3,True
+2204,increasing demand,4,True
+2205,increasing entropy,4,True
+2206,increasing nb content,3,True
+2207,increasing sintering temperature,5,True
+2208,increasing temperature,29,True
+2209,increasing ti content,3,True
+2210,indentation fracture toughness,3,True
+2211,indentation load,3,True
+2212,indentation modulus,3,True
+2213,indentation size effect,3,True
+2214,indicating enhanced oxidation resistance,3,True
+2215,individual elements,5,True
+2216,induced lattice distortion,3,True
+2217,induced martensitic transformation,4,True
+2218,induced phase transitions,3,True
+2219,induced plasticity,3,True
+2220,induction melting,5,True
+2221,inductively coupled plasma,3,True
+2222,industrial application,6,True
+2223,industrial applications,9,True
+2224,industrial conditions,3,True
+2225,inert atmosphere,5,True
+2226,information entropy,3,True
+2227,information security,3,True
+2228,infrared emissivity,4,True
+2229,inherent chemical complexity,3,True
+2230,initial capacity,3,True
+2231,initial concentration,3,True
+2232,initial condition,3,True
+2233,initial coulombic efficiency,3,True
+2234,initial discharge capacity,7,True
+2235,initial dye concentration,4,True
+2236,initial materials,6,True
+2237,initial oxidation,3,True
+2238,initial oxidation stage,3,True
+2239,initial precursors,3,True
+2240,initial stage,3,True
+2241,inner layer,3,True
+2242,innovative approach,3,True
+2243,innovative high,4,True
+2244,inorganic compounds,3,True
+2245,insufficient oxidation resistance,3,True
+2246,insulator transitions,3,True
+2247,integrating high,3,True
+2248,intensively studied,3,True
+2249,interaction mechanism,3,True
+2250,interdendritic region,3,True
+2251,interdendritic regions,6,True
+2252,interesting properties,3,True
+2253,interface engineering,3,True
+2254,interfacial bonding,3,True
+2255,interfacial charge transfer,4,True
+2256,interfacial layer,3,True
+2257,interfacial microstructure,3,True
+2258,interfacial polarization,4,True
+2259,interfacial reaction,5,True
+2260,interfacial stability,3,True
+2261,interfacial water,3,True
+2262,interfacial water molecules,3,True
+2263,intermediate adsorption,3,True
+2264,intermediate temperature,3,True
+2265,intermediate temperatures,6,True
+2266,intermetallic compound,3,True
+2267,intermetallic compounds,7,True
+2268,intermetallic phases,6,True
+2269,internal oxidation,5,True
+2270,interstitial oxygen,3,True
+2271,interstitial sites,3,True
+2272,intraparticle diffusion models,4,True
+2273,intrinsic activity,7,True
+2274,intrinsic brittleness,4,True
+2275,intrinsic properties,6,True
+2276,inverse hall,3,True
+2277,inverse spinel phase,3,True
+2278,investigated alloys,3,True
+2279,investigated systematically,3,True
+2280,investigated temperature range,3,True
+2281,investigated using,14,True
+2282,investigated using x,5,True
+2283,inward diffusion,5,True
+2284,ion batteries,89,True
+2285,ion batteries due,12,True
+2286,ion battery,9,True
+2287,ion battery applications,5,True
+2288,ion battery cathode materials,3,True
+2289,ion battery cathodes,4,True
+2290,ion conduction,3,True
+2291,ion conductivity,5,True
+2292,ion irradiation,4,True
+2293,ion kinetics,3,True
+2294,ion migration,6,True
+2295,ion mobility,4,True
+2296,ion storage,4,True
+2297,ion transport,11,True
+2298,ion transport kinetics,4,True
+2299,ionic conductivity,21,True
+2300,ionic radii,4,True
+2301,ionic radius,6,True
+2302,ionization mass spectrometry,3,True
+2303,ir spectroscopy,3,True
+2304,iron oxide,4,True
+2305,iron oxide nanoparticles,4,True
+2306,irradiation hardening,5,True
+2307,irradiation resistance,4,True
+2308,irradiation tolerance,3,True
+2309,irreversible phase transition,4,True
+2310,irreversible phase transitions,4,True
+2311,isothermal entropy change,7,True
+2312,isothermal oxidation,16,True
+2313,isothermal oxidation resistance,4,True
+2314,isothermal oxidation tests,4,True
+2315,isothermal titration calorimetry,7,True
+2316,jet engines,3,True
+2317,joints brazed,3,True
+2318,joule heating,3,True
+2319,key challenge,5,True
+2320,key factor,5,True
+2321,key factors,3,True
+2322,key role,7,True
+2323,kinetic analysis,5,True
+2324,kinetic data,5,True
+2325,kinetic parameters,7,True
+2326,kinetic studies revealed,3,True
+2327,kinetic study,3,True
+2328,koh electrolyte,7,True
+2329,koh solution,3,True
+2330,kopp rule,4,True
+2331,l12 phase,4,True
+2332,langmuir isotherm,3,True
+2333,langmuir isotherm model,11,True
+2334,langmuir model,8,True
+2335,large amount,5,True
+2336,large compositional space,3,True
+2337,large configurational entropy,4,True
+2338,large current density,3,True
+2339,large differences,3,True
+2340,large energy density,3,True
+2341,large entropy,3,True
+2342,large family,3,True
+2343,large lattice distortion,3,True
+2344,large number,21,True
+2345,large polarization,3,True
+2346,large range,4,True
+2347,large recoverable energy density,3,True
+2348,large specific surface area,7,True
+2349,large surface area,4,True
+2350,laser beam welding,3,True
+2351,laser cladding,42,True
+2352,laser cladding technique,4,True
+2353,laser cladding technology,16,True
+2354,laser melting deposition,3,True
+2355,laser metal deposition,4,True
+2356,laser powder bed fusion,8,True
+2357,laser power,6,True
+2358,laser processing parameters,4,True
+2359,last decade,5,True
+2360,last two decades,4,True
+2361,latent heat,3,True
+2362,later stage,4,True
+2363,later stages,3,True
+2364,latest research progress,4,True
+2365,lattice constant,6,True
+2366,lattice constants,7,True
+2367,lattice defects,4,True
+2368,lattice distortion,67,True
+2369,lattice distortion effect,12,True
+2370,lattice distortion effects,4,True
+2371,lattice distortion induced,4,True
+2372,lattice distortions,14,True
+2373,lattice mismatch,3,True
+2374,lattice oxygen,16,True
+2375,lattice oxygen mechanism,10,True
+2376,lattice oxygen oxidation mechanism,6,True
+2377,lattice parameter,21,True
+2378,lattice parameters,16,True
+2379,lattice strain,15,True
+2380,lattice structure,5,True
+2381,lattice thermal conductivity,8,True
+2382,laves phase,19,True
+2383,laves phases,10,True
+2384,layer formation,3,True
+2385,layered cathodes,3,True
+2386,layered double hydroxide,3,True
+2387,layered double hydroxides,6,True
+2388,layered framework,3,True
+2389,layered oxide cathode materials,4,True
+2390,layered oxide cathodes,15,True
+2391,layered oxides,18,True
+2392,layered structure,6,True
+2393,layered transition,4,True
+2394,layered transition metal oxides,7,True
+2395,learned interatomic potential,3,True
+2396,learned interatomic potentials,3,True
+2397,learning interatomic potential,5,True
+2398,learning interatomic potentials,3,True
+2399,least five elements,8,True
+2400,length scales,3,True
+2401,level current density,4,True
+2402,lewis acid sites,3,True
+2403,li metal,3,True
+2404,lightweight refractory high,3,True
+2405,like activity,4,True
+2406,like behavior,4,True
+2407,like structure,6,True
+2408,like thermal conductivity,3,True
+2409,likely due,3,True
+2410,limited active sites,3,True
+2411,limited understanding,4,True
+2412,limiting step,5,True
+2413,line transmittance,4,True
+2414,linear ablation rate,3,True
+2415,linear sweep voltammetry,3,True
+2416,linear thermal expansion,3,True
+2417,liquid phase,7,True
+2418,literature data,5,True
+2419,literature reports,3,True
+2420,lithiation process,3,True
+2421,lithium half,3,True
+2422,lithium ion batteries,4,True
+2423,lithium ions,7,True
+2424,lithium polysulfides,8,True
+2425,local atomic environments,4,True
+2426,local chemical order,5,True
+2427,local chemical ordering,3,True
+2428,local coordination environments,6,True
+2429,local disorder,6,True
+2430,local lattice distortion,8,True
+2431,local order,3,True
+2432,local structural distortion,3,True
+2433,local structure,8,True
+2434,long cycle life,11,True
+2435,long time,3,True
+2436,low activation energy,4,True
+2437,low activity,3,True
+2438,low capacity,3,True
+2439,low capacity decay rate,5,True
+2440,low cell voltage,6,True
+2441,low coefficient,4,True
+2442,low conductivity,3,True
+2443,low content,3,True
+2444,low corrosion current density,4,True
+2445,low cost,27,True
+2446,low density,8,True
+2447,low detection limit,6,True
+2448,low dielectric loss,5,True
+2449,low elastic modulus,3,True
+2450,low electric field,6,True
+2451,low electric fields,4,True
+2452,low energy consumption,7,True
+2453,low energy density,3,True
+2454,low friction,5,True
+2455,low friction coefficient,6,True
+2456,low growth rate,3,True
+2457,low hysteresis,4,True
+2458,low initial coulombic efficiency,3,True
+2459,low leakage current,3,True
+2460,low leakage current density,3,True
+2461,low melting point,3,True
+2462,low onset potential,3,True
+2463,low overpotential,28,True
+2464,low overpotentials,6,True
+2465,low porosity,5,True
+2466,low potential,6,True
+2467,low power consumption,3,True
+2468,low stability,3,True
+2469,low surface area,3,True
+2470,low tafel slope,7,True
+2471,low temperature,27,True
+2472,low temperatures,24,True
+2473,low thermal conductivities,3,True
+2474,low thermal conductivity,52,True
+2475,low thermal emittance,4,True
+2476,low thermal expansion coefficient,3,True
+2477,low toxicity,3,True
+2478,low value,4,True
+2479,low wear,3,True
+2480,low wear rate,8,True
+2481,lower content,3,True
+2482,lower corrosion current density,4,True
+2483,lower corrosion rate,4,True
+2484,lower energy barrier,5,True
+2485,lower friction coefficient,8,True
+2486,lower gibbs free energy,5,True
+2487,lower onset potential,3,True
+2488,lower overpotential,3,True
+2489,lower temperature,4,True
+2490,lower temperatures,15,True
+2491,lower thermal conductivity,5,True
+2492,lower wear rate,3,True
+2493,lowest coefficient,3,True
+2494,lowest corrosion current density,9,True
+2495,lowest friction coefficient,9,True
+2496,lowest resistivity,4,True
+2497,lowest thermal conductivity,6,True
+2498,lowest value,5,True
+2499,lowest wear rate,14,True
+2500,lowest wear rates,3,True
+2501,lubrication effect,3,True
+2502,m2 high,3,True
+2503,m23c6 carbides,3,True
+2504,machine learning,28,True
+2505,machine learning framework,3,True
+2506,machine learning interatomic potentials,3,True
+2507,machine learning potentials,3,True
+2508,magnesium alloys,3,True
+2509,magnesium oxide,3,True
+2510,magnetic anisotropy,4,True
+2511,magnetic characterization,3,True
+2512,magnetic data,3,True
+2513,magnetic entropy change,11,True
+2514,magnetic field,12,True
+2515,magnetic field change,3,True
+2516,magnetic frustration,3,True
+2517,magnetic interaction,3,True
+2518,magnetic loss,5,True
+2519,magnetic materials,7,True
+2520,magnetic measurements,6,True
+2521,magnetic order,4,True
+2522,magnetic ordering,7,True
+2523,magnetic parameters,3,True
+2524,magnetic properties,65,True
+2525,magnetic refrigeration,7,True
+2526,magnetic susceptibility,10,True
+2527,magnetic transition,5,True
+2528,magnetocaloric effect,10,True
+2529,magnetocaloric performance,3,True
+2530,magnetocaloric properties,9,True
+2531,magnetoplumbite structure,4,True
+2532,magnetron sputtering,23,True
+2533,magnetron sputtering technique,3,True
+2534,magnetron sputtering technology,3,True
+2535,magnitude lower,7,True
+2536,main challenge,3,True
+2537,main components,4,True
+2538,main phase,8,True
+2539,main product,3,True
+2540,main reasons,3,True
+2541,main source,3,True
+2542,main strengthening mechanism,4,True
+2543,main wear mechanism,5,True
+2544,main wear mechanisms,10,True
+2545,mainly abrasive wear,5,True
+2546,mainly ascribed,3,True
+2547,mainly attributed,12,True
+2548,mainly based,4,True
+2549,mainly composed,10,True
+2550,mainly determined,3,True
+2551,mainly due,9,True
+2552,maintaining high hardness,3,True
+2553,maintaining performance,3,True
+2554,maintaining stability,3,True
+2555,maintaining stable operation,4,True
+2556,maintaining stable performance,3,True
+2557,maintaining structural integrity,3,True
+2558,maintains stable operation,3,True
+2559,major challenge,9,True
+2560,major obstacle,5,True
+2561,major role,3,True
+2562,manganese oxide,4,True
+2563,many applications,6,True
+2564,many fields,5,True
+2565,many high,6,True
+2566,marine environments,4,True
+2567,mass activity,15,True
+2568,mass disorder,4,True
+2569,mass gain,6,True
+2570,mass loss,3,True
+2571,mass production,4,True
+2572,mass transfer,5,True
+2573,material achieves,3,True
+2574,material composition,3,True
+2575,material delivers,4,True
+2576,material design,11,True
+2577,material development,3,True
+2578,material exhibits,7,True
+2579,material performance,4,True
+2580,material properties,9,True
+2581,material removal rate,4,True
+2582,material selection,3,True
+2583,materials based,3,True
+2584,materials characterized,4,True
+2585,materials design,7,True
+2586,materials development,4,True
+2587,materials discovery,5,True
+2588,materials due,5,True
+2589,materials engineering,3,True
+2590,materials science,22,True
+2591,materials science due,4,True
+2592,materials used,7,True
+2593,mathematical model,3,True
+2594,matrix composites,6,True
+2595,matrix interface,3,True
+2596,matrix phase,3,True
+2597,max phase ceramics,3,True
+2598,max phases,4,True
+2599,maximum adsorption capacity,19,True
+2600,maximum current density,4,True
+2601,maximum dielectric constant,3,True
+2602,maximum entropy,5,True
+2603,maximum entropy method,14,True
+2604,maximum hardness,7,True
+2605,maximum magnetic entropy change,3,True
+2606,maximum polarization,5,True
+2607,maximum power density,6,True
+2608,maximum reflection loss,3,True
+2609,maximum value,12,True
+2610,mb removal,3,True
+2611,mc carbides,5,True
+2612,md simulations,3,True
+2613,mean absolute error,3,True
+2614,mean grain size,4,True
+2615,mean size,3,True
+2616,measured using,3,True
+2617,mechanical activation,3,True
+2618,mechanical alloying,67,True
+2619,mechanical alloying behavior,3,True
+2620,mechanical alloying followed,9,True
+2621,mechanical alloying process,6,True
+2622,mechanical alloying technique,3,True
+2623,mechanical behavior,12,True
+2624,mechanical characteristics,11,True
+2625,mechanical characterization,3,True
+2626,mechanical milling,6,True
+2627,mechanical performance,20,True
+2628,mechanical properties,348,True
+2629,mechanical response,5,True
+2630,mechanical responses,3,True
+2631,mechanical stability,8,True
+2632,mechanical strength,19,True
+2633,mechanical wear,5,True
+2634,mechanically alloyed,6,True
+2635,mechanically alloyed powders,5,True
+2636,mechanism may,3,True
+2637,mechanistic framework,3,True
+2638,mechanistic investigations reveal,3,True
+2639,mechanistic studies reveal,4,True
+2640,mechanistic understanding,5,True
+2641,mediated mechanism,3,True
+2642,medium entropy alloys,4,True
+2643,medium entropy oxide,3,True
+2644,melting method,5,True
+2645,melting point,7,True
+2646,melting temperature,5,True
+2647,melting temperatures,4,True
+2648,membrane electrode assembly,6,True
+2649,mesoporous framework,3,True
+2650,mesoporous structure,3,True
+2651,metabolic syndrome,3,True
+2652,metal active sites,5,True
+2653,metal alloys,7,True
+2654,metal atoms,7,True
+2655,metal carbides,9,True
+2656,metal cations,11,True
+2657,metal chlorides,3,True
+2658,metal components,6,True
+2659,metal dissolution,3,True
+2660,metal electrocatalysts,4,True
+2661,metal elements,19,True
+2662,metal high,4,True
+2663,metal ions,14,True
+2664,metal matrix,3,True
+2665,metal matrix composites,8,True
+2666,metal nitrates,3,True
+2667,metal oxide,10,True
+2668,metal oxide particles,3,True
+2669,metal oxides,43,True
+2670,metal powders,3,True
+2671,metal precursors,6,True
+2672,metal salts,4,True
+2673,metal sites,3,True
+2674,metal species,4,True
+2675,metallic alloys,7,True
+2676,metallic binder,3,True
+2677,metallic elements,10,True
+2678,metallic glasses,4,True
+2679,metallic materials,4,True
+2680,metallic matrix,3,True
+2681,metallic phase,4,True
+2682,metallic states,4,True
+2683,metallic sublattice,3,True
+2684,metallurgical bonding,3,True
+2685,metallurgically bonded,3,True
+2686,metastable phases,4,True
+2687,methane oxidation,3,True
+2688,methanol electro,3,True
+2689,methanol oxidation reaction,17,True
+2690,methylene blue,7,True
+2691,methylene blue dye,3,True
+2692,metropolis monte carlo simulations,3,True
+2693,microplasma spraying,3,True
+2694,microstructural analyses reveal,3,True
+2695,microstructural analyses revealed,3,True
+2696,microstructural analysis,3,True
+2697,microstructural analysis revealed,6,True
+2698,microstructural analysis showed,3,True
+2699,microstructural changes,4,True
+2700,microstructural characteristics,3,True
+2701,microstructural characterization,4,True
+2702,microstructural engineering,3,True
+2703,microstructural evolution,29,True
+2704,microstructural features,6,True
+2705,microstructural properties,7,True
+2706,microstructural refinement,4,True
+2707,microstructure analysis,3,True
+2708,microstructure characteristics,3,True
+2709,microstructure evolution,15,True
+2710,microstructure formation,3,True
+2711,microstructure homogeneity,3,True
+2712,microwave absorption performance,4,True
+2713,microwave dielectric ceramics,3,True
+2714,microwave dielectric characteristics,3,True
+2715,microwave dielectric properties,4,True
+2716,migration barriers,3,True
+2717,mild conditions,10,True
+2718,mild steel,4,True
+2719,mild steel substrate,4,True
+2720,milled powders,4,True
+2721,milling duration,3,True
+2722,milling parameters,3,True
+2723,milling process,4,True
+2724,milling time,6,True
+2725,minimum reflection loss,17,True
+2726,minimum thermal conductivity,3,True
+2727,minimum wear rate,3,True
+2728,minor addition,3,True
+2729,minor amount,3,True
+2730,mixed oxide,3,True
+2731,mixed oxides,4,True
+2732,mixed powders,5,True
+2733,mixed valence states,4,True
+2734,mixing enthalpy,8,True
+2735,mixing entropy,11,True
+2736,ml models,3,True
+2737,mn elements,3,True
+2738,mo content,6,True
+2739,model heas,3,True
+2740,model reaction,3,True
+2741,model system,6,True
+2742,moderate electric field,4,True
+2743,moderate electric fields,5,True
+2744,modern industry,3,True
+2745,modern power electronics,3,True
+2746,modified pechini method,5,True
+2747,modulus values,3,True
+2748,molar heat capacity,6,True
+2749,molar ratio,14,True
+2750,molecular dynamics,6,True
+2751,molecular dynamics simulations,10,True
+2752,molecular interactions,5,True
+2753,molten salts,3,True
+2754,monoclinic structure,5,True
+2755,monte carlo,4,True
+2756,monte carlo simulations,5,True
+2757,morphotropic phase boundary,4,True
+2758,much higher,16,True
+2759,much lower,10,True
+2760,much smaller,5,True
+2761,muffle furnace,3,True
+2762,multicomponent alloys,8,True
+2763,multicomponent ceramics,3,True
+2764,multicomponent high,3,True
+2765,multicomponent materials,6,True
+2766,multicomponent oxide,3,True
+2767,multicomponent oxides,10,True
+2768,multicomponent systems,13,True
+2769,multifunctional materials,8,True
+2770,multifunctional properties,3,True
+2771,multilayer ceramic capacitors,12,True
+2772,multilayer coatings,3,True
+2773,multiphase microstructure,3,True
+2774,multiphase structure,3,True
+2775,multiple active sites,4,True
+2776,multiple cations,11,True
+2777,multiple components,3,True
+2778,multiple elements,14,True
+2779,multiple metal cations,6,True
+2780,multiple metal cations within,3,True
+2781,multiple metal elements,6,True
+2782,multiple metal ions,3,True
+2783,multiple principal cations,3,True
+2784,multiple principal elements,8,True
+2785,multiple strengthening mechanisms,3,True
+2786,n coating,4,True
+2787,n coatings,7,True
+2788,n film,3,True
+2789,n films,4,True
+2790,n high,8,True
+2791,n increased,3,True
+2792,n layer,3,True
+2793,nacl solution,23,True
+2794,nanocrystalline structure,4,True
+2795,nanostructured hea,3,True
+2796,narrow bandgap,4,True
+2797,narrower bandgap,3,True
+2798,nb addition,4,True
+2799,nb content,5,True
+2800,nb elements,4,True
+2801,nb system,3,True
+2802,nbc particles,3,True
+2803,neel temperature,4,True
+2804,negative thermal expansion,5,True
+2805,negative value,4,True
+2806,negative values,3,True
+2807,negligible performance degradation,3,True
+2808,neuromorphic computing,3,True
+2809,neutron diffraction,4,True
+2810,neutron diffraction data,4,True
+2811,neutron powder diffraction,4,True
+2812,new applications,3,True
+2813,new approach,13,True
+2814,new avenue,3,True
+2815,new avenues,3,True
+2816,new class,43,True
+2817,new compositions,6,True
+2818,new concept,7,True
+2819,new design paradigm,3,True
+2820,new family,8,True
+2821,new functional materials,3,True
+2822,new generation,5,True
+2823,new group,4,True
+2824,new heos,4,True
+2825,new high,17,True
+2826,new idea,11,True
+2827,new insight,8,True
+2828,new materials,11,True
+2829,new method,6,True
+2830,new opportunity,4,True
+2831,new paradigm,12,True
+2832,new path,3,True
+2833,new pathway,6,True
+2834,new perspective,4,True
+2835,new phases,3,True
+2836,new route,9,True
+2837,new single,3,True
+2838,new strategy,20,True
+2839,new type,27,True
+2840,new types,3,True
+2841,new way,6,True
+2842,new window,4,True
+2843,newly formed,3,True
+2844,next generation,5,True
+2845,nh3 yield rate,3,True
+2846,ni elements,3,True
+2847,ni heas,3,True
+2848,nickel foam,7,True
+2849,niobium intermetallic composite elaboration,3,True
+2850,nitrate reduction,3,True
+2851,nitrate reduction reaction,8,True
+2852,nitride coatings,3,True
+2853,nitride coatings based,3,True
+2854,nitride film,3,True
+2855,nitride films,7,True
+2856,nitrogen content,9,True
+2857,nitrogen flow,4,True
+2858,nitrogen flow rate,5,True
+2859,nitrogen reduction reaction,7,True
+2860,nitrogen vacancies,3,True
+2861,noble metal,11,True
+2862,noble metal catalysts,6,True
+2863,noble metal high,3,True
+2864,noble metals,9,True
+2865,nominal composition,9,True
+2866,nominal compositions,4,True
+2867,nonlinear partial differential equations,3,True
+2868,novel approach,16,True
+2869,novel class,11,True
+2870,novel high,31,True
+2871,novel high entropy alloy,4,True
+2872,novel materials,16,True
+2873,novel method,4,True
+2874,novel strategy,13,True
+2875,novel type,3,True
+2876,nuclear energy,4,True
+2877,nuclear magnetic resonance,4,True
+2878,nuclear magnetic resonance spectroscopy,3,True
+2879,nuclear reactors,4,True
+2880,nuclear waste,3,True
+2881,number density,4,True
+2882,nusselt number,6,True
+2883,nx high,6,True
+2884,o3 high,6,True
+2885,observed experimentally,3,True
+2886,obtained alloys,3,True
+2887,obtained results,4,True
+2888,obtained results demonstrate,4,True
+2889,obtained samples,4,True
+2890,obtained values,3,True
+2891,obtaining high,4,True
+2892,octahedral site,3,True
+2893,octahedral sites,10,True
+2894,oer activity,9,True
+2895,oer catalysis,3,True
+2896,oer kinetics,3,True
+2897,oer mechanism,3,True
+2898,oer performance,10,True
+2899,oer process,8,True
+2900,offering valuable insights,6,True
+2901,offers insights,3,True
+2902,offers valuable insights,3,True
+2903,often difficult,3,True
+2904,often limited,5,True
+2905,often used,4,True
+2906,oh adsorption,3,True
+2907,oil production,3,True
+2908,one hand,8,True
+2909,one order,5,True
+2910,onset temperature,4,True
+2911,operando characterization,3,True
+2912,operates stably,4,True
+2913,operating conditions,6,True
+2914,operating temperatures,4,True
+2915,operational conditions,5,True
+2916,operational stability,3,True
+2917,optical applications,3,True
+2918,optical bandgap,3,True
+2919,optical density,3,True
+2920,optical devices,3,True
+2921,optical materials,4,True
+2922,optical microscope,4,True
+2923,optical microscopy,4,True
+2924,optical properties,16,True
+2925,optimal balance,3,True
+2926,optimal combination,3,True
+2927,optimal composition,9,True
+2928,optimal conditions,4,True
+2929,optimal oxidation resistance,3,True
+2930,optimal performance,7,True
+2931,optimal sintering temperature,3,True
+2932,optimized conditions,3,True
+2933,optimized electronic structure,6,True
+2934,optimized heo,4,True
+2935,orbital degrees,3,True
+2936,orbital hybridization,5,True
+2937,order kinetic model,8,True
+2938,order kinetics,8,True
+2939,order model,12,True
+2940,order phase transition,4,True
+2941,ordered phase,4,True
+2942,ordinary differential equations,4,True
+2943,organic dyes,3,True
+2944,organic framework,7,True
+2945,organic frameworks,5,True
+2946,organic pollutants,3,True
+2947,organic solvents,4,True
+2948,orowan strengthening,3,True
+2949,orthorhombic phase,4,True
+2950,orthorhombic structure,3,True
+2951,outer layer,5,True
+2952,outperforming commercial pt,4,True
+2953,outstanding combination,3,True
+2954,outstanding cycling stability,4,True
+2955,outstanding durability,4,True
+2956,outstanding mechanical properties,13,True
+2957,outstanding oxidation resistance,3,True
+2958,outstanding performance,5,True
+2959,outstanding properties,8,True
+2960,outstanding recoverable energy density,3,True
+2961,outstanding stability,4,True
+2962,outstanding temperature stability,4,True
+2963,outward diffusion,10,True
+2964,overall mechanical properties,4,True
+2965,overall performance,6,True
+2966,overall properties,3,True
+2967,overall water,3,True
+2968,overall water splitting,10,True
+2969,oxidation behavior,85,True
+2970,oxidation behaviors,9,True
+2971,oxidation behaviour,12,True
+2972,oxidation conditions,3,True
+2973,oxidation kinetics,32,True
+2974,oxidation kinetics curve,3,True
+2975,oxidation layer,4,True
+2976,oxidation layers,3,True
+2977,oxidation mechanism,10,True
+2978,oxidation mechanisms,8,True
+2979,oxidation performance,10,True
+2980,oxidation process,20,True
+2981,oxidation processes,6,True
+2982,oxidation products,17,True
+2983,oxidation properties,7,True
+2984,oxidation rate,22,True
+2985,oxidation rate constant,3,True
+2986,oxidation rate constants,4,True
+2987,oxidation rates,6,True
+2988,oxidation reaction,6,True
+2989,oxidation reactions,11,True
+2990,oxidation resistance,137,True
+2991,oxidation resistance due,3,True
+2992,oxidation state,20,True
+2993,oxidation states,11,True
+2994,oxidation temperature,5,True
+2995,oxidation testing,4,True
+2996,oxidation tests,6,True
+2997,oxidation wear,22,True
+2998,oxidative dehydrogenation,3,True
+2999,oxidative stability,6,True
+3000,oxidative stability index,3,True
+3001,oxidative wear,35,True
+3002,oxidative wear mechanism,3,True
+3003,oxide catalysts,3,True
+3004,oxide ceramics,13,True
+3005,oxide compounds,5,True
+3006,oxide dispersion,4,True
+3007,oxide film,13,True
+3008,oxide films,9,True
+3009,oxide formation,8,True
+3010,oxide impurities,5,True
+3011,oxide interface,7,True
+3012,oxide layer,34,True
+3013,oxide layer formation,4,True
+3014,oxide layer formed,5,True
+3015,oxide layer thickness,3,True
+3016,oxide layers,11,True
+3017,oxide materials,5,True
+3018,oxide particles,10,True
+3019,oxide phase,5,True
+3020,oxide phases,9,True
+3021,oxide scale,25,True
+3022,oxide scales,11,True
+3023,oxide thin films,3,True
+3024,oxides formed,6,True
+3025,oxygen adsorption,5,True
+3026,oxygen atoms,6,True
+3027,oxygen batteries,3,True
+3028,oxygen bonds,6,True
+3029,oxygen contamination,3,True
+3030,oxygen content,9,True
+3031,oxygen contents,4,True
+3032,oxygen defects,3,True
+3033,oxygen diffusion,3,True
+3034,oxygen electrodes,7,True
+3035,oxygen evolution,15,True
+3036,oxygen evolution reaction,178,True
+3037,oxygen evolution reactions,9,True
+3038,oxygen loss,3,True
+3039,oxygen non,4,True
+3040,oxygen partial pressure,9,True
+3041,oxygen reduction,7,True
+3042,oxygen reduction reaction,46,True
+3043,oxygen reduction reactions,4,True
+3044,oxygen species,3,True
+3045,oxygen sublattice,5,True
+3046,oxygen transport,3,True
+3047,oxygen vacancies,67,True
+3048,oxygen vacancy,19,True
+3049,oxygen vacancy concentration,15,True
+3050,oxygen vacancy concentrations,3,True
+3051,oxygen vacancy engineering,4,True
+3052,oxygen vacancy formation,3,True
+3053,oxygen vacancy formation energies,3,True
+3054,oxygenated intermediates,3,True
+3055,p orbitals,3,True
+3056,pack boriding,3,True
+3057,pair distribution function,3,True
+3058,pair electrons,3,True
+3059,paper discusses,3,True
+3060,paper investigates,4,True
+3061,paper presents,11,True
+3062,paper provides,4,True
+3063,paper reports,8,True
+3064,paper reviews,6,True
+3065,paper systematically reviews,3,True
+3066,parabolic law,9,True
+3067,parabolic rate constant,3,True
+3068,parabolic rate law,19,True
+3069,paradigm shift,3,True
+3070,paramagnetic state,3,True
+3071,parent compounds,3,True
+3072,partial substitution,10,True
+3073,partially oxidized,3,True
+3074,particle size,18,True
+3075,particle size distribution,5,True
+3076,particle sizes,4,True
+3077,particular attention,5,True
+3078,particular emphasis,6,True
+3079,particularly attractive,3,True
+3080,particularly well suited,3,True
+3081,passivation film,3,True
+3082,passive film,20,True
+3083,passive film formed,7,True
+3084,passive films,5,True
+3085,past decade,7,True
+3086,past two decades,5,True
+3087,pd sites,3,True
+3088,peak current density,3,True
+3089,peak power density,23,True
+3090,per cycle,7,True
+3091,performance catalysts,3,True
+3092,performance cathode materials,4,True
+3093,performance ceramics,4,True
+3094,performance dielectric capacitors,4,True
+3095,performance dielectrics,4,True
+3096,performance electrocaloric materials,3,True
+3097,performance electrocatalysts,3,True
+3098,performance enhancement,7,True
+3099,performance enhancements,3,True
+3100,performance high,5,True
+3101,performance improvement,6,True
+3102,performance layered oxide cathodes,3,True
+3103,performance lithium,3,True
+3104,performance materials,9,True
+3105,performance metrics,3,True
+3106,performance oer electrocatalysts,4,True
+3107,performance optimization,7,True
+3108,performance relationship,3,True
+3109,periodic table,8,True
+3110,perovskite oxides,15,True
+3111,perovskite structure,7,True
+3112,perovskite structures,3,True
+3113,phase alloys,3,True
+3114,phase analysis,3,True
+3115,phase bcc,4,True
+3116,phase behavior,4,True
+3117,phase body,4,True
+3118,phase boundary,4,True
+3119,phase ceramics,3,True
+3120,phase composition,95,True
+3121,phase compositions,12,True
+3122,phase constitution,12,True
+3123,phase crystal structure,4,True
+3124,phase decomposition,4,True
+3125,phase diagram,9,True
+3126,phase diagrams,8,True
+3127,phase equilibria,6,True
+3128,phase evolution,36,True
+3129,phase face,8,True
+3130,phase fcc,7,True
+3131,phase fcc structure,5,True
+3132,phase fluorite structure,4,True
+3133,phase formation,37,True
+3134,phase fraction,4,True
+3135,phase hea,3,True
+3136,phase heas,6,True
+3137,phase heb,3,True
+3138,phase hecs,4,True
+3139,phase heo,4,True
+3140,phase heos,7,True
+3141,phase high,31,True
+3142,phase homogeneous,3,True
+3143,phase instability,3,True
+3144,phase interfaces,3,True
+3145,phase materials,8,True
+3146,phase method,5,True
+3147,phase microstructure,3,True
+3148,phase multi,3,True
+3149,phase nanostructure,4,True
+3150,phase oxide,3,True
+3151,phase oxides,4,True
+3152,phase particles,3,True
+3153,phase purity,8,True
+3154,phase pyrochlore structure,4,True
+3155,phase rock,8,True
+3156,phase rock salt structure,4,True
+3157,phase samples,3,True
+3158,phase separation,16,True
+3159,phase solid,4,True
+3160,phase solid solution,22,True
+3161,phase solid solution materials,3,True
+3162,phase solid solution structure,6,True
+3163,phase solid solutions,15,True
+3164,phase space,3,True
+3165,phase spinel high,3,True
+3166,phase spinel structure,4,True
+3167,phase stability,76,True
+3168,phase stabilization,4,True
+3169,phase state,7,True
+3170,phase structure,68,True
+3171,phase structure consisting,5,True
+3172,phase structures,17,True
+3173,phase synthesis,10,True
+3174,phase transformation,22,True
+3175,phase transformations,7,True
+3176,phase transformations occurring,3,True
+3177,phase transition,25,True
+3178,phase transition behavior,3,True
+3179,phase transitions,25,True
+3180,phenomenological model,3,True
+3181,phonon scattering,7,True
+3182,phonon transport,4,True
+3183,photocatalytic activity,6,True
+3184,photocatalytic applications,5,True
+3185,photocatalytic hydrogen production,3,True
+3186,photocatalytic performance,5,True
+3187,photocatalytic reactions,3,True
+3188,photocatalytic water splitting,5,True
+3189,photogenerated carriers,3,True
+3190,photogenerated charge carriers,3,True
+3191,photothermal conversion efficiency,3,True
+3192,physical properties,31,True
+3193,physical unclonable function,3,True
+3194,physical unclonable functions,4,True
+3195,physical vapor deposition,3,True
+3196,physically unclonable functions,3,True
+3197,physicochemical properties,12,True
+3198,piezoelectric properties,3,True
+3199,pinning effect,5,True
+3200,pitting corrosion,7,True
+3201,pitting corrosion resistance,3,True
+3202,pitting resistance,3,True
+3203,pivotal role,16,True
+3204,planetary ball mill,9,True
+3205,plasma cladding,5,True
+3206,plasma nitriding,6,True
+3207,plasma sintering,5,True
+3208,plasma spraying,3,True
+3209,plastic deformation,15,True
+3210,plastic flow,3,True
+3211,plastic strain,5,True
+3212,plastic waste,4,True
+3213,platinum group metals,3,True
+3214,pnma space group,5,True
+3215,point defect model,3,True
+3216,point defects,10,True
+3217,point energy,3,True
+3218,point flexural strength,3,True
+3219,polar nanoclusters,3,True
+3220,polarization resistance,3,True
+3221,polarization response,4,True
+3222,polycrystalline samples,5,True
+3223,polyethylene oxide,7,True
+3224,polyethylene terephthalate,8,True
+3225,polymer chains,3,True
+3226,polymer matrix,3,True
+3227,poor catalytic activity,3,True
+3228,poor cycling stability,9,True
+3229,poor impedance matching,3,True
+3230,poor oxidation resistance,6,True
+3231,poor rate capability,3,True
+3232,poor rate performance,7,True
+3233,poor stability,7,True
+3234,poor structural stability,4,True
+3235,pore size distribution,4,True
+3236,pore structure,3,True
+3237,porous high,9,True
+3238,porous media,3,True
+3239,porous structure,8,True
+3240,positive effect,5,True
+3241,positive electrode,3,True
+3242,positive electrode material,3,True
+3243,positive electrode materials,3,True
+3244,positive enthalpy,4,True
+3245,positively correlated,3,True
+3246,possible applications,6,True
+3247,possible combinations,3,True
+3248,potential applicability,3,True
+3249,potential application,13,True
+3250,potential applications,39,True
+3251,potential candidate,7,True
+3252,potential candidate material,3,True
+3253,potential candidates,10,True
+3254,potential difference,3,True
+3255,potential energy surface,3,True
+3256,potential high,3,True
+3257,potential materials,3,True
+3258,potential solution,3,True
+3259,potential structural materials,3,True
+3260,potential use,8,True
+3261,potential window,4,True
+3262,potentially serve,3,True
+3263,potentially used,3,True
+3264,potentiodynamic polarization,8,True
+3265,potentiodynamic polarization measurements,3,True
+3266,powder form,3,True
+3267,powder metallurgy,23,True
+3268,powder metallurgy methods,4,True
+3269,powder metallurgy route,6,True
+3270,powder mixture,7,True
+3271,powder ratio,3,True
+3272,powder x,11,True
+3273,power densities,3,True
+3274,power density,20,True
+3275,power factor,3,True
+3276,power generation,5,True
+3277,power impulse magnetron sputtering,5,True
+3278,power systems,3,True
+3279,powerful strategy,4,True
+3280,powerful tool,4,True
+3281,practical applicability,3,True
+3282,practical application,45,True
+3283,practical applications,54,True
+3284,practical deployment,6,True
+3285,practical implementation,3,True
+3286,practical use,3,True
+3287,precious metal,3,True
+3288,precious metal catalysts,9,True
+3289,precious metals,4,True
+3290,precipitated phases,4,True
+3291,precipitation behavior,3,True
+3292,precipitation hardening,8,True
+3293,precipitation method,3,True
+3294,precipitation strengthening,14,True
+3295,precipitation technique,3,True
+3296,precise control,13,True
+3297,precision components,3,True
+3298,predictive modeling,3,True
+3299,predominant wear mechanism,3,True
+3300,preferential growth,3,True
+3301,preferential oxidation,10,True
+3302,preferred orientation,7,True
+3303,preparation methods,6,True
+3304,preparation process,6,True
+3305,prepare high,3,True
+3306,prepared high,9,True
+3307,prepared material,3,True
+3308,prepared samples,5,True
+3309,prepared using,17,True
+3310,prepared via,6,True
+3311,preparing high,7,True
+3312,present alloy,3,True
+3313,present article,3,True
+3314,present evidence,3,True
+3315,present investigation,3,True
+3316,present paper,8,True
+3317,present research,6,True
+3318,present study,32,True
+3319,present study aims,5,True
+3320,present study focuses,4,True
+3321,present study investigates,3,True
+3322,present study shows,3,True
+3323,present work,37,True
+3324,present work investigates,3,True
+3325,present work provides,3,True
+3326,press sintering,4,True
+3327,pressing sintering,6,True
+3328,pressure conditions,4,True
+3329,pressure high,3,True
+3330,pressure sintering,4,True
+3331,pressure synthesis,4,True
+3332,pressure torsion,6,True
+3333,pressureless sintering,9,True
+3334,previous reports,3,True
+3335,previous research,3,True
+3336,previous studies,10,True
+3337,previous work,4,True
+3338,previously reported,8,True
+3339,previously reported values,3,True
+3340,primarily attributed,6,True
+3341,primarily composed,5,True
+3342,primarily due,13,True
+3343,primarily owing,3,True
+3344,primary mechanism,4,True
+3345,primary phase,4,True
+3346,principal element,4,True
+3347,principal element alloys,9,True
+3348,principal elements,13,True
+3349,principles calculations,22,True
+3350,principles density functional theory,4,True
+3351,prior studies,3,True
+3352,process control agent,5,True
+3353,process control agents,3,True
+3354,process optimization,3,True
+3355,process parameters,16,True
+3356,process temperature,3,True
+3357,processed alloy,4,True
+3358,processed samples,3,True
+3359,processing parameters,4,True
+3360,processing route,4,True
+3361,processing routes,4,True
+3362,processing techniques,3,True
+3363,produce coatings,3,True
+3364,produce green hydrogen,3,True
+3365,produce hea,4,True
+3366,produce high,7,True
+3367,produce hydrogen,3,True
+3368,produced samples,4,True
+3369,produced via,3,True
+3370,producing high,3,True
+3371,profound influence,3,True
+3372,projected density,3,True
+3373,prolonged cycling,3,True
+3374,prolonged exposure,3,True
+3375,promising alternative,12,True
+3376,promising alternatives,3,True
+3377,promising anode material,3,True
+3378,promising anode materials,7,True
+3379,promising application,3,True
+3380,promising applications,10,True
+3381,promising approach,12,True
+3382,promising avenue,5,True
+3383,promising candidate,19,True
+3384,promising candidate material,4,True
+3385,promising candidate materials,3,True
+3386,promising candidates,50,True
+3387,promising catalyst,3,True
+3388,promising catalysts,13,True
+3389,promising cathode candidates,5,True
+3390,promising cathode material,4,True
+3391,promising cathode materials,13,True
+3392,promising cathodes,3,True
+3393,promising class,10,True
+3394,promising design strategy,3,True
+3395,promising electrocatalyst,3,True
+3396,promising electrocatalysts,6,True
+3397,promising electrode materials,5,True
+3398,promising functional properties,3,True
+3399,promising high,5,True
+3400,promising material,7,True
+3401,promising materials,24,True
+3402,promising mechanical properties,3,True
+3403,promising new materials,3,True
+3404,promising pathway,5,True
+3405,promising performance,3,True
+3406,promising platform,10,True
+3407,promising potential,5,True
+3408,promising properties,4,True
+3409,promising route,11,True
+3410,promising solution,5,True
+3411,promising strategy,36,True
+3412,promising technology,3,True
+3413,promising way,7,True
+3414,promising ways,3,True
+3415,promoting different oxidation states,3,True
+3416,propagating high,14,True
+3417,propane conversion,3,True
+3418,property relationship,3,True
+3419,property relationships,7,True
+3420,proposed method,5,True
+3421,propulsion systems,3,True
+3422,propylene oxide,3,True
+3423,protective argon atmosphere,3,True
+3424,protective atmosphere,5,True
+3425,protective coatings,13,True
+3426,protective oxide film,3,True
+3427,protective oxide layer,11,True
+3428,protective oxide layers,5,True
+3429,protective oxide scale,4,True
+3430,protective oxide scales,3,True
+3431,protective oxides,6,True
+3432,protonic ceramic electrochemical cells,6,True
+3433,provide guidance,5,True
+3434,provide insights,6,True
+3435,provides valuable insights,6,True
+3436,providing new insights,3,True
+3437,providing valuable guidance,5,True
+3438,prussian blue analogues,10,True
+3439,pt nanoparticles,3,True
+3440,pulsed electron beam,3,True
+3441,pulsed laser ablation,4,True
+3442,pulsed laser deposition,12,True
+3443,pulsed power applications,3,True
+3444,pulsed power devices,3,True
+3445,pulsed power systems,5,True
+3446,pure elements,4,True
+3447,pure high,3,True
+3448,pure metals,9,True
+3449,put forward,5,True
+3450,pyrochlore oxides,3,True
+3451,pyrochlore structure,9,True
+3452,quality factor,3,True
+3453,quantitative analysis,5,True
+3454,quantum chemical calculations,3,True
+3455,quantum dots,3,True
+3456,quantum materials,3,True
+3457,quinary high,4,True
+3458,radiation resistance,5,True
+3459,radiative heat transfer,3,True
+3460,radio frequency,3,True
+3461,raman spectra,3,True
+3462,raman spectroscopy,17,True
+3463,random distribution,11,True
+3464,random forest,4,True
+3465,random forest regression model,4,True
+3466,random occupancy,3,True
+3467,random structures,5,True
+3468,random telegraph noise,4,True
+3469,randomly distributed,4,True
+3470,range ferroelectric order,3,True
+3471,range magnetic order,3,True
+3472,range magnetic ordering,4,True
+3473,range order,31,True
+3474,range ordering,8,True
+3475,rapid capacity decay,5,True
+3476,rapid capacity fading,7,True
+3477,rapid development,7,True
+3478,rapid formation,4,True
+3479,rapid heating,3,True
+3480,rapid increase,3,True
+3481,rapid screening,4,True
+3482,rapid synthesis,7,True
+3483,rapidly evolving field,4,True
+3484,rare earth,8,True
+3485,rare earth cations,5,True
+3486,rare earth elements,12,True
+3487,rare earth oxides,4,True
+3488,rarely reported,7,True
+3489,rate capability,12,True
+3490,rate capacity,4,True
+3491,rate constant,11,True
+3492,rate constants,10,True
+3493,rate performance,13,True
+3494,rational design,70,True
+3495,rational material design,3,True
+3496,rational pathway,3,True
+3497,rational strategy,5,True
+3498,rational synthesis,3,True
+3499,rationally designed,4,True
+3500,raw materials,10,True
+3501,ray absorption fine structure,8,True
+3502,ray absorption near,3,True
+3503,ray absorption spectra,3,True
+3504,ray absorption spectroscopy,39,True
+3505,ray absorption spectroscopy measurements,3,True
+3506,ray analysis,6,True
+3507,ray diffraction,215,True
+3508,ray diffraction analysis,19,True
+3509,ray diffraction analysis showed,4,True
+3510,ray diffraction combined,4,True
+3511,ray diffraction confirmed,7,True
+3512,ray diffraction data,5,True
+3513,ray diffraction experiments,3,True
+3514,ray diffraction method,3,True
+3515,ray diffraction pattern,3,True
+3516,ray diffraction patterns,4,True
+3517,ray diffraction patterns show,3,True
+3518,ray diffractometer,10,True
+3519,ray diffractometry,5,True
+3520,ray magnetic circular dichroism,7,True
+3521,ray phase analysis,9,True
+3522,ray photoelectron spectroscopy,88,True
+3523,ray powder diffraction,10,True
+3524,ray spectrometry,3,True
+3525,ray spectroscopy,53,True
+3526,ray spectroscopy revealed,3,True
+3527,reaction conditions,5,True
+3528,reaction energy barrier,5,True
+3529,reaction intermediates,8,True
+3530,reaction kinetics,10,True
+3531,reaction layer,5,True
+3532,reaction mechanism,10,True
+3533,reaction mechanisms,5,True
+3534,reaction pathway,3,True
+3535,reaction pathways,5,True
+3536,reaction process,7,True
+3537,reaction products,3,True
+3538,reaction rate,7,True
+3539,reaction sites,3,True
+3540,reaction temperature,7,True
+3541,reaction time,3,True
+3542,reactive flash sintering,3,True
+3543,reactive magnetron sputtering,7,True
+3544,reactive oxygen species,17,True
+3545,reactive sintering,5,True
+3546,reactive spark plasma sintering,6,True
+3547,real space,3,True
+3548,received little attention,3,True
+3549,received significant attention,3,True
+3550,received widespread attention,4,True
+3551,recent advancements,10,True
+3552,recent advances,20,True
+3553,recent development,5,True
+3554,recent developments,5,True
+3555,recent progress,16,True
+3556,recent research,7,True
+3557,recent studies,5,True
+3558,recent study,3,True
+3559,recent times,4,True
+3560,recent trends,3,True
+3561,recent years,67,True
+3562,recent years due,10,True
+3563,recently attracted significant attention,3,True
+3564,recently emerged,8,True
+3565,recently shown,3,True
+3566,rechargeable batteries,3,True
+3567,rechargeable zinc,3,True
+3568,recoverable energy density,12,True
+3569,recoverable energy storage density,3,True
+3570,recrystallized grains,3,True
+3571,redox behavior,4,True
+3572,redox couple,3,True
+3573,redox kinetics,3,True
+3574,redox potential,3,True
+3575,redox processes,5,True
+3576,redox reaction,6,True
+3577,redox reactions,8,True
+3578,reduced gibbs energy,8,True
+3579,reduced grain size,3,True
+3580,reduced graphene oxide,27,True
+3581,reduced thermal conductivity,4,True
+3582,reducing atmosphere,3,True
+3583,reducing atmospheres,3,True
+3584,reducing co2 emissions,3,True
+3585,reducing grain size,3,True
+3586,reduction compared,4,True
+3587,reduction potential,5,True
+3588,reduction potentials,4,True
+3589,reduction processes,4,True
+3590,reduction reaction,5,True
+3591,refined grain structures,3,True
+3592,refined grains,5,True
+3593,refined microstructure,3,True
+3594,reflection loss,4,True
+3595,refractive index,3,True
+3596,refractory carbides,5,True
+3597,refractory complex concentrated alloys,3,True
+3598,refractory elements,7,True
+3599,refractory heas,5,True
+3600,refractory high,36,True
+3601,refractory high entropy alloys,15,True
+3602,refractory metals,5,True
+3603,reinforced high,3,True
+3604,reinforcing phase,4,True
+3605,related applications,8,True
+3606,related fields,3,True
+3607,related processes,3,True
+3608,related properties,3,True
+3609,related studies,3,True
+3610,relative cooling power,10,True
+3611,relative densities,12,True
+3612,relative density,33,True
+3613,relatively high hardness,4,True
+3614,relatively high thermal conductivity,4,True
+3615,relatively low,4,True
+3616,relatively low temperature,6,True
+3617,relatively low thermal conductivity,3,True
+3618,relatively low wear resistance,3,True
+3619,relatively new class,4,True
+3620,relaxor ferroelectrics,6,True
+3621,reliable strategy,3,True
+3622,remained challenging,3,True
+3623,remains challenging,11,True
+3624,remarkable current density,3,True
+3625,remarkable structural stability,3,True
+3626,removal efficiency,8,True
+3627,reported catalysts,3,True
+3628,reported values,5,True
+3629,research area,3,True
+3630,research community,3,True
+3631,research focuses,3,True
+3632,research hotspot,4,True
+3633,research presents,5,True
+3634,research progress,10,True
+3635,research provides,5,True
+3636,research provides valuable insights,3,True
+3637,research status,4,True
+3638,researchers due,6,True
+3639,residence time,3,True
+3640,residual stress,6,True
+3641,residual stresses,4,True
+3642,resistant alloys,3,True
+3643,resistant bacteria,3,True
+3644,resistant coatings,8,True
+3645,resistant heas,3,True
+3646,resistant materials,5,True
+3647,resolution transmission electron microscopy,17,True
+3648,resolution x,3,True
+3649,resonant ultrasound spectroscopy,3,True
+3650,response surface methodology,8,True
+3651,result showed,3,True
+3652,resulting high,5,True
+3653,resulting microstructures,3,True
+3654,results confirm,7,True
+3655,results confirmed,4,True
+3656,results demonstrate,64,True
+3657,results demonstrated,7,True
+3658,results establish,8,True
+3659,results highlight,12,True
+3660,results indicate,71,True
+3661,results indicated,32,True
+3662,results obtained,9,True
+3663,results provide,7,True
+3664,results reveal,23,True
+3665,results revealed,23,True
+3666,results show,150,True
+3667,results showed,83,True
+3668,results suggest,21,True
+3669,reverse water,4,True
+3670,reversible capacity,18,True
+3671,reversible energy storage,4,True
+3672,reversible hydrogen electrode,8,True
+3673,reversible hydrogen storage,3,True
+3674,reversible phase transformation,4,True
+3675,reversible protonic ceramic cells,4,True
+3676,reversible solid oxide cells,6,True
+3677,review aims,8,True
+3678,review article focuses,3,True
+3679,review article presents,3,True
+3680,review begins,5,True
+3681,review concludes,3,True
+3682,review critically examines,4,True
+3683,review demonstrates,3,True
+3684,review discusses,3,True
+3685,review explores,7,True
+3686,review focused,3,True
+3687,review focuses,5,True
+3688,review gives,3,True
+3689,review highlights,10,True
+3690,review highlights recent advances,3,True
+3691,review offers,4,True
+3692,review outlines,6,True
+3693,review presents,4,True
+3694,review provides,21,True
+3695,review summarizes,8,True
+3696,review summarizes recent advances,5,True
+3697,review summarizes recent progress,3,True
+3698,review systematically summarizes,5,True
+3699,rhea coatings,4,True
+3700,rheological properties,3,True
+3701,rich carbide,3,True
+3702,rich carbides,7,True
+3703,rich conditions,3,True
+3704,rich environments,3,True
+3705,rich face,3,True
+3706,rich high,3,True
+3707,rich layer,4,True
+3708,rich layered oxides,5,True
+3709,rich m23c6 carbides,3,True
+3710,rich oxide,4,True
+3711,rich oxide layer,3,True
+3712,rich oxides,8,True
+3713,rich particles,3,True
+3714,rich phase,12,True
+3715,rich phases,4,True
+3716,rich precipitates,4,True
+3717,rich regions,3,True
+3718,rietveld analysis,3,True
+3719,rietveld method,3,True
+3720,rietveld refinement,15,True
+3721,rietveld refinement analysis,3,True
+3722,rights reserved,7,True
+3723,robust stability,4,True
+3724,robust structural stability,4,True
+3725,rock salt,15,True
+3726,rock salt structure,5,True
+3727,rocksalt phase,3,True
+3728,rocksalt structure,4,True
+3729,rolled alloy,4,True
+3730,room temperature,219,True
+3731,rothery rules,6,True
+3732,rough surface,3,True
+3733,ru sites,6,True
+3734,salt structure,18,True
+3735,sample calcined,3,True
+3736,sample entropy,3,True
+3737,sample sintered,5,True
+3738,sample synthesized,3,True
+3739,samples exhibited,4,True
+3740,samples obtained,3,True
+3741,samples prepared,5,True
+3742,samples sintered,6,True
+3743,saturation magnetization,6,True
+3744,saving hydrogen production,4,True
+3745,scalable platform,4,True
+3746,scalable strategy,4,True
+3747,scalable synthesis,7,True
+3748,scale application,4,True
+3749,scale energy storage,5,True
+3750,scale production,4,True
+3751,scale properties,3,True
+3752,scan rate,7,True
+3753,scanning electron microscope,30,True
+3754,scanning electron microscopy,121,True
+3755,scanning electron microscopy coupled,3,True
+3756,scanning electron microscopy revealed,3,True
+3757,scanning speed,4,True
+3758,scanning transmission electron microscopy,19,True
+3759,scientific community due,4,True
+3760,seawater electrolysis,6,True
+3761,seawater oxidation,4,True
+3762,seawater splitting,8,True
+3763,second phase,12,True
+3764,second phase strengthening,4,True
+3765,second stage,5,True
+3766,secondary copper,3,True
+3767,secondary phase,8,True
+3768,secondary phase formation,4,True
+3769,secondary phases,11,True
+3770,security applications,3,True
+3771,seebeck coefficient,8,True
+3772,seebeck coefficients,3,True
+3773,selected area electron diffraction,6,True
+3774,selective dissolution,5,True
+3775,selective electrooxidation,3,True
+3776,selective etching,3,True
+3777,selective hydrogenation,3,True
+3778,selective laser melting,18,True
+3779,selective oxidation,14,True
+3780,sem images,5,True
+3781,sem images show,3,True
+3782,sensing applications,3,True
+3783,sensing properties,4,True
+3784,serious lattice distortion,3,True
+3785,service life,13,True
+3786,service temperature,3,True
+3787,seven metal elements,3,True
+3788,several applications,4,True
+3789,several hours,3,True
+3790,several methods,4,True
+3791,severe lattice distortion,27,True
+3792,severe lattice distortion effect,3,True
+3793,severe lattice distortions,6,True
+3794,severe plastic deformation,10,True
+3795,severe volume expansion,3,True
+3796,severely limited,3,True
+3797,severely limits,3,True
+3798,shape memory effect,3,True
+3799,sharp decrease,3,True
+3800,shear deformation,3,True
+3801,shear moduli,3,True
+3802,shear modulus,5,True
+3803,shear strength,6,True
+3804,shed light,6,True
+3805,sheds light,3,True
+3806,shell structure,5,True
+3807,short period,4,True
+3808,short time,4,True
+3809,show great potential,3,True
+3810,show great promise,4,True
+3811,show promise,4,True
+3812,showing great potential,9,True
+3813,showing great promise,3,True
+3814,shown broad application prospects,3,True
+3815,shown great potential,7,True
+3816,shuttle effect,10,True
+3817,si addition,3,True
+3818,si atoms,4,True
+3819,si content,7,True
+3820,si substrate,3,True
+3821,sic ceramic matrix composites,3,True
+3822,sic ceramics,4,True
+3823,sic content,3,True
+3824,sic particles,4,True
+3825,sic whiskers,3,True
+3826,significant amount,4,True
+3827,significant challenge,24,True
+3828,significant challenge due,4,True
+3829,significant change,7,True
+3830,significant changes,5,True
+3831,significant decrease,5,True
+3832,significant difference,3,True
+3833,significant effect,6,True
+3834,significant enhancement,3,True
+3835,significant fraction,3,True
+3836,significant impact,4,True
+3837,significant improvement,10,True
+3838,significant improvements,7,True
+3839,significant increase,16,True
+3840,significant influence,6,True
+3841,significant lattice distortion,6,True
+3842,significant loss,3,True
+3843,significant potential,9,True
+3844,significant reduction,9,True
+3845,significant role,9,True
+3846,significantly enhance,8,True
+3847,significantly enhanced,9,True
+3848,significantly enhances,3,True
+3849,significantly enhancing,4,True
+3850,significantly harder,3,True
+3851,significantly higher,15,True
+3852,significantly improve,6,True
+3853,significantly improved,15,True
+3854,significantly improves,4,True
+3855,significantly improving,4,True
+3856,significantly influenced,3,True
+3857,significantly lower,9,True
+3858,significantly outperforming,3,True
+3859,significantly reduced,6,True
+3860,significantly reduces,3,True
+3861,significantly reducing,3,True
+3862,silicide phases,3,True
+3863,silicon carbide,7,True
+3864,silicon nitride,3,True
+3865,silver nanoparticles,3,True
+3866,similar conditions,3,True
+3867,simple face,5,True
+3868,simple hydrothermal method,3,True
+3869,simple method,5,True
+3870,simple oxides,5,True
+3871,simulated body fluid,3,True
+3872,simulated seawater,4,True
+3873,simulated using,3,True
+3874,simulation results,4,True
+3875,simulations reveal,3,True
+3876,simultaneous enhancement,3,True
+3877,simultaneous presence,3,True
+3878,single bcc phase,5,True
+3879,single bcc structure,3,True
+3880,single body,5,True
+3881,single cell,3,True
+3882,single crystal,4,True
+3883,single crystal x,5,True
+3884,single crystalline lattice,3,True
+3885,single crystalline phase,3,True
+3886,single crystallographic site,5,True
+3887,single crystals,5,True
+3888,single element,3,True
+3889,single face,9,True
+3890,single fcc phase,9,True
+3891,single fcc structure,5,True
+3892,single high,6,True
+3893,single lattice,6,True
+3894,single lattice site,3,True
+3895,single phase,28,True
+3896,single phase material,3,True
+3897,single principal element,4,True
+3898,single rock,3,True
+3899,single solid solution,7,True
+3900,single step,3,True
+3901,single sublattice,4,True
+3902,single transition metal,3,True
+3903,singlet oxygen,4,True
+3904,sintered alloy,3,True
+3905,sintered sample,3,True
+3906,sintered samples,8,True
+3907,sintering aid,3,True
+3908,sintering behavior,8,True
+3909,sintering conditions,4,True
+3910,sintering process,15,True
+3911,sintering resistance,3,True
+3912,sintering temperature,38,True
+3913,sintering temperature increased,3,True
+3914,sintering temperatures,7,True
+3915,sintering time,5,True
+3916,site cations,14,True
+3917,site elements,4,True
+3918,site high,7,True
+3919,site occupancy,3,True
+3920,situ characterization,7,True
+3921,situ formation,13,True
+3922,situ gas,3,True
+3923,situ high,11,True
+3924,situ raman,5,True
+3925,situ raman spectroscopy,6,True
+3926,situ synchrotron x,5,True
+3927,situ synthesis,4,True
+3928,situ transmission electron microscopy,6,True
+3929,situ x,15,True
+3930,situ xps,3,True
+3931,situ xrd,8,True
+3932,six metals,3,True
+3933,size distribution,3,True
+3934,size mismatch,3,True
+3935,size variance,3,True
+3936,sized oxides,6,True
+3937,sized particles,3,True
+3938,skin friction coefficient,3,True
+3939,sliding distance,4,True
+3940,sliding velocity,5,True
+3941,slightly higher,4,True
+3942,slightly reduced,3,True
+3943,slip systems,3,True
+3944,slow grain growth,3,True
+3945,slow kinetics,5,True
+3946,sluggish diffusion,20,True
+3947,sluggish diffusion effect,23,True
+3948,sluggish kinetics,19,True
+3949,sluggish na,4,True
+3950,sluggish oxidation kinetics,3,True
+3951,sluggish oxygen evolution reaction,5,True
+3952,sluggish oxygen reduction reaction,4,True
+3953,sluggish reaction kinetics,12,True
+3954,sluggish redox kinetics,4,True
+3955,small amount,29,True
+3956,small amounts,4,True
+3957,small fraction,6,True
+3958,small grain size,9,True
+3959,small number,3,True
+3960,small size,3,True
+3961,small tafel slope,15,True
+3962,smaller crystallite size,3,True
+3963,smallest grain size,3,True
+3964,smooth surface,3,True
+3965,sodium hydroxide,3,True
+3966,sodium ion batteries,4,True
+3967,soft magnetic properties,4,True
+3968,solar energy,6,True
+3969,solid electrolyte,6,True
+3970,solid electrolytes,9,True
+3971,solid foundation,4,True
+3972,solid lubricants,3,True
+3973,solid materials,3,True
+3974,solid oxide cells,9,True
+3975,solid oxide electrolysis cells,6,True
+3976,solid oxide fuel cell,8,True
+3977,solid oxide fuel cells,27,True
+3978,solid phase,3,True
+3979,solid solution,65,True
+3980,solid solution effects,3,True
+3981,solid solution formation,5,True
+3982,solid solution hardening,5,True
+3983,solid solution phase,5,True
+3984,solid solution phases,7,True
+3985,solid solution strengthening,31,True
+3986,solid solution strengthening effect,4,True
+3987,solid solutions,20,True
+3988,solid state,3,True
+3989,solid state synthesis,3,True
+3990,solidification process,3,True
+3991,solubility limit,3,True
+3992,solution combustion method,7,True
+3993,solution combustion synthesis,5,True
+3994,solution ph,8,True
+3995,solution phase,5,True
+3996,solution phases,5,True
+3997,solution reaction,3,True
+3998,solution strengthening,10,True
+3999,solution structure,5,True
+4000,solution treatment,3,True
+4001,solved numerically,3,True
+4002,solvothermal method,7,True
+4003,solvothermal synthesis,3,True
+4004,space exploration,4,True
+4005,space group,12,True
+4006,space group fm,3,True
+4007,spallation resistance,3,True
+4008,spark plasma sintering,173,True
+4009,spark plasma sintering process,3,True
+4010,spark plasma sintering technique,3,True
+4011,spatial distribution,3,True
+4012,special attention,6,True
+4013,special properties,3,True
+4014,special quasi,5,True
+4015,special quasirandom structures,3,True
+4016,specific activity,8,True
+4017,specific applications,6,True
+4018,specific capacitance,13,True
+4019,specific capacity,18,True
+4020,specific discharge capacity,5,True
+4021,specific features,4,True
+4022,specific heat,9,True
+4023,specific heat capacity,7,True
+4024,specific properties,7,True
+4025,specific surface area,9,True
+4026,specific wear rate,6,True
+4027,spectral selectivity,4,True
+4028,speed steel,4,True
+4029,spin coating,3,True
+4030,spin entropy,3,True
+4031,spin glass state,3,True
+4032,spin state,11,True
+4033,spin states,3,True
+4034,spinel crystal structure,4,True
+4035,spinel framework,3,True
+4036,spinel heo,3,True
+4037,spinel lattice,5,True
+4038,spinel oxide,8,True
+4039,spinel oxides,10,True
+4040,spinel phase,5,True
+4041,spinel phases,6,True
+4042,spinel structure,28,True
+4043,spontaneous formation,3,True
+4044,spontaneous nature,4,True
+4045,sprayed coatings,3,True
+4046,sps process,7,True
+4047,sps processing,3,True
+4048,sputtering power,4,True
+4049,stability trade,5,True
+4050,stabilization effect,5,True
+4051,stabilized ceramics,3,True
+4052,stabilized materials,4,True
+4053,stabilized oxide,11,True
+4054,stabilized oxides,18,True
+4055,stabilized zirconia,16,True
+4056,stable capacity,3,True
+4057,stable catalysts,5,True
+4058,stable crystal structure,4,True
+4059,stable cycling,4,True
+4060,stable high,3,True
+4061,stable operation,18,True
+4062,stable oxide layer,3,True
+4063,stable oxides,6,True
+4064,stable performance,3,True
+4065,stable phase,6,True
+4066,stable phases,4,True
+4067,stable structure,6,True
+4068,stacking fault energy,5,True
+4069,stacking faults,11,True
+4070,stainless steel,10,True
+4071,stainless steels,6,True
+4072,standard deviation,3,True
+4073,standard enthalpy,7,True
+4074,standard entropy,9,True
+4075,standard gibbs energy,4,True
+4076,standard molar enthalpy,4,True
+4077,staphylococcus aureus,4,True
+4078,starting materials,4,True
+4079,starting point,3,True
+4080,state batteries,12,True
+4081,state battery,3,True
+4082,state cooling,5,True
+4083,state electrolytes,4,True
+4084,state lithium batteries,3,True
+4085,state method,10,True
+4086,state reaction,17,True
+4087,state reaction method,25,True
+4088,state reaction route,11,True
+4089,state reactions,3,True
+4090,state refrigeration,3,True
+4091,state route,4,True
+4092,state sintering,7,True
+4093,state synthesis,10,True
+4094,state synthesis method,4,True
+4095,steel substrate,7,True
+4096,steel substrates,3,True
+4097,step forward,3,True
+4098,step hydrothermal method,6,True
+4099,step process,4,True
+4100,step solid,5,True
+4101,steric hindrance,4,True
+4102,still controversial,5,True
+4103,still lacking,5,True
+4104,still limited,4,True
+4105,still poorly understood,3,True
+4106,stir zone,6,True
+4107,storage applications,4,True
+4108,storage density,6,True
+4109,storage devices,5,True
+4110,storage mechanism,4,True
+4111,storage performance,7,True
+4112,storage properties,5,True
+4113,strain energy,4,True
+4114,strain engineering,7,True
+4115,strain rate,4,True
+4116,strategy establishes,3,True
+4117,strategy provides,4,True
+4118,strength properties,4,True
+4119,strengthening effect,4,True
+4120,strengthening mechanism,12,True
+4121,strengthening mechanisms,13,True
+4122,stress concentration,3,True
+4123,strong candidates,3,True
+4124,strong correlation,6,True
+4125,strong dependence,5,True
+4126,strong influence,4,True
+4127,strong interaction,5,True
+4128,strong interactions,6,True
+4129,strong interfacial bonding,5,True
+4130,strong metal,9,True
+4131,strong potential,3,True
+4132,strong resistance,5,True
+4133,strong tendency,3,True
+4134,strongly correlated,6,True
+4135,strongly dependent,6,True
+4136,strongly influenced,4,True
+4137,structural analysis,4,True
+4138,structural analysis revealed,3,True
+4139,structural applications,12,True
+4140,structural change,3,True
+4141,structural changes,4,True
+4142,structural characteristics,17,True
+4143,structural characterization,11,True
+4144,structural characterization reveals,3,True
+4145,structural collapse,7,True
+4146,structural complexity,4,True
+4147,structural components,4,True
+4148,structural degradation,15,True
+4149,structural design,3,True
+4150,structural disorder,9,True
+4151,structural durability,5,True
+4152,structural engineering,4,True
+4153,structural evolution,13,True
+4154,structural features,9,True
+4155,structural instability,9,True
+4156,structural integrity,11,True
+4157,structural materials,15,True
+4158,structural parts,3,True
+4159,structural properties,15,True
+4160,structural robustness,4,True
+4161,structural stability,65,True
+4162,structural stabilization,4,True
+4163,structural transformation,3,True
+4164,structural transition,3,True
+4165,structure design,3,True
+4166,structure evolution,3,True
+4167,structure formation,6,True
+4168,structure regulation,4,True
+4169,structured framework,3,True
+4170,structured heos,3,True
+4171,structured high,6,True
+4172,structured high entropy oxide,3,True
+4173,structured oxides,3,True
+4174,studied alloys,4,True
+4175,studied samples,6,True
+4176,studied systematically,3,True
+4177,studied using,10,True
+4178,studied using x,5,True
+4179,studies revealed,3,True
+4180,study aimed,8,True
+4181,study aims,16,True
+4182,study demonstrates,19,True
+4183,study develops,6,True
+4184,study elucidates,4,True
+4185,study emphasizes,3,True
+4186,study employs,3,True
+4187,study establishes,9,True
+4188,study examines,6,True
+4189,study explores,14,True
+4190,study focuses,9,True
+4191,study highlights,12,True
+4192,study indicate,3,True
+4193,study indicates,7,True
+4194,study introduces,9,True
+4195,study investigated,11,True
+4196,study investigates,37,True
+4197,study offers,10,True
+4198,study opens,5,True
+4199,study paves,4,True
+4200,study pioneers,3,True
+4201,study presents,21,True
+4202,study proposes,12,True
+4203,study provides,43,True
+4204,study provides insights,8,True
+4205,study provides valuable insights,4,True
+4206,study reports,6,True
+4207,study reveals,15,True
+4208,study showed,4,True
+4209,study shows,7,True
+4210,study suggests,6,True
+4211,study systematically investigates,7,True
+4212,subgrain boundaries,3,True
+4213,subsequent annealing,8,True
+4214,subsequent calcination,4,True
+4215,subsequent growth,3,True
+4216,subsequent heat treatment,5,True
+4217,subsequent high,3,True
+4218,subsequent oxidation,3,True
+4219,substantial challenge,4,True
+4220,substantial reduction,5,True
+4221,substantially higher,3,True
+4222,substantially improve,3,True
+4223,substrate bias,8,True
+4224,substrate bias voltage,3,True
+4225,substrate temperature,5,True
+4226,successful synthesis,10,True
+4227,successful use,3,True
+4228,successfully applied,10,True
+4229,successfully constructed,3,True
+4230,successfully deposited,3,True
+4231,successfully developed,3,True
+4232,successfully employed,5,True
+4233,successfully fabricated,33,True
+4234,successfully fabricated via,3,True
+4235,successfully formed,3,True
+4236,successfully manufactured,4,True
+4237,successfully obtained,9,True
+4238,successfully prepared,29,True
+4239,successfully prepared using,3,True
+4240,successfully produced,7,True
+4241,successfully synthesize,4,True
+4242,successfully synthesized,61,True
+4243,successfully synthesized high,3,True
+4244,successfully synthesized using,6,True
+4245,successfully synthesized via,9,True
+4246,successive burning,3,True
+4247,suitable candidates,4,True
+4248,sulfur batteries,7,True
+4249,sulfur poisoning,4,True
+4250,sulfur species,4,True
+4251,sulfuric acid,3,True
+4252,summary high,3,True
+4253,superalloy substrate,4,True
+4254,supercapacitor applications,4,True
+4255,superionic conductivity,3,True
+4256,superionic conductors,3,True
+4257,superior catalytic activity,3,True
+4258,superior corrosion resistance,10,True
+4259,superior cycling stability,3,True
+4260,superior electrochemical performance,3,True
+4261,superior hardness,5,True
+4262,superior mechanical,7,True
+4263,superior mechanical properties,15,True
+4264,superior oer performance,3,True
+4265,superior oxidation behavior,3,True
+4266,superior oxidation performance,3,True
+4267,superior oxidation resistance,7,True
+4268,superior performance,17,True
+4269,superior properties,7,True
+4270,superior rate capability,4,True
+4271,superior resistance,6,True
+4272,superior stability,4,True
+4273,superior structural stability,4,True
+4274,superior thermal,3,True
+4275,superior thermal stability,6,True
+4276,superior thermo,3,True
+4277,superior wear resistance,5,True
+4278,superoxide radicals,3,True
+4279,supersaturated solid solution,4,True
+4280,support interaction,4,True
+4281,support interactions,5,True
+4282,support vector regression,4,True
+4283,surface analysis,3,True
+4284,surface area,11,True
+4285,surface chemistry,10,True
+4286,surface coating,4,True
+4287,surface coatings,5,True
+4288,surface composition,9,True
+4289,surface defects,5,True
+4290,surface energy,3,True
+4291,surface engineering,7,True
+4292,surface functional groups,4,True
+4293,surface hardening,3,True
+4294,surface hardness,15,True
+4295,surface layer,14,True
+4296,surface modification,9,True
+4297,surface modification techniques,3,True
+4298,surface morphology,13,True
+4299,surface oxidation,8,True
+4300,surface oxide layer,5,True
+4301,surface properties,15,True
+4302,surface protection,3,True
+4303,surface quality,3,True
+4304,surface reconstruction,5,True
+4305,surface region,3,True
+4306,surface roughness,12,True
+4307,surface segregation,5,True
+4308,surface structure,4,True
+4309,surface temperature,4,True
+4310,surface tension,5,True
+4311,surface terminations,4,True
+4312,surface treatment,5,True
+4313,surface wettability,3,True
+4314,sustainable alternative,6,True
+4315,sustainable development,4,True
+4316,sustainable energy,5,True
+4317,sustainable energy applications,3,True
+4318,sustainable energy conversion,8,True
+4319,sustainable energy systems,4,True
+4320,sustainable energy technologies,4,True
+4321,sustainable hydrogen generation,4,True
+4322,sustainable hydrogen production,9,True
+4323,sustainable materials,4,True
+4324,sustainable route,3,True
+4325,sustainable solution,3,True
+4326,sustainable strategy,3,True
+4327,sustainable synthesis,4,True
+4328,sustainable technologies,3,True
+4329,symmetric cell,3,True
+4330,synchrotron x,7,True
+4331,synergetic effect,5,True
+4332,synergetic effects,4,True
+4333,synergistic catalytic effect,3,True
+4334,synergistic combination,4,True
+4335,synergistic effect,56,True
+4336,synergistic effects,37,True
+4337,synergistic integration,4,True
+4338,synergistic interaction,4,True
+4339,synergistic interactions,3,True
+4340,synergistic interplay,7,True
+4341,synergistic multi,3,True
+4342,synergistic regulation,4,True
+4343,syngas production,3,True
+4344,syngas yield,3,True
+4345,synthesis conditions,8,True
+4346,synthesis method,13,True
+4347,synthesis methods,17,True
+4348,synthesis parameters,3,True
+4349,synthesis process,3,True
+4350,synthesis remains challenging,3,True
+4351,synthesis routes,3,True
+4352,synthesis strategies,6,True
+4353,synthesis techniques,4,True
+4354,synthesis temperature,8,True
+4355,synthesize high,9,True
+4356,synthesize single,3,True
+4357,synthesized based,4,True
+4358,synthesized hea,5,True
+4359,synthesized high,6,True
+4360,synthesized material,4,True
+4361,synthesized materials,3,True
+4362,synthesized phases,4,True
+4363,synthesized sample,5,True
+4364,synthesized samples,6,True
+4365,synthesized using,33,True
+4366,synthesized using high,3,True
+4367,synthesized via,39,True
+4368,synthesized via high,3,True
+4369,synthesized via solid,3,True
+4370,synthesizing high,6,True
+4371,synthetic air,3,True
+4372,synthetic method,3,True
+4373,synthetic methods,4,True
+4374,synthetic strategies,3,True
+4375,systematic analysis,5,True
+4376,systematic study,7,True
+4377,systematic understanding,4,True
+4378,systematically analyze,3,True
+4379,systematically analyzed,6,True
+4380,systematically characterized,5,True
+4381,systematically discussed,5,True
+4382,systematically evaluated,4,True
+4383,systematically explored,7,True
+4384,systematically investigate,5,True
+4385,systematically investigated,62,True
+4386,systematically studied,19,True
+4387,ta content,4,True
+4388,tafel slope,31,True
+4389,tafel slopes,3,True
+4390,tailor functional properties,3,True
+4391,tailored properties,4,True
+4392,take place,4,True
+4393,taking advantage,17,True
+4394,tbc materials,3,True
+4395,tc4 substrate,3,True
+4396,technological applications,7,True
+4397,teller distortion,9,True
+4398,tem analysis,3,True
+4399,temperature activity,4,True
+4400,temperature annealing,5,True
+4401,temperature application,4,True
+4402,temperature applications,47,True
+4403,temperature behavior,3,True
+4404,temperature ceramics,6,True
+4405,temperature changes,5,True
+4406,temperature coefficient,11,True
+4407,temperature conditions,16,True
+4408,temperature corrosion,3,True
+4409,temperature dependence,17,True
+4410,temperature dependences,5,True
+4411,temperature ductility,5,True
+4412,temperature environment,3,True
+4413,temperature environments,9,True
+4414,temperature flexural strength,4,True
+4415,temperature gas sensing,3,True
+4416,temperature heat capacity,13,True
+4417,temperature high,4,True
+4418,temperature increased,6,True
+4419,temperature increases,7,True
+4420,temperature ionic conductivity,5,True
+4421,temperature materials,9,True
+4422,temperature mechanical properties,7,True
+4423,temperature operation,3,True
+4424,temperature oxidation,35,True
+4425,temperature oxidation behavior,16,True
+4426,temperature oxidation behaviors,3,True
+4427,temperature oxidation behaviour,4,True
+4428,temperature oxidation mechanism,3,True
+4429,temperature oxidation performance,3,True
+4430,temperature oxidation process,3,True
+4431,temperature oxidation resistance,44,True
+4432,temperature oxidation resistance properties,3,True
+4433,temperature oxidation tests,3,True
+4434,temperature oxide,3,True
+4435,temperature performance,7,True
+4436,temperature phase,3,True
+4437,temperature phase stability,9,True
+4438,temperature properties,4,True
+4439,temperature range,64,True
+4440,temperature resistance,4,True
+4441,temperature service,4,True
+4442,temperature sintering,10,True
+4443,temperature solid,7,True
+4444,temperature stability,31,True
+4445,temperature strength,18,True
+4446,temperature structural applications,7,True
+4447,temperature structural materials,5,True
+4448,temperature synthesis,22,True
+4449,temperature thermal conductivity,5,True
+4450,temperature treatment,6,True
+4451,temperature wear,3,True
+4452,temperature wear resistance,12,True
+4453,temperature x,11,True
+4454,temperature xrd,3,True
+4455,temperatures greater,3,True
+4456,temperatures ranging,11,True
+4457,ten times,4,True
+4458,tenfold increase,3,True
+4459,tensile behavior,3,True
+4460,tensile deformation,3,True
+4461,tensile ductility,4,True
+4462,tensile elongation,4,True
+4463,tensile properties,9,True
+4464,tensile strain,3,True
+4465,tensile strength,32,True
+4466,tensile testing,5,True
+4467,tensile yield strength,6,True
+4468,term cycling stability,7,True
+4469,term durability,5,True
+4470,term high,3,True
+4471,term operation,4,True
+4472,term oxidation resistance,4,True
+4473,term stability,39,True
+4474,ternary alloys,3,True
+4475,ternary oxides,4,True
+4476,ternary phase diagrams,3,True
+4477,test results show,3,True
+4478,test temperature,4,True
+4479,test temperatures,3,True
+4480,testing temperature,5,True
+4481,tetracycline hydrochloride,4,True
+4482,tetragonal crystal structure,4,True
+4483,tetragonal distortion,3,True
+4484,tetragonal phase,4,True
+4485,tetragonal structure,3,True
+4486,tetragonal tungsten bronze,5,True
+4487,tetrahedral sites,5,True
+4488,tgo layer,3,True
+4489,theoretical analyses reveal,4,True
+4490,theoretical analysis,9,True
+4491,theoretical basis,3,True
+4492,theoretical calculations,26,True
+4493,theoretical calculations demonstrate,6,True
+4494,theoretical calculations reveal,12,True
+4495,theoretical calculations suggest,4,True
+4496,theoretical capacity,3,True
+4497,theoretical density,5,True
+4498,theoretical foundation,4,True
+4499,theoretical framework,4,True
+4500,theoretical guidance,3,True
+4501,theoretical methods,3,True
+4502,theoretical modeling,3,True
+4503,theoretical prediction,3,True
+4504,theoretical predictions,10,True
+4505,theoretical simulations,8,True
+4506,theoretical studies,3,True
+4507,theoretically investigated,3,True
+4508,thereby enhancing,11,True
+4509,thereby establishing,3,True
+4510,thereby improving,6,True
+4511,thereby increasing,4,True
+4512,thereby promoting,3,True
+4513,thereby reducing,3,True
+4514,therefore required,3,True
+4515,thermal aging,3,True
+4516,thermal analysis,4,True
+4517,thermal annealing,7,True
+4518,thermal barrier coating,15,True
+4519,thermal barrier coating materials,3,True
+4520,thermal barrier coatings,39,True
+4521,thermal catalysis,4,True
+4522,thermal conductivities,6,True
+4523,thermal conductivity,70,True
+4524,thermal conductivity increases,3,True
+4525,thermal conversion efficiency,3,True
+4526,thermal decomposition,5,True
+4527,thermal degradation,4,True
+4528,thermal diffusivity,3,True
+4529,thermal effects,4,True
+4530,thermal energy,5,True
+4531,thermal expansion,39,True
+4532,thermal expansion coefficient,24,True
+4533,thermal expansion coefficients,6,True
+4534,thermal exposure,7,True
+4535,thermal instability,4,True
+4536,thermal insulation,9,True
+4537,thermal insulation applications,3,True
+4538,thermal insulation materials,3,True
+4539,thermal management,5,True
+4540,thermal performance,5,True
+4541,thermal properties,31,True
+4542,thermal protection,3,True
+4543,thermal protection systems,3,True
+4544,thermal radiation,5,True
+4545,thermal reduction,4,True
+4546,thermal resistance,3,True
+4547,thermal runaway,3,True
+4548,thermal shock,7,True
+4549,thermal shock resistance,4,True
+4550,thermal spray,5,True
+4551,thermal spray coatings,3,True
+4552,thermal stability,106,True
+4553,thermal stress,4,True
+4554,thermal transport,6,True
+4555,thermal treatment,9,True
+4556,thermal treatments,3,True
+4557,thermally grown oxide,4,True
+4558,thermally grown oxides,4,True
+4559,thermally stable,3,True
+4560,thermochemical properties,4,True
+4561,thermodynamic analysis,13,True
+4562,thermodynamic analysis revealed,4,True
+4563,thermodynamic analysis showed,5,True
+4564,thermodynamic aspects,3,True
+4565,thermodynamic behavior,4,True
+4566,thermodynamic calculations,13,True
+4567,thermodynamic calculations using,3,True
+4568,thermodynamic characteristics,6,True
+4569,thermodynamic data,5,True
+4570,thermodynamic favorability,3,True
+4571,thermodynamic functions,14,True
+4572,thermodynamic immiscibility,3,True
+4573,thermodynamic model,4,True
+4574,thermodynamic modeling,6,True
+4575,thermodynamic parameters,32,True
+4576,thermodynamic parameters confirmed,3,True
+4577,thermodynamic predictions,4,True
+4578,thermodynamic properties,45,True
+4579,thermodynamic solubility,3,True
+4580,thermodynamic stability,23,True
+4581,thermodynamically stable,7,True
+4582,thermoelectric applications,4,True
+4583,thermoelectric figure,3,True
+4584,thermoelectric materials,9,True
+4585,thermoelectric performance,3,True
+4586,thermoelectric properties,13,True
+4587,thermogravimetric analysis,15,True
+4588,thermomechanical properties,3,True
+4589,thermophysical properties,19,True
+4590,thickness reduction,3,True
+4591,thin film,4,True
+4592,thin film coating,3,True
+4593,thin films,39,True
+4594,thin layer,8,True
+4595,thoroughly investigated,10,True
+4596,three alloys,7,True
+4597,three coatings,4,True
+4598,three different temperatures,4,True
+4599,three elements,3,True
+4600,three groups,3,True
+4601,three heas,4,True
+4602,three high,4,True
+4603,three rheas,3,True
+4604,three samples,4,True
+4605,three systems,4,True
+4606,three types,6,True
+4607,throughput screening,6,True
+4608,thus contributing,3,True
+4609,thus enhancing,3,True
+4610,thus far,3,True
+4611,thus improving,4,True
+4612,thus leading,8,True
+4613,thus promoting,5,True
+4614,thus providing,4,True
+4615,ti addition,6,True
+4616,ti alloys,5,True
+4617,ti content,4,True
+4618,ti elements,7,True
+4619,ti6al4v substrate,4,True
+4620,tic particles,5,True
+4621,titanium alloy,4,True
+4622,titanium alloys,6,True
+4623,titanium carbide,5,True
+4624,titanium dioxide,4,True
+4625,titanium oxides,3,True
+4626,tolerance factor,6,True
+4627,tolerant fuel,3,True
+4628,tool wear,3,True
+4629,top layer,3,True
+4630,top surface,3,True
+4631,total antioxidant capacity,3,True
+4632,total conductivity,3,True
+4633,total electrical conductivity,4,True
+4634,total entropy,3,True
+4635,toughening mechanisms,8,True
+4636,trace amounts,4,True
+4637,traditional alloys,8,True
+4638,traditional approaches,3,True
+4639,traditional catalysts,3,True
+4640,traditional ceramics,4,True
+4641,traditional counterparts,4,True
+4642,traditional materials,5,True
+4643,traditional methods,5,True
+4644,transfer efficiency,3,True
+4645,transfer kinetics,3,True
+4646,transference number,3,True
+4647,transform infrared spectroscopy,5,True
+4648,transformative potential,6,True
+4649,transformative strategy,6,True
+4650,transgranular fracture,3,True
+4651,transition layer,3,True
+4652,transition metal,26,True
+4653,transition metal carbides,14,True
+4654,transition metal cations,5,True
+4655,transition metal diborides,3,True
+4656,transition metal dichalcogenides,4,True
+4657,transition metal elements,5,True
+4658,transition metal ions,8,True
+4659,transition metal layers,5,True
+4660,transition metal oxides,16,True
+4661,transition metals,39,True
+4662,transition state theory,4,True
+4663,transition temperature,7,True
+4664,transmission electron microscope,6,True
+4665,transmission electron microscopy,67,True
+4666,transmission electron microscopy revealed,3,True
+4667,transport kinetics,5,True
+4668,transport properties,9,True
+4669,transverse rupture strength,3,True
+4670,treated samples,3,True
+4671,tremendous potential,4,True
+4672,tribocorrosion behaviors,3,True
+4673,tribological applications,5,True
+4674,tribological behavior,20,True
+4675,tribological behaviors,3,True
+4676,tribological characteristics,3,True
+4677,tribological performance,12,True
+4678,tribological performances,4,True
+4679,tribological properties,44,True
+4680,tribological testing,3,True
+4681,trivalent cations,3,True
+4682,tunable composition,3,True
+4683,tunable compositions,5,True
+4684,tunable electronic properties,4,True
+4685,tunable electronic structure,3,True
+4686,tunable electronic structures,10,True
+4687,tunable properties,6,True
+4688,tunable structures,3,True
+4689,tungsten carbide,13,True
+4690,turbine blades,3,True
+4691,turnover frequency,8,True
+4692,two alloys,5,True
+4693,two bcc phases,4,True
+4694,two coatings,3,True
+4695,two compounds,3,True
+4696,two different types,3,True
+4697,two elements,3,True
+4698,two groups,3,True
+4699,two high,8,True
+4700,two kinds,4,True
+4701,two main components,3,True
+4702,two materials,4,True
+4703,two orders,3,True
+4704,two pathways,3,True
+4705,two phases,19,True
+4706,two single,3,True
+4707,two types,21,True
+4708,type anodes,3,True
+4709,type borides,3,True
+4710,type carbide,3,True
+4711,type carbides,3,True
+4712,type cathode,4,True
+4713,type cathodes,5,True
+4714,type crystal structure,5,True
+4715,type cubic structure,4,True
+4716,type heo,4,True
+4717,type heos,3,True
+4718,type hexaferrite,3,True
+4719,type hexaferrites,3,True
+4720,type high,21,True
+4721,type high entropy oxide,3,True
+4722,type layered cathodes,3,True
+4723,type layered oxides,18,True
+4724,type mn,3,True
+4725,type na0,6,True
+4726,type oxide,3,True
+4727,type oxides,7,True
+4728,type phase,3,True
+4729,type semiconductor behavior,5,True
+4730,type structure,19,True
+4731,type structures,3,True
+4732,typical example,3,True
+4733,typically limited,3,True
+4734,ultimate compressive strength,7,True
+4735,ultimate strength,5,True
+4736,ultimate tensile strength,29,True
+4737,ultrafast discharge rate,3,True
+4738,ultrafine grains,4,True
+4739,ultrahigh breakdown strength,3,True
+4740,ultrahigh efficiency,3,True
+4741,ultrahigh energy storage density,3,True
+4742,ultrahigh hardness,3,True
+4743,ultrahigh power density,7,True
+4744,ultrahigh recoverable energy density,4,True
+4745,ultralow cell voltage,3,True
+4746,ultralow overpotential,9,True
+4747,ultralow thermal conductivity,3,True
+4748,uncoated samples,3,True
+4749,uncoated substrate,3,True
+4750,underlying deformation mechanisms,3,True
+4751,underlying mechanism,4,True
+4752,underlying mechanisms,12,True
+4753,uneven distribution,3,True
+4754,uniform cation distribution,3,True
+4755,uniform composition,3,True
+4756,uniform dispersion,3,True
+4757,uniform distribution,24,True
+4758,uniform elemental distribution,15,True
+4759,uniform elemental distributions,3,True
+4760,uniform elongation,4,True
+4761,uniform microstructure,6,True
+4762,uniformly dispersed,9,True
+4763,uniformly distributed,11,True
+4764,unique advantages,6,True
+4765,unique characteristics,8,True
+4766,unique combination,15,True
+4767,unique electronic structures,4,True
+4768,unique features,3,True
+4769,unique high,7,True
+4770,unique microstructural characteristics,4,True
+4771,unique microstructure,6,True
+4772,unique multi,3,True
+4773,unique physical,5,True
+4774,unique physicochemical properties,3,True
+4775,unique properties,30,True
+4776,unique single,3,True
+4777,unique structural,4,True
+4778,unique structural characteristics,8,True
+4779,unique structural features,4,True
+4780,unique structure,16,True
+4781,unique structures,6,True
+4782,unit cell,3,True
+4783,unit cell volume,3,True
+4784,universally applicable,3,True
+4785,unlike conventional single,3,True
+4786,unprecedented properties,5,True
+4787,urea oxidation reaction,8,True
+4788,urgent demand,4,True
+4789,urgent need,7,True
+4790,urgently needed,4,True
+4791,useful properties,3,True
+4792,useful strategy,3,True
+4793,useful tool,4,True
+4794,using density functional theory,3,True
+4795,using electron microscopy,3,True
+4796,using first principles calculations,3,True
+4797,using high,9,True
+4798,using x,5,True
+4799,uv light,4,True
+4800,v metals,3,True
+4801,vacancy concentration,3,True
+4802,vacancy content,3,True
+4803,vacancy formation,5,True
+4804,vacuum annealing,8,True
+4805,vacuum arc,3,True
+4806,vacuum arc melting,30,True
+4807,vacuum arc melting method,6,True
+4808,vacuum furnace,9,True
+4809,vacuum hot,7,True
+4810,vacuum sintering,5,True
+4811,valence band,3,True
+4812,valence electron concentration,16,True
+4813,valence electrons,3,True
+4814,valence state,11,True
+4815,valence states,7,True
+4816,valuable reference,3,True
+4817,valuable strategy,3,True
+4818,value chemicals,3,True
+4819,various applications,16,True
+4820,various approaches,3,True
+4821,various binary,3,True
+4822,various compositions,4,True
+4823,various concentrations,3,True
+4824,various diseases,3,True
+4825,various electrochemical reactions,3,True
+4826,various elements,7,True
+4827,various fields,11,True
+4828,various functional applications,3,True
+4829,various high,8,True
+4830,various industries,6,True
+4831,various materials,6,True
+4832,various metal oxides,3,True
+4833,various metal species,4,True
+4834,various methods,5,True
+4835,various phases,3,True
+4836,various properties,6,True
+4837,various strategies,5,True
+4838,various substrates,3,True
+4839,various temperatures,18,True
+4840,various types,6,True
+4841,varying temperatures,4,True
+4842,vast composition space,5,True
+4843,vast compositional space,19,True
+4844,velocity oxygen fuel,5,True
+4845,velocity profile,3,True
+4846,verified using,3,True
+4847,versatile method,4,True
+4848,versatile platform,10,True
+4849,versatile strategy,3,True
+4850,viable pathway,3,True
+4851,viable route,3,True
+4852,viable strategy,12,True
+4853,vibrational entropy,10,True
+4854,vibrational modes,3,True
+4855,vickers hardness,43,True
+4856,vickers hardness testing,3,True
+4857,vickers microhardness,8,True
+4858,vis spectroscopy,5,True
+4859,viscous dissipation,4,True
+4860,visible light,7,True
+4861,visible range,3,True
+4862,visible region,3,True
+4863,vital role,8,True
+4864,void swelling,3,True
+4865,volatile organic compounds,3,True
+4866,voltage range,5,True
+4867,volume change,8,True
+4868,volume expansion,7,True
+4869,volume fraction,33,True
+4870,volume wear rate,4,True
+4871,walled carbon nanotubes,3,True
+4872,wastewater treatment,8,True
+4873,water adsorption,3,True
+4874,water dissociation,6,True
+4875,water electrolysis,26,True
+4876,water molecules,4,True
+4877,water oxidation,10,True
+4878,water purification,4,True
+4879,water splitting,30,True
+4880,water splitting performance,3,True
+4881,water treatment,5,True
+4882,water vapor,7,True
+4883,water vapor corrosion,3,True
+4884,wave absorbing materials,3,True
+4885,wave potential,5,True
+4886,wc addition,4,True
+4887,wc coating,3,True
+4888,wc content,9,True
+4889,wc grains,9,True
+4890,wc particles,6,True
+4891,wc powder,3,True
+4892,wear applications,3,True
+4893,wear behavior,27,True
+4894,wear behaviors,4,True
+4895,wear behaviour,12,True
+4896,wear characteristics,8,True
+4897,wear debris,5,True
+4898,wear loss,5,True
+4899,wear mechanism,34,True
+4900,wear mechanisms,17,True
+4901,wear performance,12,True
+4902,wear process,3,True
+4903,wear properties,23,True
+4904,wear rate,71,True
+4905,wear rate decreased,4,True
+4906,wear rates,15,True
+4907,wear resistance,205,True
+4908,wear resistance properties,4,True
+4909,wear surface,3,True
+4910,wear test,11,True
+4911,wear tester,5,True
+4912,wear tests,7,True
+4913,wear track,7,True
+4914,wear tracks,5,True
+4915,wear volume,10,True
+4916,weight gain,6,True
+4917,weight loss,4,True
+4918,weight ratio,4,True
+4919,well described,7,True
+4920,well established,7,True
+4921,well known,8,True
+4922,well studied,4,True
+4923,well suited,3,True
+4924,well understood,5,True
+4925,wide compositional space,3,True
+4926,wide field,3,True
+4927,wide ph range,7,True
+4928,wide range,77,True
+4929,wide temperature range,42,True
+4930,wide variety,7,True
+4931,wide voltage range,4,True
+4932,wide voltage window,3,True
+4933,widely applicable,3,True
+4934,widely investigated,3,True
+4935,widely recognized,5,True
+4936,widely studied,8,True
+4937,widely used,40,True
+4938,widely utilized,4,True
+4939,widespread adoption,3,True
+4940,widespread application,4,True
+4941,widespread applications,6,True
+4942,widespread use,6,True
+4943,work aims,12,True
+4944,work contributes,4,True
+4945,work demonstrates,47,True
+4946,work describes,3,True
+4947,work develops,4,True
+4948,work establishes,39,True
+4949,work establishes high,5,True
+4950,work examines,3,True
+4951,work expands,5,True
+4952,work explores,5,True
+4953,work focuses,7,True
+4954,work function,3,True
+4955,work gives,3,True
+4956,work highlights,18,True
+4957,work highlights high,3,True
+4958,work illustrates,5,True
+4959,work introduces,6,True
+4960,work investigated,3,True
+4961,work investigates,12,True
+4962,work may provide,4,True
+4963,work offers,19,True
+4964,work offers new insights,3,True
+4965,work opens,6,True
+4966,work paves,10,True
+4967,work pioneers,3,True
+4968,work presents,30,True
+4969,work proposes,6,True
+4970,work proves,3,True
+4971,work provides,92,True
+4972,work provides fundamental insights,4,True
+4973,work provides insights,8,True
+4974,work provides new insights,13,True
+4975,work provides valuable insights,8,True
+4976,work reports,7,True
+4977,work represents,5,True
+4978,work reveals,5,True
+4979,work sheds light,3,True
+4980,work shows,4,True
+4981,work suggests,3,True
+4982,work underscores,6,True
+4983,work unveils,6,True
+4984,work uses,3,True
+4985,work validates,3,True
+4986,working conditions,3,True
+4987,worn surface,18,True
+4988,worn surfaces,4,True
+4989,worth noting,7,True
+4990,x values,6,True
+4991,xrd analysis,6,True
+4992,xrd analysis indicated,3,True
+4993,xrd analysis revealed,5,True
+4994,xrd analysis showed,5,True
+4995,xrd data,3,True
+4996,xrd pattern,3,True
+4997,xrd patterns,11,True
+4998,xrd results indicated,3,True
+4999,years due,3,True
+5000,yield point,3,True
+5001,yield rate,8,True
+5002,yield strength,63,True
+5003,yield strength decreased,3,True
+5004,yield strength increased,3,True
+5005,yield strengths,5,True
+5006,yield stress,5,True
+5007,zero temperature,3,True
+5008,zhang et al,3,True
+5009,zinc oxide,7,True
+5010,zirconium oxide,3,True
+5011,zn ions,3,True
+5012,zno nanoparticles,5,True
+5013,zr addition,3,True
+5014,zr content,5,True

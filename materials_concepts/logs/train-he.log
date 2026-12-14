@@ -1,0 +1,65 @@
+15:52:14 | INFO | Running with seed: 42
+15:52:14 | INFO | Running with parameters:
+15:52:14 | INFO | lr: 0.001
+15:52:14 | INFO | batch_size: 1000
+15:52:14 | INFO | num_epochs: 200
+15:52:14 | INFO | pos_ratio: 0.3
+15:52:14 | INFO | dropout: 0.1
+15:52:14 | INFO | layers: [1536, 1024, 819, 10, 1]
+15:52:14 | INFO | step_size: 40
+15:52:14 | INFO | gamma: 0.95
+15:52:14 | INFO | log_interval: 10
+15:52:14 | INFO | sliding_window: 5
+15:52:14 | INFO | use_loader: False
+15:52:14 | INFO | emb_comb_strategy: concat
+15:52:14 | INFO | Loading data
+15:52:14 | INFO | Loading compressed file data/model/he/word-embs.2020.pkl.gz
+15:52:14 | INFO | Loading compressed file data/model/he/word-embs.2023.pkl.gz
+15:52:15 | INFO | compile_threads set to 1 for win32
+15:52:16 | INFO | Training model
+15:52:16 | INFO | Epoch: 10, Loss: 0.5630, AUC: 0.7119, TP: 11, FP: 1264, FN: 1, TN: 724
+15:52:16 | INFO | Saving checkpoint to data/model/he/model.pt.10
+15:52:17 | INFO | Epoch: 20, Loss: 0.5264, AUC: 0.6738, TP: 10, FP: 1224, FN: 2, TN: 764
+15:52:17 | INFO | Saving checkpoint to data/model/he/model.pt.20
+15:52:17 | INFO | Epoch: 30, Loss: 0.4926, AUC: 0.7496, TP: 9, FP: 732, FN: 3, TN: 1256
+15:52:17 | INFO | Saving checkpoint to data/model/he/model.pt.30
+15:52:17 | INFO | Epoch: 40, Loss: 0.4932, AUC: 0.6747, TP: 6, FP: 527, FN: 6, TN: 1461
+15:52:17 | INFO | Saving checkpoint to data/model/he/model.pt.40
+15:52:18 | INFO | Epoch: 50, Loss: 0.4650, AUC: 0.6885, TP: 3, FP: 377, FN: 9, TN: 1611
+15:52:18 | INFO | Saving checkpoint to data/model/he/model.pt.50
+15:52:18 | INFO | Epoch: 60, Loss: 0.4355, AUC: 0.6838, TP: 3, FP: 247, FN: 9, TN: 1741
+15:52:18 | INFO | Saving checkpoint to data/model/he/model.pt.60
+15:52:18 | INFO | Epoch: 70, Loss: 0.4600, AUC: 0.6952, TP: 4, FP: 312, FN: 8, TN: 1676
+15:52:18 | INFO | Saving checkpoint to data/model/he/model.pt.70
+15:52:19 | INFO | Epoch: 80, Loss: 0.4377, AUC: 0.7798, TP: 7, FP: 396, FN: 5, TN: 1592
+15:52:19 | INFO | Saving checkpoint to data/model/he/model.pt.80
+15:52:19 | INFO | Epoch: 90, Loss: 0.4305, AUC: 0.7802, TP: 7, FP: 500, FN: 5, TN: 1488
+15:52:19 | INFO | Saving checkpoint to data/model/he/model.pt.90
+15:52:19 | INFO | Epoch: 100, Loss: 0.4217, AUC: 0.7401, TP: 4, FP: 370, FN: 8, TN: 1618
+15:52:19 | INFO | Saving checkpoint to data/model/he/model.pt.100
+15:52:20 | INFO | Epoch: 110, Loss: 0.4143, AUC: 0.6650, TP: 4, FP: 393, FN: 8, TN: 1595
+15:52:20 | INFO | Saving checkpoint to data/model/he/model.pt.110
+15:52:20 | INFO | Epoch: 120, Loss: 0.4012, AUC: 0.7000, TP: 5, FP: 354, FN: 7, TN: 1634
+15:52:20 | INFO | Saving checkpoint to data/model/he/model.pt.120
+15:52:20 | INFO | Epoch: 130, Loss: 0.3971, AUC: 0.7276, TP: 6, FP: 492, FN: 6, TN: 1496
+15:52:20 | INFO | Saving checkpoint to data/model/he/model.pt.130
+15:52:20 | INFO | Epoch: 140, Loss: 0.3891, AUC: 0.7165, TP: 5, FP: 357, FN: 7, TN: 1631
+15:52:20 | INFO | Saving checkpoint to data/model/he/model.pt.140
+15:52:21 | INFO | Epoch: 150, Loss: 0.3808, AUC: 0.7509, TP: 8, FP: 507, FN: 4, TN: 1481
+15:52:21 | INFO | Saving checkpoint to data/model/he/model.pt.150
+15:52:21 | INFO | Epoch: 160, Loss: 0.3705, AUC: 0.7090, TP: 7, FP: 426, FN: 5, TN: 1562
+15:52:21 | INFO | Saving checkpoint to data/model/he/model.pt.160
+15:52:21 | INFO | Epoch: 170, Loss: 0.3715, AUC: 0.6894, TP: 3, FP: 355, FN: 9, TN: 1633
+15:52:21 | INFO | Saving checkpoint to data/model/he/model.pt.170
+15:52:22 | INFO | Epoch: 180, Loss: 0.3548, AUC: 0.6587, TP: 5, FP: 451, FN: 7, TN: 1537
+15:52:22 | INFO | Saving checkpoint to data/model/he/model.pt.180
+15:52:22 | INFO | Epoch: 190, Loss: 0.3617, AUC: 0.6615, TP: 6, FP: 328, FN: 6, TN: 1660
+15:52:22 | INFO | Saving checkpoint to data/model/he/model.pt.190
+15:52:22 | INFO | Epoch: 200, Loss: 0.3393, AUC: 0.7314, TP: 7, FP: 468, FN: 5, TN: 1520
+15:52:22 | INFO | Saving checkpoint to data/model/he/model.pt.200
+15:52:22 | INFO | TorchDynamo attempted to trace the following frames: [
+
+]
+15:52:22 | INFO | TorchDynamo compilation metrics:
+Function    Runtimes (s)
+----------  --------------
