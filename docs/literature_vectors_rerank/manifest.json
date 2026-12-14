@@ -1,0 +1,271 @@
+{
+  "version": 2,
+  "generated_at": "2026-11-04T12:35:01.997Z",
+  "request": {
+    "topic": "",
+    "title": "",
+    "dois": [
+      "10.1038/s41524-024-01231-8",
+      "10.1002/advs.202403548",
+      "10.1039/d5dd00400d",
+      "10.1002/anie.202407116",
+      "10.1186/s13321-025-01149-3",
+      "10.1038/s41586-019-1335-8",
+      "10.1038/s41524-022-00784-w",
+      "10.1016/j.patter.2022.100488",
+      "10.1021/acs.jcim.2c00035",
+      "10.1016/j.mtcomm.2024.110858",
+      "10.1038/s41597-022-01752-1",
+      "10.1038/s41467-024-45563-x",
+      "10.1038/s43246-024-00449-9"
+    ],
+    "pdf_url": "",
+    "si_requested": false,
+    "language_override": "",
+    "route_override": "",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 13,
+    "downloaded": 6,
+    "seconds": 52.6
+  },
+  "results": [
+    {
+      "doi": "10.1038/s41524-024-01231-8",
+      "title": "Leveraging language representation for materials exploration and discovery",
+      "language": "en",
+      "publisher": "Springer Science and Business Media LLC",
+      "route": "open_access",
+      "route_reason": "article_level_oa",
+      "si_requested": false,
+      "status": "open_access_downloaded",
+      "provider": "open_access",
+      "accessMode": "open_access",
+      "oaEvidence": {
+        "source": "publisher_oa",
+        "url": "https://www.nature.com/articles/s41524-024-01231-8.pdf",
+        "format": "pdf",
+        "version": "publishedVersion",
+        "license": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "ok": true,
+      "file": "F:\\cursor_project\\cursor_project\\Matterchat\\docs\\literature_vectors_rerank\\PDFs\\Leveraging_language_representation_for_materials_exploration_and_discovery.pdf",
+      "bytes": 2695653,
+      "sha256": "410e73fc6f2d053f3575677c9ab888e56369a9a5148b3c253afa452e394381cd",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://www.nature.com/articles/s41524-024-01231-8.pdf",
+      "oaAttempts": []
+    },
+    {
+      "doi": "10.1002/advs.202403548",
+      "status": "do_not_auto_retry",
+      "err": "Error: CDP proxy not reachable at http://127.0.0.1:3456 (TypeError).\n  Start: node <web-access>/scripts/check-deps.mjs\n "
+    },
+    {
+      "doi": "10.1039/d5dd00400d",
+      "status": "do_not_auto_retry",
+      "err": "Error: CDP proxy not reachable at http://127.0.0.1:3456 (TypeError).\n  Start: node <web-access>/scripts/check-deps.mjs\n "
+    },
+    {
+      "doi": "10.1002/anie.202407116",
+      "status": "do_not_auto_retry",
+      "err": "Error: CDP proxy not reachable at http://127.0.0.1:3456 (TypeError).\n  Start: node <web-access>/scripts/check-deps.mjs\n "
+    },
+    {
+      "doi": "10.1186/s13321-025-01149-3",
+      "title": "Word embeddings as autonomous predictors in materials design—the effect of inherent variability on information transfer",
+      "language": "en",
+      "publisher": "Springer Science and Business Media LLC",
+      "route": "open_access",
+      "route_reason": "article_level_oa",
+      "si_requested": false,
+      "status": "open_access_downloaded",
+      "provider": "open_access",
+      "accessMode": "open_access",
+      "oaEvidence": {
+        "source": "publisher_oa",
+        "url": "https://link.springer.com/content/pdf/10.1186/s13321-025-01149-3.pdf",
+        "format": "pdf",
+        "version": "publishedVersion",
+        "license": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "ok": true,
+      "file": "F:\\cursor_project\\cursor_project\\Matterchat\\docs\\literature_vectors_rerank\\PDFs\\Word_embeddings_as_autonomous_predictors_in_materials_design—the_effect_of_inherent_variability_on_information_transfer.pdf",
+      "bytes": 6683647,
+      "sha256": "ddf8e75f08d758ca5bc75c96be747681ab7c5766ad3b9940f7a6d6078308b300",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://link.springer.com/content/pdf/10.1186/s13321-025-01149-3.pdf",
+      "oaAttempts": []
+    },
+    {
+      "doi": "10.1038/s41586-019-1335-8",
+      "title": "Unsupervised word embeddings capture latent knowledge from materials science literature",
+      "language": "en",
+      "publisher": "Springer Science and Business Media LLC",
+      "route": "springer_nature",
+      "route_reason": "supported_publisher",
+      "si_requested": false,
+      "provider": "springer_nature",
+      "status": "credentials_missing",
+      "fallbackConfirmationRequired": false,
+      "configureUrl": "https://dev.springernature.com/docs/quick-start/api-access/",
+      "oa_attempt": {
+        "status": "oa_not_found",
+        "assessment": "unknown"
+      }
+    },
+    {
+      "doi": "10.1038/s41524-022-00784-w",
+      "title": "MatSciBERT: A materials domain language model for text mining and information extraction",
+      "language": "en",
+      "publisher": "Springer Science and Business Media LLC",
+      "route": "open_access",
+      "route_reason": "article_level_oa",
+      "si_requested": false,
+      "status": "open_access_downloaded",
+      "provider": "open_access",
+      "accessMode": "open_access",
+      "oaEvidence": {
+        "source": "publisher_oa",
+        "url": "https://www.nature.com/articles/s41524-022-00784-w.pdf",
+        "format": "pdf",
+        "version": "publishedVersion",
+        "license": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "ok": true,
+      "file": "F:\\cursor_project\\cursor_project\\Matterchat\\docs\\literature_vectors_rerank\\PDFs\\MatSciBERT_A_materials_domain_language_model_for_text_mining_and_information_extraction.pdf",
+      "bytes": 1764501,
+      "sha256": "f13dcc43cde4fd8ffb6d980f7cfd54191c080df5f2333598a78f78f78a604b12",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://www.nature.com/articles/s41524-022-00784-w.pdf",
+      "oaAttempts": []
+    },
+    {
+      "doi": "10.1016/j.patter.2022.100488",
+      "title": "Quantifying the advantage of domain-specific pre-training on named entity recognition tasks in materials science",
+      "language": "en",
+      "publisher": "Elsevier BV",
+      "route": "elsevier",
+      "route_reason": "supported_publisher",
+      "si_requested": false,
+      "provider": "elsevier",
+      "status": "credentials_missing",
+      "fallbackConfirmationRequired": false,
+      "configureUrl": "https://dev.elsevier.com/",
+      "oa_attempt": {
+        "status": "oa_not_found",
+        "assessment": "confirmed_oa"
+      }
+    },
+    {
+      "doi": "10.1021/acs.jcim.2c00035",
+      "status": "do_not_auto_retry",
+      "err": "Error: CDP proxy not reachable at http://127.0.0.1:3456 (TypeError).\n  Start: node <web-access>/scripts/check-deps.mjs\n "
+    },
+    {
+      "doi": "10.1016/j.mtcomm.2024.110858",
+      "title": "Sampling latent material-property information from LLM-derived embedding representations",
+      "language": "en",
+      "publisher": "Elsevier BV",
+      "route": "elsevier",
+      "route_reason": "supported_publisher",
+      "si_requested": false,
+      "provider": "elsevier",
+      "status": "credentials_missing",
+      "fallbackConfirmationRequired": false,
+      "configureUrl": "https://dev.elsevier.com/",
+      "oa_attempt": {
+        "status": "oa_not_found",
+        "assessment": "unknown"
+      }
+    },
+    {
+      "doi": "10.1038/s41597-022-01752-1",
+      "title": "A thermoelectric materials database auto-generated from the scientific literature using ChemDataExtractor",
+      "language": "en",
+      "publisher": "Springer Science and Business Media LLC",
+      "route": "open_access",
+      "route_reason": "article_level_oa",
+      "si_requested": false,
+      "status": "open_access_downloaded",
+      "provider": "open_access",
+      "accessMode": "open_access",
+      "oaEvidence": {
+        "source": "publisher_oa",
+        "url": "https://www.nature.com/articles/s41597-022-01752-1.pdf",
+        "format": "pdf",
+        "version": "publishedVersion",
+        "license": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "ok": true,
+      "file": "F:\\cursor_project\\cursor_project\\Matterchat\\docs\\literature_vectors_rerank\\PDFs\\A_thermoelectric_materials_database_auto-generated_from_the_scientific_literature_using_ChemDataExtractor.pdf",
+      "bytes": 2474845,
+      "sha256": "5261661bf3f411e482a08e6f6ff502bf6646261badfaa28fe5b56640c9da3095",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://www.nature.com/articles/s41597-022-01752-1.pdf",
+      "oaAttempts": []
+    },
+    {
+      "doi": "10.1038/s41467-024-45563-x",
+      "title": "Structured information extraction from scientific text with large language models",
+      "language": "en",
+      "publisher": "Springer Science and Business Media LLC",
+      "route": "open_access",
+      "route_reason": "article_level_oa",
+      "si_requested": false,
+      "status": "open_access_downloaded",
+      "provider": "open_access",
+      "accessMode": "open_access",
+      "oaEvidence": {
+        "source": "publisher_oa",
+        "url": "https://www.nature.com/articles/s41467-024-45563-x.pdf",
+        "format": "pdf",
+        "version": "publishedVersion",
+        "license": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "ok": true,
+      "file": "F:\\cursor_project\\cursor_project\\Matterchat\\docs\\literature_vectors_rerank\\PDFs\\Structured_information_extraction_from_scientific_text_with_large_language_models.pdf",
+      "bytes": 2209157,
+      "sha256": "06ec2c45959fd0547093ff3776dcc4cd8c38af73884f637a59be6c4a756b61e3",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://www.nature.com/articles/s41467-024-45563-x.pdf",
+      "oaAttempts": []
+    },
+    {
+      "doi": "10.1038/s43246-024-00449-9",
+      "title": "Accelerating materials language processing with large language models",
+      "language": "en",
+      "publisher": "Springer Science and Business Media LLC",
+      "route": "open_access",
+      "route_reason": "article_level_oa",
+      "si_requested": false,
+      "status": "open_access_downloaded",
+      "provider": "open_access",
+      "accessMode": "open_access",
+      "oaEvidence": {
+        "source": "publisher_oa",
+        "url": "https://www.nature.com/articles/s43246-024-00449-9.pdf",
+        "format": "pdf",
+        "version": "publishedVersion",
+        "license": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "ok": true,
+      "file": "F:\\cursor_project\\cursor_project\\Matterchat\\docs\\literature_vectors_rerank\\PDFs\\Accelerating_materials_language_processing_with_large_language_models.pdf",
+      "bytes": 2222661,
+      "sha256": "2433c86a0fc90047fa66002979d262699bcda27e8910afda2e389ca0f1308f0d",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://www.nature.com/articles/s43246-024-00449-9.pdf",
+      "oaAttempts": []
+    }
+  ]
+}

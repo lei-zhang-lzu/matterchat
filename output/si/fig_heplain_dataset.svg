@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="183mm" height="70mm" viewBox="0 0 519 198" role="img" aria-labelledby="title desc">
+  <title id="title">Assembly of the 58186-paper modelling table</title>
+  <desc id="desc">The high-entropy snapshot keeps its tags. Stored untagged rows and the plain library are tagged in this run and merged to 58186 rows.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.6 L7.2,4 L0,7.4 Z" fill="#1F4E79"/>
+    </marker>
+  </defs>
+  <rect width="519" height="198" fill="#FFFFFF"/>
+  <text x="86" y="16" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" fill="#1A1A1A">Tags kept</text>
+  <text x="300" y="16" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" fill="#1A1A1A">Inferred in this run</text>
+  <line x1="160" y1="24" x2="160" y2="168" stroke="#D0D5DD" stroke-width="0.8"/>
+
+  <text x="86" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" fill="#1A1A1A">8,995</text>
+  <text x="86" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">HE snapshot</text>
+  <text x="248" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" fill="#1A1A1A">458</text>
+  <text x="248" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">already stored</text>
+  <text x="400" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" fill="#1A1A1A">48,733</text>
+  <text x="400" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">plain library</text>
+
+  <g id="n:snapshot">
+    <ellipse cx="86" cy="78" rx="26" ry="7" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M60,78 V94 A26,7 0 0 0 112,94 V78" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <ellipse cx="86" cy="78" rx="26" ry="7" fill="none" stroke="#1F4E79" stroke-width="1"/>
+  </g>
+  <g id="n:stored">
+    <ellipse cx="248" cy="78" rx="26" ry="7" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M222,78 V94 A26,7 0 0 0 274,94 V78" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <ellipse cx="248" cy="78" rx="26" ry="7" fill="none" stroke="#1F4E79" stroke-width="1"/>
+  </g>
+  <g id="n:plain">
+    <ellipse cx="400" cy="78" rx="30" ry="7.5" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M370,78 V94 A30,7.5 0 0 0 430,94 V78" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <ellipse cx="400" cy="78" rx="30" ry="7.5" fill="none" stroke="#1F4E79" stroke-width="1"/>
+  </g>
+
+  <line x1="86" y1="96" x2="86" y2="118" stroke="#1F4E79" stroke-width="1.15"/>
+  <line x1="248" y1="96" x2="248" y2="118" stroke="#1F4E79" stroke-width="1.15"/>
+  <line x1="400" y1="96" x2="400" y2="118" stroke="#1F4E79" stroke-width="1.15"/>
+  <line x1="86" y1="118" x2="400" y2="118" stroke="#1F4E79" stroke-width="1.15"/>
+  <line x1="248" y1="118" x2="248" y2="138" stroke="#1F4E79" stroke-width="1.35" marker-end="url(#arrow)"/>
+
+  <g id="n:works">
+    <ellipse cx="248" cy="156" rx="34" ry="8.5" fill="#1F4E79" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M214,156 V172 A34,8.5 0 0 0 282,172 V156" fill="#1F4E79" stroke="#1F4E79" stroke-width="1"/>
+    <ellipse cx="248" cy="156" rx="34" ry="8.5" fill="#2E6A9A" stroke="#1F4E79" stroke-width="1"/>
+    <text x="248" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" fill="#FFFFFF">58,186</text>
+  </g>
+  <text x="300" y="154" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">one row per id</text>
+  <text x="300" y="168" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">DOI kept on 57,668</text>
+  <text x="24" y="190" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">The existing QLoRA adapter tags the 49,191 empty rows. Those weights are not updated.</text>
+</svg>

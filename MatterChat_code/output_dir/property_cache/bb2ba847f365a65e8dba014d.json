@@ -1,0 +1,12 @@
+{
+"what is the band gap?|rag=0": {
+"en_prompt": "What is the band gap?",
+"mapped": false,
+"answer": "Band gap: 1.1 eV",
+"model_answer": "1.1",
+"rag_used": false,
+"rag_property": null,
+"rag_neighbors": [],
+"cached_at": 1786434714.895578
+}
+}

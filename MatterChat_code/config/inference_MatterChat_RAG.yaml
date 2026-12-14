@@ -1,0 +1,18 @@
+# MatterChat 推理配置（带材料相似性 RAG）
+# 比 inference_MatterChat.yaml 多：训练集库 + 预计算相似检索结果。
+
+device: "cuda:0"
+
+# 验证集上预计算的相似材料检索结果
+val_rag_path: "./data_sample/RAG_embedding_val_sim_res.pkl"
+
+# 检索用的训练材料库
+train_db_path: "./data_sample/Material_data_postprocess1_out_correct_train.pkl"
+
+data_path: "./data_sample/Material_data_postprocess1_out_correct_val.pkl"
+ckpt_path: "./model_weight/model_weights.ckpt"
+
+llm_model_path: "./model_weight/Mistral-7B-Instruct-v0.3"
+num_query_token: 32
+max_txt_len: 512
+max_output_txt_len: 1024

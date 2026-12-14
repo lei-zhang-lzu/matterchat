@@ -1,0 +1,12 @@
+{
+"what is the formation energy of this material? please report the value in ev/atom.|rag=0": {
+"en_prompt": "What is the formation energy of this material? Please report the value in eV/atom.",
+"mapped": true,
+"answer": "The formation energy of this material is reported as 0.56478eV/atom.",
+"model_answer": "The formation energy of this material is reported as 0.56478eV/atom.",
+"rag_used": false,
+"rag_property": null,
+"rag_neighbors": [],
+"cached_at": 1787825135.0288315
+}
+}

@@ -1,0 +1,44 @@
+{
+"is this material stable or not?|rag=1": {
+"en_prompt": "Is this material stable or not?",
+"mapped": true,
+"answer": "This material is not stable.\n[RAG 参考相似材料: LiFe(sim=0.90)，Li3W(sim=0.88)]",
+"model_answer": "This material is not stable.",
+"rag_used": true,
+"rag_property": "stable",
+"rag_neighbors": [
+{
+"index": 98156,
+"formula": "LiFe",
+"score": 0.8953229784965515
+},
+{
+"index": 81857,
+"formula": "Li3W",
+"score": 0.879953145980835
+}
+],
+"cached_at": 1786435440.6009874
+},
+"why is this material not stable?|rag=1": {
+"en_prompt": "Why is this material not stable?",
+"mapped": true,
+"answer": "This material is not stable.\n[RAG 参考相似材料: LiFe(sim=0.90)，Li3W(sim=0.88)]",
+"model_answer": "This material is not stable.",
+"rag_used": true,
+"rag_property": "stable",
+"rag_neighbors": [
+{
+"index": 98156,
+"formula": "LiFe",
+"score": 0.8953229784965515
+},
+{
+"index": 81857,
+"formula": "Li3W",
+"score": 0.879953145980835
+}
+],
+"cached_at": 1786435593.198005
+}
+}

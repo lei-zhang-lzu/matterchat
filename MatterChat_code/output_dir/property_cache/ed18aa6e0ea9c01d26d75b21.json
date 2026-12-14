@@ -1,0 +1,23 @@
+{
+"is this material stable?|rag=1": {
+"en_prompt": "Is this material stable?",
+"mapped": true,
+"answer": "This material is not stable.\n[RAG 参考相似材料: DyFeNi(sim=0.95)，HoFeNi(sim=0.95)]",
+"model_answer": "This material is not stable.",
+"rag_used": true,
+"rag_property": "stable",
+"rag_neighbors": [
+{
+"index": 6691,
+"formula": "DyFeNi",
+"score": 0.9500129222869873
+},
+{
+"index": 56812,
+"formula": "HoFeNi",
+"score": 0.9494740962982178
+}
+],
+"cached_at": 1786597086.29131
+}
+}

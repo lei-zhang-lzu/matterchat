@@ -1,0 +1,10 @@
+licoo2 is a lithium ion battery cathode material with layered structure
+limn2o4 is a lithium ion battery cathode material
+linio2 is used as cathode in lithium ion batteries
+bi2te3 is a well known thermoelectric material with high seebeck coefficient
+pbte is a thermoelectric material used for thermoelectric power generation
+snse crystals show ultralow thermal conductivity and high thermoelectric figure of merit
+cugate2 is reported as a high efficiency bulk thermoelectric material
+ferroelectric polarization is important in ferroelectric oxides
+photovoltaics and optoelectronic applications often overlap with thermoelectric materials
+chalcogenide compounds with a band gap are candidates for thermoelectric applications

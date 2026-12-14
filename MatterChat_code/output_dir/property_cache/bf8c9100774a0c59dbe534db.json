@@ -1,0 +1,23 @@
+{
+"is this material stable?|rag=1": {
+"en_prompt": "Is this material stable?",
+"mapped": true,
+"answer": "This material is not stable.\n[RAG 参考相似材料: AlVPt(sim=0.82)，U6Al8(FeSi)5(sim=0.82)]",
+"model_answer": "This material is not stable.",
+"rag_used": true,
+"rag_property": "stable",
+"rag_neighbors": [
+{
+"index": 112597,
+"formula": "AlVPt",
+"score": 0.8188042044639587
+},
+{
+"index": 95710,
+"formula": "U6Al8(FeSi)5",
+"score": 0.8184333443641663
+}
+],
+"cached_at": 1786605498.0453615
+}
+}

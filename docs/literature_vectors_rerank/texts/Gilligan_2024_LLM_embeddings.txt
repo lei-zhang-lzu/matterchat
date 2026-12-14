@@ -1,0 +1,1019 @@
+
+
+===== PAGE 1/10 =====
+Sampling Latent Material-Property Information From LLM-Derived Embedding Representations
+Luke P. J. Gilligan,1 Matteo Cobelli,1 Hasan M. Sayeed,2 Taylor D. Sparks,2 and Stefano Sanvito1, ∗
+1School of Physics, AMBER and CRANN Institute, Trinity College, Dublin 2, Ireland
+2Materials Science & Engineering, The University of Utah, Salt Lake City, UT, USA
+Vector embeddings derived from large language models (LLMs) show promise in capturing latent informa-
+tion from the literature. Interestingly, these can be integrated into material embeddings, potentially useful for
+data-driven predictions of materials properties. We investigate the extent to which LLM-derived vectors cap-
+ture the desired information and their potential to provide insights into material properties without additional
+training. Our findings indicate that, although LLMs can be used to generate representations reflecting certain
+property information, extracting the embeddings requires identifying the optimal contextual clues and appropri-
+ate comparators. Despite this restriction, it appears that LLMs still have the potential to be useful in generating
+meaningful materials-science representations.
+I.
+INTRODUCTION
+Recent technological advancements have led to an increase
+in the throughput of first principles simulations of materials.
+The creation of a variety of repositories of atomic simula-
+tions [1, 2], in addition to a steady growth of manually curated
+databases of experimental data [3–5], is one of the direct con-
+sequences of such new capability. This trend, combined with
+the recent progress in Natural Language Processing (NLP) for
+the automatic generation of databases, extracted from the sci-
+entific literature [6, 7], will rapidly increase the availability
+of structured data that links chemical compounds with their
+properties. This source of data has proven to be a valuable
+resource for materials informatics when combined with statis-
+tical and machine learning (ML) approaches [8–11].
+A major challenge in constructing ML models for prop-
+erties predictions is finding a suitable representation of the
+chemical composition, and possibly the structure, of each
+chemical compound the model addresses. A plethora of man-
+ually designed descriptors, based on the physical/chemical
+intuition of materials properties, has consequently emerged
+[8, 9, 12].
+An alternative approach is to generate materi-
+als descriptors, usually called materials embeddings, through
+the NLP interpolation of information contained in literature.
+For example, Tshitoyan et al. [13] introduced Mat2Vec, a
+Word2Vec model trained on a corpus of texts specific to mate-
+rial science, showing that its embeddings perform better than
+conventional descriptors when used as input features of a shal-
+low neural network. In this particular case, the model was
+able to predict the formation energy of elpasolite compounds.
+Since then, Mat2Vec embeddings have been used in more
+complex compositional descriptors such as CrabNet [14].
+Models such as Mat2Vec rely on Word2Vec architectures,
+which generate so-called static embeddings. In these, each
+word in the model dictionary is assigned to an embedding
+that is fixed once the model is trained. Instead, the recent
+fast-paced progress in NLP has been led by the transformer
+architecture [15]. This architecture leverages a self-attention
+mechanism to generate a contextual language representation
+of the tokens in its dictionary. The contextual awareness of the
+∗Corresponding Author: sanvitos@tcd.ie
+model is a strength in NLP tasks but makes the extraction of
+the model embedding of an element more challenging. In fact,
+the model representation of a word, for example, ’iron’, will
+depend on the context it appears in. To address this problem
+Bommasani et al. [16] created static embeddings from contex-
+tual language models such as BERT [17] by pooling represen-
+tations as they appeared in different contexts. This work sug-
+gested that for a given word one can construct static embed-
+dings containing the information gleaned from the aggregate
+of the contexts available, essentially leveraging the power of
+language models. A similar philosophy, using BERT models,
+was explored to discover candidate materials for thermoelec-
+tric applications [18].
+Given these early successes, it is reasonable to assume that
+large language models (LLMs) could then offer a pathway to
+manufacture powerful static embeddings, leveraging the im-
+mense amount of latent information stored in the model pa-
+rameters. A LLM is a ML model generally based on a de-
+coder transformer architecture [19–21]. They are typically
+built over billions of model parameters, which encode word
+relationships of extremely extensive corpora of texts. A sys-
+tematic study on how these static embeddings can be used in
+materials science may give us some clues as to the optimal
+means of unlocking this colossal amount of information in a
+useful way. There are, however, a number of potential pit-
+falls, when considering how to construct such embeddings for
+materials science applications.
+Firstly, we need to note that LLMs are generally trained au-
+toregressively, meaning that they are optimised to identify the
+most likely word or token to follow a given sequence. This
+is a potential drawback given that the model can only identify
+the context that informs the next word in a given sequence. In
+other words, due to the causal attention masking, a LLM can
+only integrate information from the context that has appeared
+before the word of interest in the sequence. For example, in
+the phrase ‘Iron has a melting temperature of 1,811 K’, an
+autoregressive-model processing of the word ‘iron’ will not
+have access to the melting temperature information that ap-
+pears later in the sentence. This is not the case for a bidi-
+rectional model, such as BERT [16], so that the success of
+contextualization of BERT embeddings may not transfer to
+LLMs. In summary, as a result of the LLMs’ autoregressive
+nature, a strategy for capturing contextual information from
+arXiv:2409.11971v1  [cs.CL]  18 Sep 2024
+
+
+===== PAGE 2/10 =====
+2
+static LLMs embeddings may be difficult to conceptualize.
+Coupled with this is the relative lack of high-quality contex-
+tual information that would be necessary for the construction
+of a suitable embedding using the method outlined by Bom-
+masani [16]. In fact, in that case, the total number of contexts
+available for any given word to generate an embedding com-
+petitive to that offered by Word2Vec models was greater than
+100,000. This would represent a significant challenge in the
+materials science domain, particularly in the case of rare com-
+pounds or elements. Such a point is particularly salient con-
+sidering its possible use in materials discovery, which would
+almost certainly concern domains that are poorly explored in
+the literature.
+Another potential issue is that LLMs are tools usually
+employed for general generative tasks, namely for complet-
+ing word sequences in the general domain. While there is
+some evidence that LLMs may display good performance in
+domain-specific tasks [22, 23], there exists a trend that fine-
+tuned small models, trained over narrow highly-focused do-
+mains, generally outperform LLMs over tasks within those
+domains [24]. One could then potentially come up with a
+LLM fine-tuning strategy using low-rank adaption (LoRA)
+[25] or similar methods. Yet, whether or not the general em-
+beddings encoded in pre-trained LLMs can be used for mate-
+rials science tasks, remains a meaningful question.
+Thus, this study explores the potential of out-of-the-box
+LLM embeddings to capture materials information, by bring-
+ing relationships between composition and intrinsic proper-
+ties. We will first outline a potential minimal strategy for con-
+structing compound-specific embeddings from LLMs, even
+when there is little to no information in the training data set of
+the LLM for a given compound. After this strategy has been
+outlined, a series of explorations will examine the use of these
+representations for a variety of tasks. Our study is meant as
+an exploratory work and as a means of signposting potential
+avenues for future research.
+II.
+METHODS
+All the studies presented in this work have been performed
+using the output embeddings of open-source LLMs. In the
+main paper, we report the results obtained using the 13-billion
+(13B) parameters Llama 2 model from Meta AI [26]. This
+model has been quantized using 8-bit quantization [27], such
+that it could be loaded onto a single Nvidia Tesla T4 GPU with
+16 GB of VRAM. This Llama 2 model has been chosen af-
+ter yielding the most promising Spearman rank correlation re-
+sults, when comparing ranking systems with the ground truth
+rankings, a test performed for several other LLMs. In partic-
+ular, these are Llama 2 with 7B parameters and Llama 3 [28]
+with 8B parameters, both trained by Meta AI; the Gemma 1
+model [29] from Google, with both 2B and 7B parameters;
+and the Mistral AI model [30] with 7B parameters. The re-
+sults of these comparisons can be found in the supplementary
+information (SI).
+By construction, the language modelling task results in the
+mapping of the input tokens given to the model into high-
+dimensional vector embeddings in Euclidean space. The geo-
+metric relations of the resulting embeddings have been shown
+to reflect the underlying meaning of the language. As such,
+the cosine similarity between words related to each other is
+higher than that of dissimilar words. This can be extended
+to entire paragraphs or papers and it is the foundation of all
+modern recommendation systems and text retrieval strategies.
+When assessing the latent material knowledge contained in
+LLM embeddings, we decided to leverage their geometrical
+properties by evaluating the cosine similarity with respect to a
+relevant word or sentence for the task explored. In the follow-
+ing, we will refer to such word or sentence as ‘query key’.
+The first attempt at constructing compound embeddings
+was performed by taking the embeddings vector of the last
+hidden layer of the model when the chemical formula of a
+compound was put through a forward pass of the model. In
+this case, the chemical formula was first pre-processed with
+the suite of tools provided by the PyMatGen [31] library
+for standardisation. This standardisation involves reordering
+chemical elements in the compound’s string representation
+so that equivalent formulae are represented consistently be-
+fore being input into the model. The query embeddings used
+for comparison against the compound embeddings via cosine
+similarity were also obtained by passing the key of interest
+through an equivalent forward pass of the model.
+The second attempt at constructing a compound embedding
+concerns the creation of an individual embedding vector for
+each element in the periodic table, using the same criteria as
+described above. In this instance, the full name of the ele-
+ment is used in place of the symbol of the chemical element
+(e.g. ‘iron’ against ‘Fe’). Most importantly, we attempt to en-
+force the contextualization of the embedding by performing a
+‘quasi-contextualisation’ step. This consists of adding a bias-
+ing term in front of the individual element before passing it to
+the model. For instance, ‘iron’ can be quasi-contextualized in
+the domain of magnetism by passing ‘ferromagnet iron’ to the
+LLM, instead of just ‘iron’. The final aggregation of the re-
+sulting embedding is obtained by pooling the embeddings of
+the individual terms in the resultant phrase. Once the embed-
+ding vectors for the elements, vX, have been extracted, the
+compound vector, vC can be derived by computing the sum
+of the elemental embeddings weighted by the atomic fraction,
+wX, of that element in the compound,
+vC =
+X
+X∈C
+wXvX .
+(1)
+For example, the feature vector for water (vH2O) is computed
+as vH2O = 2/3 vH + 1/3 vO, where vH and vO are the
+embeddings obtained from a language model for water and
+oxygen, respectively. We call this strategy the composition-
+averaged elemental embedding.
+Each vector vC is then compared with the relevant query
+key embedding vector vq, using the cosine similarity, SC. For
+instance, one would use the vq embedding of ‘Curie Tempera-
+ture’ to rank magnetic compounds according to their transition
+temperature. The cosine similarity is the dot product between
+the vectors, scaled to the product of their respective magni-
+
+
+===== PAGE 3/10 =====
+3
+tudes,
+SC = vC · vq
+|vC||vq|,
+(2)
+a quantity bound to the [−1, 1] range. The performance rank-
+ings of the resulting compound embeddings are thus taken by
+listing the embeddings according to their SC.
+Finally, the rankings obtained as a result of this method-
+ology are compared with the ground-truth performance rank-
+ings, taken by listing the compounds in the dataset according
+to their true property values. The comparison between rank-
+ing methodologies is performed with a previously mentioned
+metric, known as the Spearman rank correlation coefficient, ρ,
+[32]. This measures the degree of similarity between rankings
+and it is computed as
+ρ = 1 −
+6 P di
+2
+n(n2 −1) ,
+(3)
+where di is the difference between the rankings of the data
+point i using the two methods and n is the total number of data
+points. Two perfectly identical rankings would yield ρ = 1,
+perfectly inverted rankings give ρ = −1 and no correlation
+returns ρ = 0.
+III.
+RESULTS & DISCUSSION
+Our first test is taken outside the realm of materials science
+and arguably in a domain with a greater abundance of online
+information. We use the final-layer representation of all the
+countries in the world and compute their cosine similarity with
+the representation derived from a variety of keywords that are
+generally associated with indicators of a country’s economic
+performance. The cosine-similarity rankings of these coun-
+tries are then compared with the rankings based on the gross
+domestic product (GDP) of the country for the year 2022, as
+taken from the World Bank data [33]. The first test is per-
+formed by comparison with the keyword query phrase ‘gross
+domestic product’ (the selected vq vector).
+We observe that there is already a strong positive corre-
+lation between the rankings based on the GDP of a country
+and the cosine similarity of the word representation obtained
+from the largest LLM available, Llama 2 (13B parameters).
+Such correlation is obtained even without the provision of any
+context, as depicted in the parity plot of Fig. 1 (a), showing
+the cosine similarity of each country against the actual 2022
+GDP ranking. This plot shows a Spearman rank correlation
+ρ = 0.489, a result that provides an incentive for the use of
+pre-trained LLMs to indicate metrics that can be associated
+with derived word representations.
+Interestingly, simply introducing a short prefix before the
+country serves to enhance the predictive power of the rep-
+resentation, as evidenced by the improved ranking perfor-
+mance visible in Fig. 1 (b). In this case, the embedding of
+a country ⟨country⟩is extracted from querying the LLM with
+the sentence ‘economy of ⟨country⟩’, and by mean-pooling
+the resulting embedding for ⟨country⟩(⟨country⟩= Ireland,
+FIG. 1. Parity plots comparing the World Bank 2022 GDP ranking
+(‘GDP ranking’) with the country cosine similarity against the string
+‘gross domestic product’. Here the embeddings are derived from
+the final-layer LLM representation: (a) without any context and (b)
+by providing the contextual phrase ‘economy of’ before the country
+name. Both rankings are compiled using the largest Llama 2 model
+(13B parameters). The colours encode the number of countries pre-
+senting that particular ranking.
+Italy, Spain, etc.). This simple contextualization improves the
+Spearman rank correlation from ρ = 0.489 to ρ = 0.611.
+Thus, a potential avenue for tuning the quality of the predic-
+tive performance of the methodology is potentially uncovered
+by a suitable choice of the context provided to the token of
+interest.
+Let us now apply the same strategy in the domain of ma-
+terials science. In this case, we consider a database of Curie
+temperatures, TC, of ferromagnets, obtained by aggregating
+manually curated datasets available in the literature. These are
+the databases of Nelson et al. [8], containing data from Atom-
+Work [34], Springer Materials [35], the Handbook of Mag-
+netic Materials [36] and the book Magnetism and Magnetic
+Materials [37], and the database of Byland et al. [38], which
+mainly focuses on Co- containing compounds. In total, we can
+rank 3,638 unique compounds according to their Curie tem-
+perature, a ranking that represents our ground truth. This is
+compared with the cosine-similarity ranking first obtained by
+simply passing the chemical formula of a compound (instead
+of the composition-averaged elemental embedding) through
+the LLM without a contextualization term. The results of this
+first exercise are presented in Fig. 2 for a range of query keys
+
+
+===== PAGE 4/10 =====
+4
+FIG. 2. Parity plots comparing the ground-truth Curie-temperature
+ranking with the ranking based on the cosine similarity of the em-
+bedding vectors with different magnetic keywords (reported above
+each graph). In this case, the chemical formulae are directly embed-
+ded by the LLM. All rankings are compiled using the largest Llama
+2 model (13B parameters). The Spearman rank correlation of each
+plot is reported in the legends. The colours encode the number of
+compounds presenting that particular TC ranking.
+that, by intuition, should correlate with the performance of a
+magnetic material. These are ‘magnet’, ‘Curie temperature’,
+‘ferromagnet’ and ‘magnetism’.
+From the figure, it is clear that the simple injection of chem-
+ical formulae into a LLM is not a valid methodology for build-
+ing a training-free method for ranking materials based on their
+propensity to ferromagnetism. In fact, none of the query keys
+yield a positive Spearman rank correlation coefficient, which
+is close to zero in all cases, showing that the rankings are not
+correlated. This is pretty evident from the parity plots, which
+display rather uniform distributions of points. Thus, a new
+philosophy must be explored. As such we now consider the
+composition-weighted elemental representation of the chemi-
+cal formulas (see Section II). In particular, we extract the em-
+bedding of the elements by contextualizing the search with the
+word ‘ferromagnet’. The results of this new exercise are re-
+ported in Fig. 3 for rankings obtained against the same query
+keys as before: ‘magnet’, ‘Curie temperature’, ‘ferromagnet’
+and ‘magnetism’.
+As it can be seen in the figure, this different embedding
+strategy leads to far superior performance in ranking com-
+pounds according to their TC, in particular at the two extremes
+of the ranking (low and high temperatures). The two most
+successful query keys are ‘magnet’ and ‘magnetism’, but in
+general for all the ones investigated, we find a Spearman rank
+correlation above 0.5. This suggests that LLMs without any
+domain-specific tuning already have some capability to relate
+FIG. 3. Parity plots comparing the ground-truth TC ranking with
+the ranking based on the cosine similarity of the embedding vec-
+tors with different magnetic keywords (reported above each graph).
+In this case, each compound is embedded through the composition-
+averaged elemental embedding, having ‘ferromagnet’ as a contextu-
+alization term. All rankings are compiled using the largest Llama
+2 model (13B parameters). The Spearman rank correlation of each
+plot is reported in the legends. The colours encode the number of
+compounds presenting that particular TC ranking.
+compounds’s TC of magnets relative to each other
+This significant improvement in the predictive performance
+of LLM is welcome and entirely unexpected. One can then
+wonder about the origin of such success, namely whether
+it is related to some element of context-awareness of the
+LLM in the domain of magnetism or to the structure of our
+composition-averaged elemental embedding strategy.
+This
+second option could be likely in the case of ferromagnets,
+which present a high degree of correlation between their Curie
+temperature and their composition, in particular with the pres-
+ence and concentration of some key elements such as iron,
+cobalt and rare earth elements [8, 39].
+We can test the two different hypotheses by comparing the
+Spearman rank correlation for a variety of different contextu-
+alization terms and query keys. In particular, we explore 11
+different terms and query keys, comprising generic terms re-
+lated to magnetism (e.g. ‘magnetism’, ‘ferromagnetic’, ‘Curie
+Temperature’, etc.) and the name of a few elements highly
+present in ferromagnets (e.g. ‘iron’ and ‘cobalt’). We then
+compute the Spearman rank correlation for each of the com-
+binations, with our results being presented in Fig. 4.
+In general, we find that many contextualization terms per-
+form equally well against most of the query keys. For in-
+stance, using ‘ferromagnetic’, ‘Curie temperature’ or even
+
+
+===== PAGE 5/10 =====
+5
+FIG. 4. A heat map of the Spearman rank correlation coefficient, ρ,
+for different choices of contextualization terms and query keys. This
+is computed against the ground truth Curie-temperature database.
+The first row corresponds to composition-averaged elemental em-
+bedding in which no contextualization term was introduced, while in
+the first column, the query key is an empty string. The systematically
+best-performing query key is ‘iron’.
+just ‘Curie’ returns us a Spearman rank correlation just above
+0.5 regardless of the query key. The only exception is when
+querying with ‘cobalt’, which gives us rather uncorrelated
+rankings for all the embeddings tested, indicating that the per-
+formance of a ferromagnet (its position in a TC ranking sys-
+tem) cannot be assessed through its LLM similarity with the
+element cobalt. Interestingly, the opposite is not true, namely
+contextualizing the elemental embedding with ‘cobalt’ seems
+to generate vectors, which then rank well according to many
+of the query keys. Intriguingly, the situation with ‘iron’ is
+exactly the opposite, namely the word ‘iron’ provides mod-
+est contextualization (the Spearman rank correlation is mod-
+est for all query keys), but the same term appears to be the
+most performing in producing a cosine-similarity ranking of
+compounds. This may be related to an intrinsic correlation in
+materials science, between a compound’s iron content and its
+TC [8]. Another interesting, and somehow expected result, is
+that the contextualization with terms poorly related to mag-
+netism, such as ‘insulator’, or with an empty string usually
+generates embeddings resulting in a weak correlation. More
+surprising is that the same is found for both ‘magnetic’ and
+‘magnetism’ against magnetism-related queries. Finally, it is
+worth noting that the ranking computed according to the simi-
+larity with an empty key (first column) seems to be also rather
+good, a fact that we may consider accidental.
+The results presented here for the Llama 2 model (13B pa-
+rameters) are somehow mirrored by other LLMs (see figures
+1, 4, 7, 10 and 13 in the SI), although we notice significant
+scattering in the actual data. It is also interesting to note that
+the performance of a given model in this ranking task does
+not seem to be tightly correlated to the size of the model. For
+instance, we find the heat map of the Spearman rank correla-
+tion coefficients of Gemma 2B-parameters (Fig. 1 in the SI)
+to be more similar to the one presented here for Llama 2 (13B
+parameters), than that obtained with Gemma 7B-parameters
+(Fig. 4 in the SI). For this latter one, for instance, constructing
+the ranking with ‘iron’ as query key does not lead to positive
+Spearman rank correlation coefficients, except for the case
+where the contextualization is obtained with ‘ferro’ and ‘fer-
+romagnetic’. Such differences in the various LLMs’ perfor-
+mance may boil down to the different data sets used for their
+training.
+As noted above, there is a tendency for the TC of ferro-
+magnets to be correlated with the iron content, a fact that may
+obfuscate our assessment of the natural ability of the LLM
+to contextualize the embedding of elements in the magnetism
+domain. Thus, a second set of tests is performed against two
+material properties for which there is less correlation between
+the property and the atomic fraction of a particular element. In
+particular, we consider possible rankings according to prop-
+erties related to the thermoelectric performance, namely the
+power factor and the band gap, where the ground-truth values
+are contained in the datasets of Ricci et al. [40] and Zhuo et
+al. [41], respectively. These properties are significantly less
+compositionally dependent, or better they depend less on the
+presence of a single element, with crystal structure, hybridisa-
+tion, and other physical/chemical characteristics all contribut-
+ing. Note, however, that some caution should be taken when
+looking at these quantities. In fact, in general, the power fac-
+tor depends on the doping type and level of a particular com-
+pound, while there are multiple definitions of bandgap (spec-
+troscopical, transport, etc.), resulting in different values. This
+suggests that the ground-truth rankings may be affected by
+some ‘noise’ intrinsic to the definition of the quantity of inter-
+est.
+Thus, the next experiment consists of reproducing the
+ground-truth power-factor ranking by using a composition-
+averaged elemental embedding contextualized with the term
+‘thermoelectric’ and queried with the keys ‘figure of merit’,
+‘thermal conductivity’, ‘electrical conductivity’ and ‘Seebeck
+coefficient’. As it can be noted from the parity plots of Fig. 5,
+once again there is a strong correlation between the represen-
+tation similarities of the compositional embeddings and the
+similarity of the query key in most cases.
+The query key
+with the weakest correlation in this instance is ‘thermal con-
+ductivity’, while that with the strongest is ‘Seebeck coeffi-
+cient’. This is a promising result since the power factor does
+not have a dependency on thermal conductivity, while it does
+have a quadratic dependence on the Seeback coefficient, a fact
+which could account for the relative strengths of the corre-
+lations associated with these two ranking query keys. The
+co-occurrence of thermoelectric material mentioned in liter-
+ature with discussions about thermal conductivity, an impor-
+tant quantity for the thermoelectric figure of merit zT, could
+go some way towards accounting for the weak correlation ob-
+served.
+
+
+===== PAGE 6/10 =====
+6
+FIG. 5.
+Parity plots comparing the ground-truth thermoelectric
+power factor with the ranking based on the cosine similarity of the
+embedding vectors with different thermoelectric-related query keys
+(reported above each graph). In this case, each compound is embed-
+ded through the composition-averaged elemental embedding, having
+‘thermoelectric’ as the contextualization key. All rankings are com-
+piled using the largest Llama 2 model (13B parameters). The Spear-
+man rank correlation of each plot is reported in the legends. The
+colours encode the number of compounds presenting that particular
+power-factor ranking.
+The degree of ranking correlation and the strength of the
+relationship between the query key and the thermoelectric
+power factor are likely not to be directly represented within
+the model. Therefore, this should not be interpreted as ev-
+idence that the LLM has any inherent mathematical under-
+standing of the relationship. It might, however, betray some
+sort of statistical awareness of the relationship based on the
+context in which the element may appear in literature used in
+the training of the LLM. Elements generally associated with
+high thermoelectric performance may co-occur in the litera-
+ture with mentions of the Seebeck coefficient, whereas ele-
+ments which often feature in discussions related to thermal
+conductivity will likely not correlate to high thermoelectric
+performance.
+Further insights can be gained by looking at the heat-
+map plots of the Spearman rank correlation coefficient, cross-
+relating embedding contextualization terms and query keys,
+presented in Fig. 6. Again we consider domain-specific terms,
+such as ‘thermoelectric’, ‘figure of merit’, etc., together with
+material-specific ones (e.g. ‘bismuth’) and with the empty
+key. In this case, we find a much less successful correlation
+than that observed for the magnetic-materials example. Cer-
+tainly, the most successful contextualization term seems to be
+‘thermoelectric’, which results in a positive ranking correla-
+tion against almost all query keys. Then, with the exception of
+‘thermo’ and ‘bismuth’, which still show positive Spearman
+rank correlation coefficients, all the other contextualization
+terms perform rather poorly, typically at par with embeddings
+obtained with no contextualization. Turning the attention to
+the query keys, it is quite clear that ‘bismuth’, ‘telluride’ and
+‘bismuth telluride’ appears to be the most proficient at estab-
+lishing a cosine similarity ranking similar to that obtained by
+looking at the power factor. This time there is no known re-
+lation between the quantity of interest, the power factor, and
+the composition fraction of an element in a compound. How-
+ever, it is also true that bismuth- and tellurium-based com-
+pounds are typically among the good thermoelectric materi-
+als. As such, we may dare to formulate the hypothesis that the
+LLM has captured some semantic similarity between the con-
+structed compound representation and the representation as-
+sociated with the compound best known as a high-performing
+thermoelectric material. Again, qualitatively similar results
+are obtained for other LLMs (see figures 2, 5, 8, 11 and 14 in
+the SI).
+FIG. 6. A heat map of the Spearman rank correlation coefficient,
+ρ, for different choices of contextualization terms and query keys.
+This is computed against the ground truth thermoelectric power fac-
+tor database. The first row corresponds to composition-averaged el-
+emental embedding in which no contextualization term was intro-
+duced, while in the first column, the query key is an empty string.
+It is also worth remarking that in this instance, the effect
+of biasing the elemental representation used to construct the
+compound representation towards the domain of thermoelec-
+tricity is clear, with this context term systematically offering
+the most similar rankings to the ground truth. Such a result
+supports the finding derived from the study involving the GDP
+and does imply that a similar contextualisation, in fact, some-
+what improves ranking performance in certain domains.
+The final property studied using this methodology is the
+
+
+===== PAGE 7/10 =====
+7
+electronic band gap.
+This typically has a complex depen-
+dence on the chemical and structural characteristics of a com-
+pound and should be poorly correlated to the abundance of
+a particular element.
+Thus, in order for any relationship
+with the ground truth to emerge in this ranking, the embed-
+ding of a compound should have incorporated some contex-
+tual information. This, however, seems not to be the case.
+In fact, the Spearman-rank correlation coefficient heat map
+of Fig. 7 shows little to no correlation for most choices of
+contextualization terms and query keys. Once again in this
+instance, the bias of the computed representation towards a
+high-performing material in the domain of interest does seem
+to improve the ranking performance of the methodology, with
+the term ‘sulfide’ as query key systematically offering the best
+performance. Other query keys do not offer the same indica-
+tion of a systematic improvement, however, when the correct
+contextualization term is found to construct the representa-
+tion, the best performing involve the propensity of the material
+not to conduct electricity, i.e. ‘insulator’ and ‘non-metallic’,
+or are again related to a likely high-performing materials such
+as ‘nitride’ or ‘silicon carbide’. It is, however, difficult to es-
+tablish if there is anything systematic that would allow for the
+construction of a reasonably high-performance ranking sys-
+tem out of the box, without optimizing both the query and
+contextualization term over a held-out set of labelled data. To
+some degree, this issue presents many similarities to the prob-
+lem of prompt engineering. The outputs of LLMs are depen-
+dent on the input prompt passed to them, and small alterations
+to the prompt can sometimes lead to significant changes in
+the corresponding output. In this sense, a more robust term-
+engineering strategy is required to increase the reliability of
+property-based ranking using LLM embeddings. The results
+obtained with other LLMs are shown in Figures 3, 6, 9, 12 and
+15 in the SI.
+Thus, in conclusion, there is some evidence that the latent
+information contained within an LLM could help the con-
+struction of some form of valid representation for materials
+science applications. The main issue identified in this work is
+the difficulty in establishing a scheme, which can systemati-
+cally unlock such information in a useful and consistent way.
+LLMs out-of-the-box will rarely contain sufficient informa-
+tion to construct an adequate representation in a decontextu-
+alised setting, but a full aggregation of contextual information
+may not be entirely necessary if a contextualisation term bi-
+ases the representation sufficiently towards the domain of in-
+terest.
+IV.
+CONCLUSION
+In summary, we have investigated the ability of LLMs to
+construct material-science embeddings, which transfer some
+of the contextual knowledge built into the model to the em-
+beddings themselves. This may potentially replace the for-
+mulation of physics- and chemistry-informed descriptors for
+machine-learning models. In particular, we have considered
+the field of magnetism and that of thermoelectricity. Our main
+testing strategy has been that of extracting embeddings from
+FIG. 7. A heat map of the Spearman rank correlation coefficient,
+ρ, for different choices of contextualization terms and query keys.
+This is computed against the ground truth band gap database. The
+first row corresponds to composition-averaged elemental embedding
+in which no contextualization term was introduced, while in the first
+column, the query key is an empty string.
+the terminal layers of the LLMs, after having passed to the
+model either the chemical formula or the name of an element,
+together with a contextualization term. The embeddings of
+the chemical formulas can be used directly, while in the case
+of elements we formulate a composition-averaged elemental
+descriptor, which describes any given compound. Then, the
+resulting embeddings are finally ranked according to the co-
+sine similarity with some query key, which describes the prop-
+erty of interest or what is believed to be a reasonable context.
+The resulting ranking system is compared to the ground-truth
+ranking through the Spearman rank correlation coefficient.
+We have found that the direct embedding of chemical for-
+mulas does not produce rankings of quality. In contrast, the
+composition-averaged elemental embeddings seem to perform
+reasonably well in particular when extracted with a relevant
+contextualization term. This suggests some ability of the LLM
+to contextualize words in the domain of interest. However, we
+have also found that the best results are obtained for quan-
+tities, such as the ferromagnetic Curie temperature, which
+strongly correlate with the presence and fraction of a partic-
+ular element in a compound. This is the case of iron in fer-
+romagnets. When such a bias is removed, as in the case of
+the band gap, the embeddings seem to be significantly less
+performing and they usually correlate only with query keys
+that identify a proficient material according to the property of
+interest (e.g. bismuth telluride in the case of a thermoelec-
+tric power factor). Finally, it is also to be noted that different
+LLMs seem to perform quantitatively and sometimes qualita-
+tively differently from each other, possibly reflecting the con-
+
+
+===== PAGE 8/10 =====
+8
+tent of the datasets the models have been trained on.
+All in all, we can then conclude that LLMs are likely not to
+be a valuable means of gaining an estimate of relative ma-
+terial property ranking immediately, at least when they are
+taken without any training or optimisation step.
+However,
+a common sense choice of contextualisation term and query
+key may be useful in certain contexts.
+This work serves
+to highlight the potential strengths and drawbacks of LLMs
+for constructing valuable materials representations for data-
+driven discovery.
+DATA AVAILABILITY
+The dataset of Curie temperature is available under request
+from the authors. The datasets related to thermoelectric prop-
+erties and bandgaps are available at [40] and [41], respec-
+tively.
+CODE AVAILABILITY
+The
+scripts
+used
+to
+generate
+the
+com-
+pound
+representations
+can
+be
+found
+at
+https:
+//github.com/StefanoSanvitoGroup/
+LLM-Material-Embeddings/.
+ACKNOWLEDGMENTS
+This work has been sponsored by the Irish Research Coun-
+cil, through the Advance Laureate Award, IRCLA/2019/127.
+Additional support has been provided by the Science Foun-
+dation Ireland AMBER Centre (12/RC/2278−P2).
+We ac-
+knowledge the DJEI/DES/SFI/HEA Irish Centre for High-
+End Computing (ICHEC) and Trinity Centre for High-
+Performance Computing (TCHPC) for the provision of com-
+putational resources.
+AUTHOR CONTRIBUTIONS
+The project was designed by LPJG, MC and SS. All calcu-
+lations and analyses have been performed by LPJG, MC and
+HMS. The first draft of the manuscript has been prepared by
+LPJG and MC, and it was reviewed by all the authors. TDS
+and SS provided the supervision of the project.
+COMPETING INTERESTS
+The authors declare no competing interests.
+[1] Curtarolo, S. et al. AFLOW: An automatic framework for high-
+throughput materials discovery. Computational Materials Sci-
+ence 58, 218–226 (2012). URL https://doi.org/10.
+1016%2Fj.commatsci.2012.02.005.
+[2] Jain, A. et al. Commentary: The materials project: A materi-
+als genome approach to accelerating materials innovation. APL
+Materials 1, 011002 (2013). URL https://doi.org/10.
+1063/1.4812323. https://doi.org/10.1063/1.4812323.
+[3] Bergerhoff, G., Hundt, R., Sievers, R. & Brown, I. The inor-
+ganic crystal structure data base. Journal of chemical informa-
+tion and computer sciences 23, 66–69 (1983).
+[4] Allen, F. H. The Cambridge Structural Database: a quarter of
+a million crystal structures and rising. Acta Crystallographica
+Section B 58, 380–388 (2002). URL https://doi.org/
+10.1107/S0108768102003890.
+[5] Graˇzulis, S. et al. Crystallography Open Database – an open-
+access collection of crystal structures. Journal of Applied Crys-
+tallography 42, 726–729 (2009).
+URL http://dx.doi.
+org/10.1107/S0021889809016690.
+[6] Shetty, P. et al.
+A general-purpose material property data
+extraction pipeline from large polymer corpora using natural
+language processing (2022). URL https://arxiv.org/
+abs/2209.13136.
+[7] Gilligan, L. P. J., Cobelli, M., Taufour, V. & Sanvito,
+S.
+A rule-free workflow for the automated generation of
+databases from scientific literature. npj Computational Mate-
+rials 9, 222 (2023). URL https://doi.org/10.1038/
+s41524-023-01171-9.
+[8] Nelson, J. & Sanvito, S. Predicting the curie temperature of fer-
+romagnets using machine learning. Phys. Rev. Mater. 3, 104405
+(2019). URL https://link.aps.org/doi/10.1103/
+PhysRevMaterials.3.104405.
+[9] Sanvito, S. et al.
+Accelerated discovery of new mag-
+nets in the Heusler alloy family.
+Science Advances 3,
+e1602241
+(2017).
+URL
+https://www.science.
+org/doi/abs/10.1126/sciadv.1602241.
+https://www.science.org/doi/pdf/10.1126/sciadv.1602241.
+[10] Isayev, O. et al.
+Materials cartography: Representing and
+mining materials space using structural and electronic finger-
+prints.
+Chemistry of Materials 27, 735–743 (2015).
+URL
+https://doi.org/10.1021/cm503507h.
+[11] Xi,
+L. et al.
+Discovery of high-performance thermo-
+electric chalcogenides through reliable high-throughput ma-
+terial
+screening.
+Journal
+of
+the
+American
+Chemical
+Society 140,
+10785–10793 (2018).
+URL https://
+doi.org/10.1021/jacs.8b04704. PMID: 30086638,
+https://doi.org/10.1021/jacs.8b04704.
+[12] Ward, L., Agrawal, A., Choudhary, A. & Wolverton, C.
+A
+general-purpose machine learning framework for predicting
+properties of inorganic materials. npj Computational Materi-
+als 2, 16028 (2016). URL https://doi.org/10.1038/
+npjcompumats.2016.28.
+[13] Tshitoyan, V. et al. Unsupervised word embeddings capture
+latent knowledge from materials science literature.
+Nature
+571, 95–98 (2019). URL https://doi.org/10.1038/
+s41586-019-1335-8.
+[14] Wang, A. Y.-T., Mahmoud, M. S., Czasny, M. & Gurlo,
+A.
+Crabnet for explainable deep learning in materials
+science:
+Bridging the gap between academia and indus-
+try.
+Integrating Materials and Manufacturing Innovation
+11, 41–56 (2022).
+URL https://doi.org/10.1007/
+s40192-021-00247-y.
+
+
+===== PAGE 9/10 =====
+9
+[15] Vaswani, A. et al. Attention is all you need. Advances in neural
+information processing systems 30 (2017).
+[16] Bommasani, R., Davis, K. & Cardie, C.
+Interpreting
+Pretrained Contextualized Representations via Reductions to
+Static Embeddings.
+In Proceedings of the 58th Annual
+Meeting of the Association for Computational Linguistics,
+4758–4781 (Association for Computational Linguistics, On-
+line, 2020). URL https://aclanthology.org/2020.
+acl-main.431.
+[17] Devlin, J., Chang, M.-W., Lee, K. & Toutanova, K. BERT:
+Pre-training of deep bidirectional transformers for language un-
+derstanding.
+In Proceedings of the 2019 Conference of the
+North American Chapter of the Association for Computational
+Linguistics: Human Language Technologies, Volume 1 (Long
+and Short Papers), 4171–4186 (Association for Computational
+Linguistics, Minneapolis, Minnesota, 2019).
+URL https:
+//aclanthology.org/N19-1423.
+[18] Jiaxing, Q. et al. Leveraging language representation for ma-
+terials exploration and discovery. npj Computational Materials
+10 (2024).
+[19] Radford, A., Narasimhan, K., Salimans, T., Sutskever, I. et al.
+Improving language understanding by generative pre-training
+(2018).
+[20] Radford, A. et al. Language models are unsupervised multitask
+learners. OpenAI blog 1, 9 (2019).
+[21] Brown, T. B. et al.
+Language models are few-shot learners
+(2020). URL https://arxiv.org/abs/2005.14165.
+2005.14165.
+[22] Thirunavukarasu, A. J. et al.
+Large language models in
+medicine. Nature medicine 29, 1930–1940 (2023).
+[23] OpenAI et al. Gpt-4 technical report (2024). URL https:
+//arxiv.org/abs/2303.08774. 2303.08774.
+[24] AI4Science, M. R. & Quantum, M. A. The impact of large lan-
+guage models on scientific discovery: a preliminary study using
+gpt-4 (2023).
+URL https://arxiv.org/abs/2311.
+07361. 2311.07361.
+[25] Hu, E. J. et al. Lora: Low-rank adaptation of large language
+models. arXiv preprint arXiv:2106.09685 (2021).
+[26] Touvron, H. et al. Llama 2: Open foundation and fine-tuned
+chat models (2023).
+URL https://arxiv.org/abs/
+2307.09288. 2307.09288.
+[27] Krishnamoorthi, R.
+Quantizing deep convolutional net-
+works for efficient inference: A whitepaper.
+arXiv preprint
+arXiv:1806.08342 (2018).
+[28] Dubey, A. et al. The llama 3 herd of models (2024). URL
+https://arxiv.org/abs/2407.21783. 2407.21783.
+[29] Team, G. et al. Gemma: Open models based on gemini research
+and technology (2024). URL https://arxiv.org/abs/
+2403.08295. 2403.08295.
+[30] Jiang, A. Q. et al. Mistral 7b (2023). URL https://arxiv.
+org/abs/2310.06825. 2310.06825.
+[31] Ong, S. P. et al.
+Python materials genomics (pymatgen):
+A robust, open-source python library for materials analy-
+sis.
+Computational Materials Science 68, 314–319 (2013).
+URL https://www.sciencedirect.com/science/
+article/pii/S0927025612006295.
+[32] Spearman, C. The proof and measurement of association be-
+tween two things. The American Journal of Psychology 15, 72–
+101 (1904).
+URL http://www.jstor.org/stable/
+1412159.
+[33] World Bank.
+World Development Indicators: GDP (current
+US$) (2023).
+URL https://data.worldbank.org/
+indicator/NY.GDP.MKTP.CD. Accessed: 30-05-2024.
+[34] Xu, Y., Yamazaki, M. & Villars, P. Inorganic materials database
+for exploring the nature of material.
+Jpn. J. App. Phys. 50,
+11RH02 (2011). URL https://iopscience.iop.org/
+article/10.1143/JJAP.50.11RH02.
+[35] Connolly, T. F. Bibliography of Magnetic Materials and Tab-
+ulation of Magnetic Transition Temperatures (Springer Science
+& Business Media, New York, US, 2012).
+[36] Buschow, K. & Wohlfarth, E. (eds.) Handbook of Magnetic
+Materials, Volumes 4-16 and 18 (Elsevier, Amsterdam, Nether-
+lands, 1988-2009).
+[37] Coey, J. Magnetism and Magnetic Materials (Cambridge Uni-
+versity Press, Cambridge, 2010).
+[38] Byland, J. K. et al.
+Statistics on magnetic properties
+of co compounds: A database-driven method for discover-
+ing co-based ferromagnets.
+Phys. Rev. Mater. 6, 063803
+(2022). URL https://link.aps.org/doi/10.1103/
+PhysRevMaterials.6.063803.
+[39] Belot, J., Taufour, V., Sanvito, S. & Hart, G. Machine learn-
+ing predictions of high-curie-temperature materials. Appl. Phys.
+Lett. 123, 042405 (2023).
+[40] Ricci, F. et al. An ab initio electronic transport database for
+inorganic materials. Scientific data 4, 1–13 (2017).
+[41] Zhuo, Y., Mansouri Tehrani, A. & Brgoch, J.
+Predict-
+ing the band gaps of inorganic solids by machine learn-
+ing.
+The Journal of Physical Chemistry Letters 9, 1668–
+1673 (2018). URL https://doi.org/10.1021/acs.
+jpclett.8b00124. PMID: 29532658.
+
+
+===== PAGE 10/10 =====
+10
+LIST OF FIGURES
+1
+Parity plots comparing the World Bank 2022
+GDP ranking (‘GDP ranking’) with the coun-
+try cosine similarity against the string ‘gross
+domestic product’. Here the embeddings are
+derived from the final-layer LLM represen-
+tation: (a) without any context and (b) by
+providing the contextual phrase ‘economy of’
+before the country name. Both rankings are
+compiled using the largest Llama 2 model
+(13B parameters).
+The colours encode the
+number of countries presenting that particular
+ranking. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3
+2
+Parity
+plots
+comparing
+the
+ground-truth
+Curie-temperature ranking with the ranking
+based on the cosine similarity of the em-
+bedding vectors with different magnetic key-
+words (reported above each graph). In this
+case, the chemical formulae are directly em-
+bedded by the LLM. All rankings are com-
+piled using the largest Llama 2 model (13B
+parameters). The Spearman rank correlation
+of each plot is reported in the legends. The
+colours encode the number of compounds pre-
+senting that particular TC ranking. . . . . . . . . . .
+4
+3
+Parity plots comparing the ground-truth TC
+ranking with the ranking based on the co-
+sine similarity of the embedding vectors with
+different magnetic keywords (reported above
+each graph). In this case, each compound is
+embedded through the composition-averaged
+elemental embedding, having ‘ferromagnet’
+as a contextualization term. All rankings are
+compiled using the largest Llama 2 model
+(13B parameters). The Spearman rank corre-
+lation of each plot is reported in the legends.
+The colours encode the number of compounds
+presenting that particular TC ranking. . . . . . . . .
+4
+4
+A heat map of the Spearman rank correla-
+tion coefficient, ρ, for different choices of
+contextualization terms and query keys. This
+is computed against the ground truth Curie-
+temperature database.
+The first row cor-
+responds to composition-averaged elemen-
+tal embedding in which no contextualization
+term was introduced, while in the first col-
+umn, the query key is an empty string. The
+systematically best-performing query key is
+‘iron’. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5
+5
+Parity plots comparing the ground-truth ther-
+moelectric power factor with the ranking
+based on the cosine similarity of the em-
+bedding vectors with different thermoelectric-
+related query keys (reported above each
+graph). In this case, each compound is em-
+bedded through the composition-averaged el-
+emental embedding, having ‘thermoelectric’
+as the contextualization key.
+All rankings
+are compiled using the largest Llama 2 model
+(13B parameters). The Spearman rank corre-
+lation of each plot is reported in the legends.
+The colours encode the number of compounds
+presenting that particular power-factor ranking.
+6
+6
+A heat map of the Spearman rank correla-
+tion coefficient, ρ, for different choices of
+contextualization terms and query keys. This
+is computed against the ground truth ther-
+moelectric power factor database. The first
+row corresponds to composition-averaged el-
+emental embedding in which no contextual-
+ization term was introduced, while in the first
+column, the query key is an empty string. . . . .
+6
+7
+A heat map of the Spearman rank correla-
+tion coefficient, ρ, for different choices of
+contextualization terms and query keys. This
+is computed against the ground truth band
+gap database.
+The first row corresponds to
+composition-averaged elemental embedding
+in which no contextualization term was intro-
+duced, while in the first column, the query key
+is an empty string. . . . . . . . . . . . . . . . . . . . . . . . .
+7

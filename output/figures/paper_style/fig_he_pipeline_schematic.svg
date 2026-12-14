@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="183mm" height="78mm"
+     viewBox="0 0 519 221"
+     role="img"
+     aria-label="High-entropy concept-graph link prediction workflow">
+  <title>HE concept-graph link prediction workflow</title>
+  <desc>Five-step pipeline: corpus, 3B concept extraction (new), concept graph, MatSciBERT embeddings, link prediction.</desc>
+
+  <!-- Final-size units: 1 user unit = 1 pt. Double-column canvas 183 mm. -->
+  <defs>
+    <marker id="arrow-main" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 Z" fill="#4A5560"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 Z" fill="#C45C26"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="519" height="221" fill="#FFFFFF"/>
+
+  <!-- Step columns: 5 equal slots -->
+  <!-- Slot centers at x = 52, 156, 260, 364, 468; card w=88 -->
+
+  <!-- ===== n:corpus (external) ===== -->
+  <g id="n:corpus">
+    <rect x="8" y="28" width="88" height="128" rx="6" ry="6"
+          fill="#FFFFFF" stroke="#9AA3AD" stroke-width="1.2"/>
+    <!-- documents icon -->
+    <g id="icon:corpus" transform="translate(27,48)">
+      <rect x="8" y="10" width="28" height="36" rx="2" fill="#EEF1F4" stroke="#6B7580" stroke-width="1"/>
+      <rect x="14" y="4" width="28" height="36" rx="2" fill="#F7F8FA" stroke="#6B7580" stroke-width="1"/>
+      <line x1="18" y1="14" x2="36" y2="14" stroke="#6B7580" stroke-width="1"/>
+      <line x1="18" y1="20" x2="36" y2="20" stroke="#6B7580" stroke-width="1"/>
+      <line x1="18" y1="26" x2="32" y2="26" stroke="#6B7580" stroke-width="1"/>
+    </g>
+    <text x="52" y="118" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="7" fill="#1B2421">文献库</text>
+    <text x="52" y="130" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="5.5" fill="#5C6762">Corpus</text>
+    <circle cx="18" cy="40" r="7" fill="#FFFFFF" stroke="#4A5560" stroke-width="1"/>
+    <text x="18" y="42.5" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="7" font-weight="700" fill="#4A5560">1</text>
+  </g>
+
+  <!-- e:1to2 -->
+  <g id="e:corpus-to-extract">
+    <line x1="96" y1="92" x2="118" y2="92" stroke="#4A5560" stroke-width="1.8"
+          marker-end="url(#arrow-main)"/>
+  </g>
+
+  <!-- ===== n:extract (NEW / accent) ===== -->
+  <g id="n:concept-extraction">
+    <rect x="120" y="28" width="88" height="128" rx="6" ry="6"
+          fill="#FFF4ED" stroke="#C45C26" stroke-width="1.8"/>
+    <!-- LLM / token chip icon -->
+    <g id="icon:extract" transform="translate(139,46)">
+      <rect x="2" y="8" width="46" height="34" rx="5" fill="#C45C26"/>
+      <circle cx="14" cy="25" r="3.2" fill="#FFFFFF"/>
+      <circle cx="25" cy="25" r="3.2" fill="#FFFFFF"/>
+      <circle cx="36" cy="25" r="3.2" fill="#FFFFFF"/>
+      <path d="M14 25 L25 25 L36 25" stroke="#FFFFFF" stroke-width="1.2" fill="none"/>
+      <path d="M25 12 L25 18" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M21 14 L25 10 L29 14" stroke="#FFFFFF" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    </g>
+    <text x="164" y="118" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="7" font-weight="700" fill="#C45C26">概念抽取</text>
+    <text x="164" y="130" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="5.5" fill="#8A4A28">3B QLoRA</text>
+    <circle cx="130" cy="40" r="7" fill="#C45C26" stroke="#C45C26" stroke-width="1"/>
+    <text x="130" y="42.5" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="7" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+
+  <!-- e:2to3 -->
+  <g id="e:extract-to-graph">
+    <line x1="208" y1="92" x2="230" y2="92" stroke="#C45C26" stroke-width="2.0"
+          marker-end="url(#arrow-accent)"/>
+  </g>
+
+  <!-- ===== n:graph ===== -->
+  <g id="n:concept-graph">
+    <rect x="232" y="28" width="88" height="128" rx="6" ry="6"
+          fill="#F3F5F7" stroke="#7A8692" stroke-width="1.2"/>
+    <g id="icon:graph" transform="translate(250,48)">
+      <line x1="10" y1="14" x2="28" y2="28" stroke="#4A5560" stroke-width="1.3"/>
+      <line x1="28" y1="28" x2="42" y2="12" stroke="#4A5560" stroke-width="1.3"/>
+      <line x1="10" y1="14" x2="42" y2="12" stroke="#4A5560" stroke-width="1.1"/>
+      <line x1="28" y1="28" x2="22" y2="44" stroke="#4A5560" stroke-width="1.3"/>
+      <line x1="28" y1="28" x2="40" y2="44" stroke="#4A5560" stroke-width="1.3"/>
+      <circle cx="10" cy="14" r="4.2" fill="#2F5D8A"/>
+      <circle cx="42" cy="12" r="4.2" fill="#2F5D8A"/>
+      <circle cx="28" cy="28" r="5" fill="#1E4D52"/>
+      <circle cx="22" cy="44" r="3.8" fill="#2F5D8A"/>
+      <circle cx="40" cy="44" r="3.8" fill="#2F5D8A"/>
+    </g>
+    <text x="276" y="118" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="7" fill="#1B2421">概念图</text>
+    <text x="276" y="130" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="5.5" fill="#5C6762">Co-occurrence</text>
+    <circle cx="242" cy="40" r="7" fill="#FFFFFF" stroke="#4A5560" stroke-width="1"/>
+    <text x="242" y="42.5" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="7" font-weight="700" fill="#4A5560">3</text>
+  </g>
+
+  <!-- e:3to4 -->
+  <g id="e:graph-to-embed">
+    <line x1="320" y1="92" x2="342" y2="92" stroke="#4A5560" stroke-width="1.8"
+          marker-end="url(#arrow-main)"/>
+  </g>
+
+  <!-- ===== n:embed ===== -->
+  <g id="n:matsci-embed">
+    <rect x="344" y="28" width="88" height="128" rx="6" ry="6"
+          fill="#F3F5F7" stroke="#7A8692" stroke-width="1.2"/>
+    <g id="icon:embed" transform="translate(361,50)">
+      <!-- embedding bars -->
+      <rect x="4" y="8" width="5" height="28" fill="#2F6B4F"/>
+      <rect x="12" y="16" width="5" height="20" fill="#2F6B4F" opacity="0.85"/>
+      <rect x="20" y="4" width="5" height="32" fill="#2F6B4F"/>
+      <rect x="28" y="12" width="5" height="24" fill="#2F6B4F" opacity="0.75"/>
+      <rect x="36" y="8" width="5" height="28" fill="#2F6B4F" opacity="0.9"/>
+      <rect x="44" y="18" width="5" height="18" fill="#2F6B4F" opacity="0.7"/>
+          <text x="26" y="48" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+            font-size="5.5" fill="#2F6B4F">768d</text>
+    </g>
+    <text x="388" y="118" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="7" fill="#1B2421">向量编码</text>
+    <text x="388" y="130" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="5.5" fill="#5C6762">MatSciBERT</text>
+    <circle cx="354" cy="40" r="7" fill="#FFFFFF" stroke="#4A5560" stroke-width="1"/>
+    <text x="354" y="42.5" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="7" font-weight="700" fill="#4A5560">4</text>
+  </g>
+
+  <!-- e:4to5 -->
+  <g id="e:embed-to-predict">
+    <line x1="432" y1="92" x2="454" y2="92" stroke="#4A5560" stroke-width="1.8"
+          marker-end="url(#arrow-main)"/>
+  </g>
+
+  <!-- ===== n:predict ===== -->
+  <g id="n:link-prediction">
+    <rect x="456" y="28" width="88" height="128" rx="6" ry="6"
+          fill="#F3F5F7" stroke="#7A8692" stroke-width="1.2"/>
+    <g id="icon:predict" transform="translate(471,48)">
+      <circle cx="12" cy="22" r="6" fill="#2F5D8A"/>
+      <circle cx="44" cy="22" r="6" fill="#2F5D8A"/>
+      <!-- predicted link -->
+      <line x1="18" y1="22" x2="38" y2="22" stroke="#8E3B32" stroke-width="1.6"
+            stroke-dasharray="2.5 1.8"/>
+      <!-- mini ROC -->
+      <path d="M8 48 L8 36 L20 36" stroke="#7A8692" stroke-width="1" fill="none"/>
+      <path d="M8 48 Q18 46 22 40 T36 36" stroke="#8E3B32" stroke-width="1.4" fill="none"/>
+      <line x1="8" y1="48" x2="36" y2="36" stroke="#9AA3AD" stroke-width="0.8" stroke-dasharray="1.5 1.5"/>
+    </g>
+    <text x="500" y="118" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="7" fill="#1B2421">链接预测</text>
+    <text x="500" y="130" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="5.5" fill="#5C6762">Link prediction</text>
+    <circle cx="466" cy="40" r="7" fill="#FFFFFF" stroke="#4A5560" stroke-width="1"/>
+    <text x="466" y="42.5" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+          font-size="7" font-weight="700" fill="#4A5560">5</text>
+  </g>
+
+  <!-- Legend -->
+  <g id="c:legend">
+    <rect x="8" y="172" width="14" height="10" rx="2" fill="#FFFFFF" stroke="#9AA3AD" stroke-width="1"/>
+    <text x="28" y="180" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="5.5" fill="#5C6762">外部数据</text>
+    <rect x="88" y="172" width="14" height="10" rx="2" fill="#F3F5F7" stroke="#7A8692" stroke-width="1"/>
+    <text x="108" y="180" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="5.5" fill="#5C6762">既有模块</text>
+    <rect x="168" y="172" width="14" height="10" rx="2" fill="#FFF4ED" stroke="#C45C26" stroke-width="1.4"/>
+    <text x="188" y="180" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="5.5" fill="#5C6762">本文贡献（3B 概念抽取）</text>
+    <line x1="300" y1="177" x2="322" y2="177" stroke="#8E3B32" stroke-width="1.4" stroke-dasharray="2.5 1.8"/>
+    <text x="328" y="180" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif" font-size="5.5" fill="#5C6762">预测边</text>
+  </g>
+
+  <!-- Footer note -->
+  <text x="259.5" y="206" text-anchor="middle" font-family="Microsoft YaHei, Arial, Helvetica, sans-serif"
+        font-size="5.5" fill="#7A8692">he8995llama · temporal link prediction on high-entropy literature</text>
+</svg>

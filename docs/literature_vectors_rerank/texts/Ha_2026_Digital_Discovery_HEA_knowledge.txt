@@ -1,0 +1,1972 @@
+
+
+===== PAGE 1/26 =====
+Journal Name
+Synergistic Fusion of Multi-Source Knowledge via Evi-
+dence Theory for High-Entropy Alloy Discovery
+Minh-Quyet Ha,a Dinh-Khiet Le,a Duc-Anh Dao,a Tien-Sinh Vu,a Duong-Nguyen Nguyen,a
+Viet-Cuong Nguyen,b Hiori Kino,c Van-Nam Huynh,a and Hieu-Chi Dam∗a
+Discovering novel high-entropy alloys (HEAs) with desirable properties is challenging due to the vast
+compositional space and complex phase formation mechanisms. Efficient exploration of this space
+requires a strategic approach that integrates heterogeneous knowledge sources. Here, we propose a
+framework that systematically combines knowledge extracted from computational material datasets
+with domain knowledge distilled from scientific literature using large language models (LLMs). A
+central feature of this approach is the explicit consideration of element substitutability, identifying
+chemically similar elements that can be interchanged to potentially stabilize desired HEAs. Dempster-
+Shafer theory, a mathematical framework for reasoning under uncertainty, is employed to model and
+combine substitutabilities based on aggregated evidence from multiple sources.
+The framework
+predicts the phase stability of candidate HEA compositions and is systematically evaluated on both
+quaternary alloy systems, demonstrating superior performance compared to baseline machine learning
+models and methods reliant on single-source evidence in cross-validation experiments. By leveraging
+multi-source knowledge, the framework retains robust predictive power even when key elements are
+absent from the training data, underscoring its potential for knowledge transfer and extrapolation.
+Furthermore, the enhanced interpretability of the methodology offers insights into the fundamental
+factors governing HEA formation. Overall, this work provides a promising strategy for accelerat-
+ing HEA discovery by integrating computational and textual knowledge sources, enabling efficient
+exploration of vast compositional spaces with improved generalization and interpretability.
+1
+Introduction
+High-entropy alloys (HEAs), also referred to as multiprincipal el-
+ement alloys (MPEAs), have generated considerable interest be-
+cause of their exceptional mechanical properties, thermal stabil-
+ity, and corrosion resistance1–3. These alloys typically consist of
+five or more principal elements in near-equiatomic ratios, creat-
+ing a high configurational entropy of mixing that stabilizes single-
+phase solid solutions4,5. Throughout this work, we use the term
+“HEA” to describe alloys composed of multiple equiatomically
+combined elements that form disordered solid-solution phases.
+Despite the promise of HEAs, identifying stable single-phase com-
+positions remains a significant challenge due to the vastness of
+the design space and the complex interplay among mixing en-
+tropy, enthalpy, atomic size differences, and electronic structure.
+A useful lens for understanding this challenge is a decision-
+making framework, wherein researchers must strike a balance
+a Japan Advanced Institute of Science and Technology, 1-1 Asahidai, Nomi, Ishikawa
+923-1292, Japan
+b HPC SYSTEMS Inc., Tokyo, Japan
+c Research and Services Division of Materials Data and Integrated System, National
+Institute for Materials Science, 1-2-1 Sengen, Tsukuba, Ibaraki 305-0044, Japan
+between exploitation and exploration6,7, as illustrated in Fig. 1.
+Exploitation refers to investigating regions where sufficient data
+exist to predict properties with reasonable certainty, enabling in-
+cremental improvements on known alloys. Exploration, on the
+other hand, involves probing novel regions of the design space,
+where data are sparse or nonexistent and uncertainties are higher.
+Although exploration bears more risk, it also holds the greatest
+potential for discovering fundamentally new alloys with transfor-
+mative properties. Finding the right balance between these two
+strategies is critical for accelerating HEA development.
+Data-driven methods have emerged as transformative tools to
+guide these decisions by processing large datasets and streamlin-
+ing the search for promising HEAs8–12. High-throughput tech-
+niques, such as CALPHAD3,13 and AFLOW14–16, along with ma-
+chine learning (ML)17, have significantly reduced the time and
+cost of evaluating candidate compositions.
+Furthermore, ap-
+proaches like active learning and Bayesian optimization can adap-
+tively select experiments or simulations that yield the most in-
+formative data, enhancing overall efficiency6,7,18.
+Yet a core
+limitation persists: conventional ML models excel at interpola-
+tion—predicting outcomes for compositions similar to those in
+Journal Name, [year], [vol.],1–13 | 1
+arXiv:2502.14631v1  [cs.LG]  20 Feb 2025
+
+
+===== PAGE 2/26 =====
+their training sets—while often struggling to extrapolate to novel
+alloy systems19.
+HEA discovery inherently requires venturing
+beyond well-established knowledge, highlighting a fundamental
+tension between relying on existing data and exploring unex-
+plored territory.
+A critical aspect of managing this exploration-exploitation bal-
+ance is uncertainty quantification, which can be viewed in two
+primary forms. Epistemic uncertainty stems from incomplete or
+sparse data, whereas aleatoric uncertainty corresponds to intrin-
+sic variability in the system20. Traditional methods like Bayesian
+neural networks, Gaussian processes, and Monte Carlo dropout
+can help quantify these uncertainties, but often struggle under
+conditions of conflicting21 or minimal data—commonly encoun-
+tered in early-stage materials discovery22,23.
+Dempster-Shafer
+Theory24–26 (referred to as the evidence theory) offers a useful
+alternative because it represents uncertainty through belief func-
+tions, allowing partial belief across multiple hypotheses. This en-
+ables a more nuanced treatment of both epistemic and aleatoric
+uncertainties, guiding researchers toward regions of the compo-
+sition space where data collection can reduce uncertainty19,27 or,
+conversely, toward areas with intrinsically high variability that
+might still hold valuable discoveries27,28.
+Another complementary strategy for addressing high epis-
+temic uncertainty is to leverage expert feedback. Domain spe-
+cialists draw on experience accumulated over multiple studies
+and contexts, offering insights beyond the scope of any single
+dataset29–31. These expert perspectives are especially valuable in
+uncharted compositional spaces where predictive models cannot
+rely on extensive prior data, and where interdisciplinary knowl-
+edge can expedite identifying promising novel alloys.
+In this study, we propose a hybrid framework that combines
+AI-driven approaches with expert insights to improve decision-
+making in HEA discovery.
+Central to our methodology is the
+elemental substitution principle, a familiar concept in alloy de-
+sign wherein one or more elements are swapped for chemically
+similar counterparts while preserving or enhancing target prop-
+erties. We treat each pair of observed alloys as evidence of which
+elemental combinations contribute to these properties.
+Subse-
+quently, we amalgamate data-driven evidence with expert feed-
+back obtained through large language models (LLMs), specifically
+employing GPT-4o, to derive additional insights regarding poten-
+tial substitutions. By integrating and weighting evidence through
+a Dempster-Shafer–based inference mechanism, our framework
+systematically manages both epistemic and aleatoric uncertain-
+ties, enabling more informed decisions about where to explore
+next. This approach aims not only to refine predictions in well-
+established composition spaces, but also to promote the discovery
+of truly novel HEAs in data-scarce, where it compensates for the
+lack of empirical observations, or high-uncertainty regions, ulti-
+mately advancing the frontier of materials science research.
+2
+Methodology
+Each alloy A in the dataset D is represented by its constituent
+elements. The property of interest yA for any alloy A can be ei-
+ther HEA (indicating the presence of a high-entropy phase) or
+¬HEA (indicating no such phase). To determine elemental sub-
+Exploitation
+Exploration
+Exploration
+Exploration
+Exploitation
+Descriptor 1
+Descriptor 2
+HEAs
+Non-HEAs
+Candidates
+Fig.
+1 The material space illustrates decision-making scenarios for ex-
+ploitation and exploration criteria in High-Entropy Alloy (HEA) discovery.
+Colored regions represent familiar regions of the HEA space where suf-
+ficient data is available, while white regions represent novel, unexplored
+areas where data is sparse or absent.
+stitutability, we measure the similarity between different element
+combinations by adapting evidence theory, which models and ag-
+gregates diverse pieces of evidence obtained from D.
+Similarity between objects can manifest in various forms32,
+such as pairwise ratings, object sorting, communal associations,
+substitutability, and correlation. In this work, we focus on the
+solid-solution formability of element combinations and quantify
+their similarity in terms of the substitutability of elements.
+2.1
+Transforming Materials Data to Substitutability Evi-
+dence
+Consider two alloys Ai and Aj in D that share at least one com-
+mon element. This nondisjoint pair of alloys provides evidence
+regarding the substitutability between the element combinations
+Ct = Ai \(Ai ∩A j)
+and
+Cv = Aj \(Ai ∩A j).
+The intersection Ai ∩Aj acts as the context for measuring similar-
+ity. If yAi and yAj agree (i.e., both are HEA or both are ¬HEA),
+we infer that Ct and Cv are substitutable. Otherwise, they are
+non-substitutable.
+To formally capture the evidence for similarity, we define a
+frame of discernment25 Ωsim = {similar, dissimilar}, which encom-
+passes all possible outcomes.
+The evidence from Ai and Aj is
+then represented by a mass function (or basic probability assign-
+ment) mCt,Cv
+Ai,Aj. This mass function assigns nonzero probability to
+the nonempty subsets of Ωsim, as follows.
+mCt,Cv
+Ai,Aj({similar}) =
+(
+α,
+if yAi = yAj,
+0,
+otherwise,
+(1)
+mCt,Cv
+Ai,A j({dissimilar}) =
+(
+α,
+if yAi̸ = yAj,
+0,
+otherwise,
+(2)
+mCt,Cv
+Ai,Aj(Ωsim) = 1−α.
+(3)
+2 |
+1–13
+Journal Name, [year], [vol.],
+
+
+===== PAGE 3/26 =====
+↔
+Collecting evidence from large language models (LLMs)
+Large language models
+Collecting evidence from material dataset (MD)
+Evaluating the hypothetical candidates
+User: Can copper and manganese be substituted
+for each other?
+AI-Agent:
+No.
+Mn
+induces
+antiferromagnetic
+ordering (Tₙ ≈100 K for α-Mn), while Cu is
+non-magnetic. Thus, their substitution may cause
+magnetic frustration or spinodal decomposition,
+affecting stability at extreme temperatures.
+Material datasets
+Fe
+Co
+Cu
+Fe
+Pd Mn
+𝑌
+Substitutable
+↔
+HEA
+compositional elements
+Co
+Ni Mn
+𝑌
+Ni
+a
+b
+Source of evidence
+Evidence about substitution
+Source of evidence
+Evidence about substitution
+c
+Fe
+Co
+Cu
+𝑌
+Fe
+Co Mn
+↔
+←
+Co
+Al
+Cu
+N
+Co
+Al
+Ag
+N
+←
++
+−
+Epistemic
+HEAs
+Non-HEAs
+Degree of belief that
+FeCoAlCu form single phase
+Degree of belief that 
+FeCoAlCu forms multi phase
+…
+…
+Pieces of evidence about HEA formation
+Evidence 1
+Evidence q
+Fe
+Fe
+Co
+Al
+Mn
+𝑌
+Al
+support
+Fig. 2 Workflow illustration of the proposed method for evaluating hypothetical candidates forming high-entropy alloy (HEA) phases. (a–b) Schematic
+outlining the collection of substitutability evidence from a single material dataset (MD) and large language models (LLMs). (c) Schematic for assessing
+the properties of hypothetical candidates using aggregated evidence derived from substitution-based methods.
+Here, the parameter 0 < α < 1 is determined through an ex-
+haustive search for the best cross-validation performance, as
+shown in Supplementary Section IV. Intuitively, mCt,Cv
+Ai,Aj({similar})
+and mCt,Cv
+Ai,Aj({dissimilar}) capture the extent to which alloys Ai and
+Aj support substitutability or non-substitutability of Ct and Cv,
+whereas mCt,Cv
+Ai,Aj(Ωsim) encodes the epistemic uncertainty (i.e., lack
+of definitive information).
+The probabilities assigned to these
+three subsets of Ωsim must sum to 1.
+Suppose we collect q pieces of evidence from D to compare Ct
+and Cv. Each piece of evidence corresponds to a pair of alloys
+that generates a mass function mCt,Cv
+i
+. We then combine these q
+mass functions via Dempster’s rule of combination24 to obtain a
+joint mass function mCt,Cv
+D
+.
+mCt,Cv
+D
+(ω) =
+
+mCt,Cv
+1
+⊕mCt,Cv
+2
+⊕···⊕mCt,Cv
+q
+
+(ω),
+(4)
+for each ω ⊆Ωsim, ω̸ = /0. ⊕indicate for the Dempster’s rule of
+combinations, as shown in Supplementary Section II. If no rele-
+vant evidence is available, then mCt,Cv
+D
+is initialized with a mass of
+1 on {similar,dissimilar}, indicating total uncertainty.
+2.2
+Transforming Domain Knowledge to Substitutability Ev-
+idence
+In the previous section, we established evidence collection from
+material datasets. Here, we focus on evidence derived from do-
+main knowledge, leveraging large language models (LLMs) to dis-
+till insights from a vast corpus of scientific literature. Specifically,
+we utilize GPT-4o to gather information on element substitutabil-
+ity. These model evaluates the substitutability of element pairs
+based on the perspective of an expert in a specific domain. To
+ensure the reliability of the results, we design a two-step prompt
+structure:
+• Question 1: Do you possess sufficient knowledge/data to
+assess the substitutability of elements Ct and Cv regarding
+[domain knowledge]?
+• Question 2: If the answer for the first question is Yes, rate
+their substitutability as High, Medium, or Low.
+Detailed prompts used for each LLM evaluation are provided
+in Supplementary File 1. The assumption relies on the premise
+that, given clear and structured prompts, GPT-4o can simulate ex-
+pert reasoning across multiple scientific domains. This is made
+possible by its extensive training on scientific literature, which
+equips it to provide contextually relevant, domain-specific feed-
+back aligned with HEA discovery challenges.
+To guide the extraction of domain knowledge, we utilize five
+key scientific domains—Corrosion Science, Materials Mechanics,
+Metallurgy, Solid-State Physics, and Materials Science—due to
+their significant contributions to understanding and optimizing
+high-entropy alloys (HEAs)5. Each domain provides critical in-
+sights into different aspects of alloy design:
+• Corrosion Science: Focuses on chemical degradation and
+protection strategies, essential for ensuring long-term dura-
+bility.
+• Materials Mechanics: Investigates mechanical properties
+such as strength, ductility, and toughness, crucial for struc-
+tural performance.
+• Metallurgy: Examines phase formation, phase diagrams,
+and microstructure control, offering insights into alloy sta-
+bility and processing.
+• Solid-State Physics:
+Explores atomic-scale interactions,
+electronic structure, and thermal behavior, which influence
+phase stability and material performance.
+Journal Name, [year], [vol.],1–13 | 3
+
+
+===== PAGE 4/26 =====
+Table 1 Possible outcomes from one of LLMs for each domain-specific criteria and the corresponding mass functions mCt,Cv
+LLMs({similar}),
+mCt,Cv
+LLMs({dissimilar}), and mCt,Cv
+LLMs({similar,dissimilar}). Here, 0 < β < 1 indicates our confidence in GPT response.
+Question 1
+Question 2
+mCt,Cv
+LLMs({similar})
+mCt,Cv
+LLMs({dissimilar})
+mCt,Cv
+LLMs(Ωsim)
+Interpretation
+No
+–
+0
+0
+1
+No knowledge
+Yes
+High
+β
+0
+1−β
+High substitutability
+Yes
+Medium
+β/2
+β/2
+1−β
+Medium substitutability
+Yes
+Low
+0
+β
+1−β
+Low substitutability
+• Materials Science: Integrates insights from the other do-
+mains, focusing on the relationships between composition,
+structure, properties, and performance to optimize alloy de-
+sign strategies.
+The evidence collected from the LLM for each domain is
+mapped to one of four outcomes: No knowledge, High, Medium,
+or Low. These outcomes are translated into a corresponding mass
+function mCt,Cv
+LLMs, as shown in Table 1. If the LLM indicates No
+knowledge, all mass is assigned to the set {similar,dissimilar}. If
+the LLM provides a specific substitutability rating (High, Medium,
+or Low), a portion of the mass is allocated to either {similar} or
+{dissimilar}, with the remaining mass assigned to the Ωsim.
+2.3
+Combining Evidence from Multiple Sources
+To integrate substitutability evidence collected from multiple
+sources, we employ Dempster’s rule of combination with a
+reliability-aware discounting step25,33. This step accounts for the
+reliability of each source with respect to our considered research
+target and adjusts the influence of each source’s evidence, ensur-
+ing that more reliable sources contribute more to the final deci-
+sion.
+For each source S, we compute a dataset-specific discount fac-
+tor:
+γS = disc
+ mCt,Cv
+S
+,D
+
+∈[0,1],
+where disc(.) quantifies how well the evidence about substi-
+tutability, collected from source S, generalizes to property of al-
+loys in D. The reliability is evaluated using the macro-averaged
+F1 score in a 10-fold cross-validation setup.
+For example, if a
+source S has historically shown accurate predictions on alloys that
+resemble those in D, we would set γS closer to 1. On the other
+hand, if S performs poorly or unpredictably for alloys in D, γS
+should be lowered.
+The original mass function mCt,Cv
+S
+for source S, as defined in
+Sections 2.1 and 2.2, is thus adjusted to γSmCt,Cv
+S
+, as follows.
+γSmCt,Cv
+S
+({similar}) = γS mCt,Cv
+S
+ {similar}
+
+,
+(5)
+γSmCt,Cv
+S
+({dissimilar}) = γS mCt,Cv
+S
+ {dissimilar}
+
+,
+(6)
+γSmCt,Cv
+S
+(Ωsim) = 1−γS +γS mCt,Cv
+S
+ Ωsim
+
+.
+(7)
+This redistributes mass from definitive conclusions {similar}
+and {dissimilar} to the ambiguous set {similar,dissimilar}, encod-
+ing uncertainty for less reliable sources. As a result, when all
+mass functions are subsequently combined via Dempster’s rule,
+a less trustworthy source exerts a weaker influence on the final
+outcome.
+Suppose we have p sources {S1,S2,...,Sp}. We combine pieces
+of evidence collected from them via the Dempster’s rule of com-
+bination:
+mCt,Cv(ω) =
+
+γS1 mCt,Cv
+S1
+⊕γS2 mCt,Cv
+S2
+⊕···⊕γSp mCt,Cv
+Sp
+
+(ω),
+(8)
+where ω are nonempty subsets of Ωsim.
+The rule iteratively
+merges evidence while normalizing conflicts (e.g., empty-set in-
+tersections from contradictory sources). This preserves diversity
+in insights–from data-driven correlations to LLM-derived domain
+knowledge–while mitigating the impact of low-reliability sources.
+Similar analyses are performed for all pairs of element combi-
+nations of interest to obtain a symmetric matrix M consisting of all
+the similarities between them (M[t,v] = M[v,t] = mCt,Cv({similar})).
+2.4
+Evaluating Hypothetical Candidates by Analogy-Based
+Inference
+To predict whether a new alloy Anew is likely to form an HEA, we
+apply a substitution-based inference using the similarity matrix
+M. The process begins with a known alloy Ak labeled yAk and
+identifies the subset Ct ⊂Ak that, when replaced by Cv, generates
+the alloy Anew (Fig. 2 c). If Ct and Cv are substitutable, yAnew is
+more likely to match yAk; if they are dissimilar, yAnew may differ.
+We formalize this inference using a frame of discernment25
+ΩHEA = {HEA, ¬HEA} and define a mass function mAnew
+Ak,Ct←Cv to
+model evidence collected from Ak and the substitution of Ct, for
+Cv, denoted as Ct ←Cv. This mass function allocates belief to
+{HEA}, {¬HEA}, or {HEA, ¬HEA} according to the similarity
+M[t,v] and the label of Ak:
+mAnew
+Ak,Ct←Cv
+ {HEA}
+
+=
+(
+M[t,v],
+if yAk = HEA,
+0,
+otherwise,
+(9)
+mAnew
+Ak,Ct←Cv
+ {¬HEA}
+
+=
+(
+M[t,v],
+if yAk = ¬HEA,
+0,
+otherwise,
+(10)
+mAnew
+Ak,Ct←Cv
+ ΩHEA
+
+= 1−M[t,v].
+(11)
+Note that the masses assigned to {HEA} and {¬HEA} reflect
+the levels of confidence whereby Ak and the substitution of Cv for
+Ct support the probabilities that Anew is or is not an HEA, respec-
+tively. The mass assigned to subset {HEA, ¬HEA}, expresses the
+probability that the evidence provide no information about the
+property of Anew. The sum of the probability masses assigned to
+all three nonempty subsets of ΩHEA is 1.
+4 |
+1–13
+Journal Name, [year], [vol.],
+
+
+===== PAGE 5/26 =====
+Table 2 Summary of alloy datasets used in evaluation experiments. No. alloys: Total number of alloys in each dataset. No. positive label: Number of
+alloys estimated to form HEA in the datasets D0.9Tm and D1350K, number of alloys with non-zero magnetization in DMag, and number of alloys with
+non-zero Curie temperature in DTC. The percentage values in parentheses indicate the proportion of positive labels in each dataset.
+Dataset
+No. alloys
+Physical properties
+Positive label
+No. positive label
+D0.9Tm
+34
+14,950 quaternary alloys
+Stability
+HEA
+4,218 (28%)
+D1350K 34
+14,950 quaternary alloys
+Stability
+HEA
+1,402 (9%)
+DMag 27
+5,968 quaternary alloys
+Magnetization (T)
+Magnetic
+2,428 (41%)
+DTC
+27
+5,968 quaternary alloys
+Curie temperature (K)
+Nonzero Curie Temperature
+2,355 (39%)
+Assume that we can collect multiple pieces of evidence, each
+derived from a different pair of host alloy Ahost and substitution
+pair Ct ←Cv, for a new alloy candidate Anew. These pieces of
+evidence can be combined using Dempster’s rule of combination
+to produce a final mass function mAnew. This function integrates all
+available analogies and resolves potential contradictions between
+the sources. The resulting combined evidence supports informed
+decision-making regarding whether to proceed with further costly
+experiments to validate the high-entropy alloy (HEA) formation
+ability of Anew.
+3
+Results
+In this section, we present the design and outcomes of our ex-
+periments to evaluate both the predictive capability and the inter-
+pretability of our proposed method. Comparisons with alterna-
+tive approaches (i.e., single-source evidential methods and other
+data-driven classifiers) are also provided.
+3.1
+Experimental Setting
+With the methodological foundation established, we now apply
+our proposed method to assess its predictive capabilities across
+various quaternary alloy datasets, evaluating both accuracy and
+interpretability. We evaluate our method on four computational
+datasets of quaternary alloys:
+• D0.9Tm and D1350K: These datasets include all possible qua-
+ternary alloys generated from the 26 elements in E1. The ele-
+mental set E1 comprises Fe, Co, Ir, Cu, Ni, Pt, Pd, Rh, Au, Ag,
+Ru, Os, Si, As, Al, Re, Mn, Ta, Ti, W, Mo, Cr, V, Hf, Nb, and
+Zr. Stability (i.e., whether an alloy forms a high-entropy al-
+loy phase) is predicted based on methods proposed by Chen
+et al.34 at two temperatures: 0.9Tm (approximately 90%
+of the melting temperature Tm of the alloy) and 1350(K).
+These predictions leverage a high-throughput computational
+workflow utilizing a regular-solution model35,36 with bi-
+nary interaction parameters extracted from ab initio density-
+functional theory (DFT) to compare Gibbs free energies be-
+tween solid solutions and competing intermetallic phases.
+• DMag and DTC
+27: These datasets contain 5,968 equiatomic
+quaternary high-entropy alloys, generated from the element
+set E2, and the corresponding calculated properties: mag-
+netizations (DMag) and Curie temperatures (DTC) in the
+body-centered cubic (BCC) phase.
+The elemental set E2
+includes 21 transition metals: Fe, Co, Ir, Cu, Ni, Pt, Pd,
+Rh, Au, Ag, Ru, Os, Tc, Re, Mn, Ta, W, Mo, Cr, V, and
+Nb.
+These datasets were extracted from an original pool
+of 147,630 equiatomic quaternary high-entropy alloys, com-
+puted using the Korringa-Kohn-Rostoker coherent approxi-
+mation method37.
+This study investigates the potential benefits of integrat-
+ing multi-source knowledge derived from LLMs with material
+datasets to enhance predictions in exploration scenarios where
+specific elements are absent from the training data. To system-
+atically evaluate the proposed method’s predictive capability, we
+perform two complementary experiments:
+1. Cross-validation on quaternary alloys: we randomly par-
+tition each quaternary-alloy dataset into training and test
+subsets. The training set size varies from 1% to 30% of the
+dataset, enabling us to examine how the predictive accu-
+racy of the methods scales with limited training data. This
+experiment examines how the alignment of LLM-derived
+knowledge with material-specific relationships in the mate-
+rial datasets, especially in data-scarce conditions. The goal
+is to assess whether the LLM-based evidence helps mitigate
+the challenges of sparse data and enhances prediction per-
+formance as more data becomes available.
+2. Extrapolation on quaternary alloys: we simulate an ex-
+trapolation scenario by excluding alloys containing a specific
+element e from the training dataset. Models are trained on
+the remaining non-e alloys and tested on e-containing alloys,
+mimicking real-world alloy discovery where researchers in-
+troduce novel elements into existing compositions. This ex-
+periment evaluates the adaptability of LLM-based knowl-
+edge to material-specific patterns and the ability of the pro-
+posed method to generalize effectively to unseen elements.
+By excluding alloys containing the specific element e dur-
+ing training, we mimic the real-world scenario where re-
+searchers attempt to predict properties of novel alloys in-
+corporating previously unobserved elements, simulating the
+discovery process.
+To benchmark our multi-source method, we compare its predic-
+tive performance against:
+• Single-source methods: These use only one source of ev-
+idence (e.g., material dataset alone or just one domain
+knowledge collected from Gpt-4o).
+• Traditional classification methods: Logistic Regression38.
+For the logistic-regression methods, we employ a composi-
+tional descriptor to numerically encode each alloy. Further
+information about the descriptor is provided in Supplemen-
+tary Section III.
+Journal Name, [year], [vol.],1–13 | 5
+
+
+===== PAGE 6/26 =====
+Prediction accuracy
+Training size (percentage)
+a
+b
+Prediction accuracy
+Training size (percentage)
+c
+Prediction accuracy
+Training size (percentage)
+d
+Prediction accuracy
+Training size (percentage)
+𝒟!!
+𝒟".$!"
+𝒟%&'"(
+𝒟)*+
+True Positive Rate
+False Positive Rate
+e
+f
+True Positive Rate
+False Positive Rate
+g
+True Positive Rate
+False Positive Rate
+h
+True Positive Rate
+False Positive Rate
+𝒟!! - Training size: 30%
+𝒟".$!" - Training size: 30%
+𝒟%&'"( - Training size: 30%
+𝒟)*+ - Training size: 30%
+i
+j
+k
+l
+𝒟!!
+𝒟".$!"
+𝒟%&'"(
+𝒟)*+
+Area under the ROC curve
+Training size (percentage)
+Area under the ROC curve
+Training size (percentage)
+Area under the ROC curve
+Training size (percentage)
+Area under the ROC curve
+Training size (percentage)
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+Fig. 3 Evaluation of predictive capability at varying training-set sizes. (a–d) Classification accuracy of the multi-source, single-source, andLR-based
+models on four quaternary-alloy datasets D0.9Tm, D1350K, DMag, and DTC. (e–h) Receiver Operating Characteristic (ROC) curves for the same models
+at a 30% training-set size on these datasets. (i–l) The area under the ROC curves (AUC) for each model across a range of training-set sizes, providing
+an overall measure of discriminative performance. In all subplots, the red lines indicate the multi-source model (using both MD and LLM sources),
+the green and blue lines denote single-source models (using either MD or LLM sources), and the gray lines represent the LR-based model.
+Hyperparameters for the evidential methods (e.g., α and β,
+modeling substitutability from MD and LLM sources) are tuned
+via grid search, and competing machine learning methods, such
+as logistic regression, are optimized using their respective hyper-
+parameters (as shown in Supplementary Section IV). After eval-
+uating the predictive performance in these experiments, we ana-
+lyze the substitutability of element combinations measured from
+our multi-source methods to explore the underlying mechanisms
+governing physical properties of quaternary alloys in the datasets.
+From now on, we will refer to models that utilize the eviden-
+tial method, which applies Dempster-Shafer theory to create pre-
+dictions based on evidence related to substitution mechanisms,
+as follows: models trained on evidence from material datasets
+are called MD-source models, those that leverage evidence from
+large language models (LLMs) are termed LLM-source models,
+and models that integrate evidence from both sources are known
+as multi-source models. Furthermore, model that uses Logistic
+Regression (LR) is referred to as LR-based model.
+3.2
+Evaluation of Predictive Capability by Cross-Validation
+In this experiment, we vary the training set size from 1% to 30%
+of each quaternary-alloy dataset (stepping in 1% increments up
+to 10%, then 20% and 30%), enabling us to examine how meth-
+ods cope with data scarcity versus moderate availability. Figure 3
+shows that at smaller training sizes (approximately 1% – 10%),
+logistic regression achieves the highest overall accuracy, surpass-
+ing evidential models, which explicitly model the element sub-
+stitutability to predict physical properties of the alloys. Among
+the evidential models, single LLM-source models initially outper-
+form MD-source models, likely because the LLM’s domain-specific
+insights help mitigate data limitations. However, multi-sources
+model remain competitive, and can sometimes yield the top accu-
+racy among evidential models even under limited data. As the
+training size exceeds 10%, MD-source models exhibit superior
+performance on magnetization and Curie temperature datasets,
+while reaching accuracy levels comparable to LLM-source mod-
+els on alloy stability datasets. By contrast, logistic regression’s
+accuracy plateaus and is eventually eclipsed by evidential mod-
+6 |
+1–13
+Journal Name, [year], [vol.],
+
+
+===== PAGE 7/26 =====
+Table 3 Prediction accuracy of different methods on quaternary-alloy datasets for the extrapolation experiments. For each dataset, alloys containing a
+specific element e are excluded during training and used as the test set. Results are reported as mean accuracy across all elements e in these datasets.
+Methods
+D0.9Tm
+D1350K
+DMag
+DTC
+Multi-source model
+0.87 ± 0.06
+0.92 ± 0.04
+0.86 ± 0.19
+0.86 ± 0.18
+LLM-source model
+0.86±0.09
+0.91±0.08
+0.81±0.21
+0.86±0.18
+MD-source model
+0.50±0.03
+0.47±0.04
+0.48±0.07
+0.50±0.10
+LR-based model
+0.84±0.06
+0.91±0.04
+0.67±0.15
+0.68±0.13
+Table 4 Areas under the Receiver Operating Characteristic (ROC) curves of different methods on the four quaternary-alloy datasets for the extrapolation
+experiments. For each dataset, alloys containing a specific element e are excluded during training and used as the test set. Results are reported as
+mean areas across all elements e in these datasets.
+Methods
+D0.9Tm
+D1350K
+DMag
+DTC
+Multi-source model
+0.93 ± 0.06
+0.92 ± 0.08
+0.95 ± 0.06
+0.94 ± 0.07
+LLM-source model
+0.91±0.11
+0.90±0.12
+0.95±0.06
+0.94±0.07
+MD-source model
+0.50±0.00
+0.50±0.00
+0.50±0.00
+0.50±0.00
+LR-based model
+0.84±0.12
+0.83±0.11
+0.84±0.06
+0.84±0.06
+els. These trends highlight the value of incorporating knowledge
+from either an LLM source, an MD source, or both to improve
+quaternary-alloy property predictions.
+Although the prediction accuracy provides a convenient single-
+metric overview, it relies on a fixed classification threshold–
+commonly 0.5–that may be suboptimal in imbalanced datasets,
+where high-entropy alloys (positive class) are relatively rare. Un-
+der such conditions, logistic regression can appear particularly
+strong at very small training sizes if it effectively defaults to pre-
+dicting the dominant (Non-HEA) class, thus inflating accuracy.
+Such an approach cannot address scenarios where different types
+of misclassifications (e.g., false positives versus false negatives)
+incur different costs. To more fully capture these trade-offs under
+dynamic thresholds, we analyze the Receiver Operating Charac-
+teristic (ROC) curves of the methods on four datasets (Fig. 3 e-l),
+which show how each method’s true positive rate (TPR) and false
+positive rate (FPR) vary across all possible decision boundaries.
+Figure 3 e-h presents the ROC curves for the multi-source mod-
+els, LLM-source models, MD-source models, and LR-based mod-
+els at a 30% training size across the four datasets. Overall, the
+multi-sources models and the MD-source models exhibit similar
+ROC performance and outperform the other models. The LLM-
+source models achieve results comparable to the best ones on
+the and stability datasets D0.9Tm and D1350K, but lag behind the
+MD-source models on the datasets related to magnetization and
+Curie temperatures DMag and DTC. This finding suggests that the
+knowledge collected from the five considered research domains
+may not fully align with the magnetic and thermal properties re-
+flected in those datasets. In contrast, logistic regression exhibits
+the lowest performance on the stability datasets. On the magneti-
+zation and Curie temperature datasets, however, its performance
+is marginally better than that of the lowest-performing models,
+the LLM-source models.
+To further examine each model’s ROC performance at different
+amounts of training data, we analyze the AUC distribution from
+1% up to 30% training size (Fig. 3 i-k). When the training set
+is very small, models drawing upon LLM-based knowledge often
+enjoy an early advantage, presumably because domain insights
+can compensate for limited alloy observations. However, as more
+data accumulates, MD-source models typically surpass these LLM-
+source models, suggesting that direct data-driven cues from the
+quaternary-alloy sets become increasingly decisive. In contrast,
+multi-source models—which combine both material-dataset ev-
+idence and LLM-derived insights—maintain robust performance
+across all training-set sizes, reflecting the flexibility gained by
+merging domain-based substitutability perspectives with empiri-
+cal data. Multi-sources models leverage complementary evidence,
+enabling them to balance true positive and false positive rates
+more effectively. On the stability datasets D0.9Tm and D1350K, MD-
+source and multi-source models attain comparable AUC early on
+and remain highly competitive as the training size grows. Mean-
+while, in magnetization and Curie-temperature datasets, MD-
+source models briefly surpass multi-source models at moderate
+training sizes (roughly 6–20%), but this gap diminishes at the
+largest training sizes.
+In conclusion, models utilizing knowledge derived from LLM
+excel in data-scarce scenarios by utilizing domain-specific in-
+sights to mitigate sparse data limitations.
+As data availability
+increases, MD-source models surpass LLM-source models, partic-
+ularly where MD evidence provide sufficiently for the data-driven
+approach learn models aligns more closely with these underly-
+ing processes. Multi-source models, which integrate both LLM
+and MD insights, demonstrate strong and consistent performance
+across various training sizes but occasionally underperform at in-
+termediate data scales, indicating the need for calibrated integra-
+tion strategies.
+3.3
+Evaluation of Predictive Capability by Extrapolation
+Having assessed our models via cross-validation (Section 3.2),
+we now examine how well they extrapolate to quaternary alloys
+containing an element e that was excluded during training. In
+contrast to the cross-validation experiments, we do not vary the
+training set size here. Instead, for each element e, we remove all
+e-containing alloys from the dataset and train each model on the
+remaining alloys, which do not contain the element e. We then
+evaluate performance on the e-containing alloys. This procedure
+Journal Name, [year], [vol.],1–13 | 7
+
+
+===== PAGE 8/26 =====
+True Positive Rate
+False Positive Rate
+a
+b
+True Positive Rate
+False Positive Rate
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+True Positive Rate
+False Positive Rate
+c
+d
+True Positive Rate
+False Positive Rate
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+Multi-source model
+LLM-source model
+MD-source model
+LR-based model
+𝒟!!
+𝒟".$!"
+𝒟%&'"(
+𝒟)*+
+Fig. 4 Predictive capability evaluation through extrapolation on four quaternary-alloy datasets. For each dataset, alloys containing a specific element
+e are excluded from training and used as the test set. (a-d) The area under the ROC curves (AUC) is shown for each model on the respective test sets
+in the extrapolation experiments. In all subplots, the red lines indicate the multi-source model (integrating both MD and LLM sources), the green
+and blue lines denote single-source models (using either MD or LLM sources), and the gray lines represent the LR-based model.
+tests whether the learned models can predict properties for com-
+positions involving an element never observed in their training
+data.
+Table 3 shows that the evidential models relying solely on the
+material-dataset-based evidence (MD-based evidence) achieve
+relatively poor accuracies across the four datasets, ranging from
+0.47 to 0.56.
+In contrast, the models that incorporate knowl-
+edge from either a single LLM source or from multiple evidence
+sources attain significantly higher accuracies on each dataset: for
+instance, on D0.9Tm they reach 0.86 and 0.87, respectively, com-
+pared to just 0.50 for the MD-source models. This improvement is
+particularly noteworthy on DMag and DTC, where the single-LLM
+and multi-source evidential methods surpass both the LR-based
+models and the MD-source models by a large margin. Notably,
+the multi-source models achieve the best performance overall on
+all the considered datasets, consistently outperforming the LLM-
+source models by a modest but persistent gap.
+Figure 4 illustrates the ROC curves for the multi-sources and
+LLM-source models consistently lie closer to the top-left corner,
+indicating higher true positive rates at comparable false positive
+rates over all datasets. In contrast, the curves for MD-source mod-
+els lie on the diagonal, signifying near-random discrimination,
+while logistic regression yields moderate performance between
+these extremes. To quantify these visual differences, Table 4 lists
+the area under the ROC curve (AUC) for each dataset, revealing
+that multi-sources models achieve the highest scores (0.92–0.95)
+across the four datasets, followed closely by LLM-source mod-
+els (0.90–0.95). By comparison, LR-based models peaks around
+0.84, whereas MD-source models hovers at 0.50. Overall, these
+results confirm that leveraging multiple or LLM-based evidence
+sources substantially improves discriminative power under the ex-
+trapolation scenario.
+3.4
+Learning about the Substitutability between Elements
+The previous experiments demonstrate that integrating multi-
+source knowledge enables robust extrapolation in predicting HEA
+formation, even with novel elements. In this section, we perform
+further analysis of the substitutability between elements collected
+from both MD and LLM sources to provide a detailed explanation
+of the high performance observed. Figure 5 presents a hierar-
+chically clustered structure of constituent elements, constructed
+based on substitutability information. This structure is generated
+by applying hierarchical agglomerative clustering (HAC) with the
+complete linkage criterion. Elements within the same cluster ex-
+hibit similar substitutability patterns.
+The structure derived from domain knowledge obtained
+through LLMs reveals a strong consensus across domains re-
+garding the coinage metals—copper (Cu), silver (Ag), and gold
+(Au)—which consistently exhibit similar substitutability behavior.
+Other transition metals also form subclusters, though the exact
+clustering can vary across different domain perspectives. How-
+ever, a key and recurring pattern is the clear distinction between
+early transition metals (blue-labeled) and late transition metals
+(orange-labeled). Furthermore, aluminum (Al), silicon (Si), and
+arsenic (As) cluster together based on substitutability informa-
+tion, indicating shared behavior. Transition metals from groups
+4 and 5, including tantalum (Ta), niobium (Nb), hafnium (Hf),
+titanium (Ti), and zirconium (Zr), tend to form another distinct
+cluster, suggesting stronger substitutability relationships within
+this group.
+Figure 5 presents the hierarchically clustered structure of con-
+stituent elements, constructed from substitutability information
+obtained through LLMs across four domains: Corrosion, Mechan-
+ical Properties, Materials Science, and Metallurgy. Notably, the
+structure derived from Solid-State Physics is similar to that of
+Metallurgy. Detailed results from Solid-State Physics are provided
+in Supplementary Figure 3.
+We observe similar patterns from the substitutability data col-
+lected in the datasets D0.9Tm and D1350K. The coinage metals
+again form a cohesive group, but they display a negative synthe-
+sized effect on phase stability: most alloys containing Cu, Ag,
+or Au do not form HEAs under both temperature conditions, as
+shown in Supplementary Figure 1. Additionally, the group of 14
+transition metals, denoted as E , demonstrates consistent substi-
+tutability behavior. Further investigation into the synthesized ef-
+fects of this group will be discussed more details in the following
+section (Section 3.5).
+Despite general consistency with domain knowledge, certain
+8 |
+1–13
+Journal Name, [year], [vol.],
+
+
+===== PAGE 9/26 =====
+Corrosion
+Mechanical
+Materials
+Metallurgist
+𝒟!.#$!
+𝒟%&'!(
+𝒟)*+
+𝒟$"
+ℰ
+Frequently observed in
+Non-HEAs
+Frequently observed in 
+Non-HEAs
+Frequently observed in 
+Magnetic alloys
+Frequently observed in 
+Nonzero-Tc alloys
+𝒟)*+
+Fig. 5 Circular hierarchical clustering (HAC) of elements based on substitutability between elements.The circular dendrogram displays the hierarchical
+clustering of all constituent elements, constructed using hierarchical agglomerative clustering (HAC) with the "complete" linkage criterion.
+The
+substitutability information is derived from both alloy datasets and LLM-based knowledge. Blue labels represent early transition metals, orange labels
+indicate late transition metals, and red labels denote coinage metals, including copper (Cu), silver (Ag), and gold (Au).
+elements display divergent substitutability behavior. Aluminum
+(Al) and silicon (Si) exhibit patterns similar to those of transition
+metals from groups 4 and 5, as well as palladium (Pd), under
+both temperature conditions. In contrast, arsenic (As) behaves
+distinctly, separating from both metalloid and transition metal
+clusters. This deviation impacts predictive performance during
+extrapolation experiments where alloys containing one of these
+elements are excluded from the training set, as illustrated in Sup-
+plementary Figure 2.
+Substitutability data from the magnetization and Curie tem-
+perature datasets, DMag and DTC, reveal two dominant clusters
+based on early and late transition metals, consistent with other
+sources. However, manganese (Mn), iron (Fe), and cobalt (Co)
+form a separate subcluster, showing positive effects on magnetic
+properties such as magnetization and Curie temperature (Sup-
+plementary Figure 1). This subcluster diverges from LLM-based
+substitutability data, impacting the performance of our hybrid
+framework when exploring these metals. Supplementary Figure
+2 shows that predictive performance for Mn, Fe, and Co is signif-
+icantly lower than for other elements in the magnetization and
+Curie temperature datasets.
+In summary, the analysis reveals distinct groups of elements
+exhibiting consistent behavior across stability and key physical
+properties, such as magnetization and Curie temperature. These
+findings emphasize that while integrating domain knowledge en-
+hances exploration scenarios within the hybrid framework, align-
+ment with underlying physical mechanisms is crucial to fully sup-
+port robust predictions.
+3.5
+Towards Insights into the HEA Formation Mechanism
+Alloy design decisions carry significant costs and risks, requiring
+decision support systems to provide both high predictive accuracy
+and interpretable insights. To address this, we propose a t-SNE
+(t-distributed Stochastic Neighbor Embedding) visualization that
+organizes alloys by shared compositions and phase behavior. The
+visualization employs a hybrid distance matrix that integrates (1)
+dissimilarity scores from empirical and knowledge-based frame-
+works and (2) Jaccard distances, which capture compositional
+overlap. This approach reveals chemical relationships and mech-
+anisms underlying phase stability, aiding hypothesis generation
+and validation. Detailed information on the hybrid distance is
+provided in Supplementary Section V. This section also explores
+the role of the E set of 14 transition metals, which exhibit strong
+substitutability and are critical to HEA stability. We analyze the
+synthesized effect of E —specifically, how its elements contribute
+to or interact with other components to influence phase stabil-
+ity—through visual analysis.
+Figures 6 a and b illustrate the maps of quaternary alloys from
+the dataset D0.9Tm, visualizing extrapolation simulations for Os-
+based alloys, which were not included in the training data. Fig-
+ure 6 a depicts the map constructed using similarity information
+from D0.9Tm without Os-based alloys, while fig. 6 b incorporates
+updated similarity information after integrating the labels of Os-
+Journal Name, [year], [vol.],1–13 | 9
+
+
+===== PAGE 10/26 =====
+Unknown
+Estimated phase
+HEAs
+Non-HEAs
+Os-based alloys
+(HEAs)
+Os-based alloys
+(Non-HEAs)
+Os-based alloys
+(Candidates)
+b
+Embedding space 2
+Embedding space 1
+E
+Embedding space 2
+Embedding space 1
+a
+A
+B
+C
+D
+F
+G
+H
+Os-based alloys restricted to ℰ
+(HEAs)
+Os-based alloys restricted to ℰ
+(Non-HEAs)
+Os-based alloys restricted to ℰ
+(Candidates)
+Fig. 6 Alloy maps from the dataset D0.9Tm visualizing extrapolation simulations for Os-based alloys.Triangular markers indicate Os-based alloys with
+elements restricted to E , while circular markers represent Os-containing alloys with elements potentially outside E . (a) Map constructed using similarity
+information excluding Os-based alloys. Marker colors indicate predicted phase behavior: blue for higher belief in HEAs formation, red for Non-HEAs
+formation, and white for regions of high uncertainty.(b) Updated map after integrating Os-based alloys into the dataset. Blue points denote Os-based
+alloys predicted to form HEAs, while red points indicate Non-HEAs formation. The visualization highlights structural changes and reorganization in
+alloy groups following the inclusion of Os-based alloys.
+based alloys into the dataset.
+Four distinct regions with blue backgrounds are evident in fig.
+6 a„ indicating areas dominated by observed high-entropy alloys
+(HEAs). These HEA-forming alloys converge into four groups, la-
+beled A, B, C, and D. Figure 7 a provides a detailed summary of
+the constituent elements for each group. Group A stands out with
+711 HEAs, all formed from a set of 13 critical transition metals,
+which is a subset of E . The full set E , including Os, is identi-
+fied in Section 3.4. This subset accounts for 99% of all possible
+quaternary combinations derived from these elements. The near-
+complete coverage of combinatorial possibilities underscores the
+pivotal role these 13 transition metals play in promoting HEA for-
+mation. Their consistent presence across successful alloy compo-
+sitions positions them as a core foundation for phase stability and
+robust alloy design.
+In contrast,groups B and C are characterized by alloys with nio-
+bium (Nb), tantalum (Ta), titanium (Ti), and silicon (Si), com-
+bined with the elements from the subset of E . Group D, by con-
+trast, comprises 250 palladium (Pd)-based alloys, where Pd is al-
+loyed with the 13 elements in the subset. The group D represent
+87% of the 286 possible quaternary alloy configurations, under-
+scoring Pd’s versatility in this compositional space.
+Notably, a
+significantly reduced cobalt (Co) content within group D suggests
+diminished synergistic interactions between Co and Pd when in-
+tegrated with other elements in the subset of E .
+In Figure 6 a, circular and triangular markers highlight osmium
+(Os)-containing alloys absent from the training data. Marker col-
+ors reflect uncertainty levels derived from domain knowledge dis-
+tilled via the GPT-4o model. Domain knowledge indicates that
+Os shares strong atomic and chemical similarities with remaining
+metals in E (Supplementary Figure 3), rationalizing the high con-
+fidence (blue triangular markers above group A) in HEA forma-
+tion for Os-based alloys restricted to elements in E . This hypoth-
+esis is further corroborated by an 88% prediction accuracy for
+Os-based alloys (Supplementary Table 1), demonstrating strong
+alignment between Os and the remaining element in E .
+Figure 6 b presents the updated alloy map after integrating Os-
+based alloys. At first glance, four groups of HEAs are evident,
+labeled as groups E, F, G, and H. A summary of these groups
+is provided in Fig. 7 a. Group E contains a similar proportion
+of elements to group A, with the addition of Os, Si, and part of
+Pd. Further analysis reveals that Group E forms through interac-
+tions between Os-based alloys restricted to E and HEAs in Group
+A, as shown in Supplementary Figure 4. Additionally, group E
+also incorporates HEAs originating from groups C and D, includ-
+ing alloys from the Si-based and Pd-based alloys, respectively. In
+10 |
+1–13
+Journal Name, [year], [vol.],
+
+
+===== PAGE 11/26 =====
+Cluster A: 711 HEAs
+Cluster B: 686 HEAs
+Cluster C: 781 HEAs
+Cluster D: 250 HEAs
+Cluster E: 1,363 HEAs
+Cluster F: 976 HEAs
+Cluster G: 247 HEAs
+ℰ
+100
+200
+300
+400
+100
+200
+300
+400
+100
+200
+300
+400
+100
+200
+300
+400
+100
+200
+300
+400
+100
+200
+300
+400
+100
+200
+300
+400
+Cluster H: 247 HEAs
+100
+200
+300
+400
+b
+a
+c
+No. constituent elements from ℰ
+No. of alloys
+HEAs
+Non-HEAs
+99%
+43%
+15%
+12%
+19%
+𝒟!.#$!
+No. constituent elements from ℰ
+No. of alloys
+HEAs
+Non-HEAs
+61%
+9%
+3%
+5%
+11%
+𝒟%&'!(
+Fig.
+7
+Summary of HEA groups and analysis on impact of constituent elements from element set E . (a) The radar charts depict the distribution
+of constituent elements in high-entropy alloys (HEAs) across groups formed by quaternary alloys. Groups A, B, C, and D represent HEAs without
+osmium (Os), while groups E, F, G, and H include compositions formed after integrating Os-based alloys. (b-c) The bar plots illustrate the number of
+HEAs and Non-HEAs, showing how stability varies with the number of constituent elements from E on the two datasets D0.9Tm (b) and D1350K (c).
+The percentage values indicate the rates of HEAs under each configuration.
+contrast, group F is derived from group B, now adding Os-based
+alloys, while group G and H are formed from the remaining HEAs
+in groups C and D, respectively. The emergence of group E high-
+lights the strong similarity between Os and remaining elements
+in E . Of the 1,001 quaternary alloys in the E , 997 form HEAs,
+achieving a 99% stability rate.
+Additional analyses are performed to investigate further the im-
+pact of the set E on the HEA formation mechanism. Figures 7b
+and 7c illustrate the number of HEAs and Non-HEAs as the num-
+ber of constituent elements from E decreases. Nearly 98% of all
+possible HEAs in the dataset contain at least one element from the
+set E of 14 transition metals, emphasizing the foundational role
+of these elements in stabilizing HEAs. When alloys are formed
+exclusively from elements in this set, 99% form HEAs; however,
+the stability rate declines as fewer elements from E are included
+(Fig. 7b). Supplementary Figure 5 provides further details, indi-
+cating that the stability rate of alloys formed by combining ele-
+ments from E with one of remaining elements ranges from 0% to
+84%.
+This strong stabilizing effect of the element set E persists even
+at elevated temperatures, as shown by the dataset at 1350 (K)
+in Fig. 7c. In this dataset, nearly 97% of all possible HEAs still
+contain at least one element from the set, but the stability rate
+drops to 61% when only the elements from E are used to form
+alloys.
+In summary, the results emphasize that the identified set of 14
+transition metals forms a critical foundation for phase stability
+in HEAs.
+The visualization demonstrates how both novel and
+known elements integrate into HEA, linking compositional effects
+to phase stability. This approach enhances interpretability and
+supports alloy design by providing actionable, knowledge-driven
+insights into phase formation tendencies.
+Journal Name, [year], [vol.],
+1–13 | 11
+
+
+===== PAGE 12/26 =====
+Conclusions
+This study introduces a hybrid framework that integrates multi-
+source knowledge from large language models (LLMs) and mate-
+rial datasets (MD) to support decision-making in high-entropy al-
+loy (HEA) discovery. The framework centers around the principle
+of elemental substitutability, providing an interpretable approach
+to exploring compositional spaces. By aggregating evidence from
+both empirical data and domain knowledge, the framework effec-
+tively addresses challenges related to data scarcity, uncertainty,
+and exploration.
+Our
+results
+demonstrate
+that
+incorporating
+multi-source
+knowledge achieves strong performance across various interpola-
+tion scenarios. However, the framework’s strength is particularly
+evident under extrapolation conditions, where integrating diverse
+evidence sources significantly enhances predictive performance.
+Models utilizing LLM-derived knowledge excel in data-sparse sit-
+uations, leveraging domain expertise to bridge information gaps.
+As training data grows, MD-based models eventually outperform
+LLM-based models due to their closer alignment with property-
+specific mechanisms. This observation emphasizes the need for
+dynamic strategies that balance contributions from different evi-
+dence sources based on dataset characteristics.
+To further elucidate HEA formation mechanisms, we developed
+a visualization of compositional landscapes informed by substi-
+tutability data. This visualization reveals distinct clusters of al-
+loys, illustrating how elemental combinations influence phase sta-
+bility. Our findings highlight the pivotal role of a core set of 14
+transition metals, denoted as E , which consistently exhibit strong
+substitutability relationships. These elements form a robust foun-
+dation for stabilizing single-phase HEAs, with their stabilizing ef-
+fect persisting across various temperature ranges. This insight un-
+derscores their critical importance in alloy design and optimiza-
+tion.
+Despite these promising advances, challenges remain in opti-
+mizing the integration of multi-source evidence. In some cases,
+multi-source models underperform at intermediate training sizes,
+suggesting that evidence integration requires careful calibration.
+Future work should focus on adaptive frameworks that dynami-
+cally adjust evidence weighting based on real-time performance
+validation. Additionally, expanding the framework to include di-
+verse material properties—such as mechanical strength or ther-
+mal stability—will further enhance its applicability.
+Overall, this study demonstrates the potential of combining
+data-driven approaches with expert-derived knowledge to im-
+prove both prediction accuracy and interpretability in HEA dis-
+covery. By systematically managing uncertainties and encourag-
+ing exploration in data-scarce regions, the proposed framework
+advances the frontier of materials science, accelerating the dis-
+covery of innovative alloy compositions.
+Author contributions
+M.-Q.H.:
+Conceived
+and
+designed
+the
+experiments,
+Per-
+formed the experiments, Analyzed the data, Contributed mate-
+rials/analysis tools, Wrote the paper.
+D.-K.L.: Conceived and
+designed the experiments, Performed the experiments, Analyzed
+the data, Wrote the paper. D.-A.D.: Conceived and designed the
+experiments, Analyzed the data. T.-S.V.: Performed the experi-
+ments, Analyzed the data. D.-N.N.: Conceived and designed the
+experiments, Analyzed the data. V.-C.N.: Performed the exper-
+iments, Contributed materials/analysis tools.
+H.K.: Conceived
+and designed the experiments, Analyzed the data, Wrote the pa-
+per. V.-N.H.: Conceived and designed the experiments, Writing
+– Review & Editing. H.-C.D.: Conceived and designed the ex-
+periments, Performed the experiments, Analyzed the data, Con-
+tributed materials/analysis tools, Wrote the paper.
+Conflicts of interest
+The authors declare no competing interests.
+Data availability
+Data available on request from the authors
+Acknowledgements
+This work is supported by the JSPS KAKENHI Grants 23KJ1035.
+References
+1 J.-W. Yeh, S.-K. Chen, S.-J. Lin, J.-Y. Gan, T.-S. Chin, T.-T.
+Shun, C.-H. Tsau and S.-Y. Chang, Advanced Engineering Ma-
+terials, 2004, 6, 299–303.
+2 B. Cantor, I. Chang, P. Knight and A. Vincent, Materials Science
+and Engineering: A, 2004, 375-377, 213 – 218.
+3 O. N. Senkov, J. D. Miller, D. B. Miracle and C. Woodward,
+Nat. Commun., 2015, 6, 6529.
+4 J. M. Rickman, H. M. Chan, M. P. Harmer, J. A. Smeltzer, C. J.
+Marvel, A. Roy and G. Balasubramanian, Nature Communica-
+tions, 2019, 10, 2618.
+5 M.-H. Tsai and J.-W. Yeh, Materials Research Letters, 2014, 2,
+107–123.
+6 G. Deshmukh,
+N. J. Wichrowski,
+N. Evangelou,
+P. G.
+Ghanekar, S. Deshpande, I. G. Kevrekidis and J. Greeley, npj
+Computational Materials, 2024, 10, 116.
+7 M. Ghorbani, M. Boley, P. N. H. Nakashima and N. Birbilis,
+Scientific Reports, 2024, 14, 8299.
+8 M.-H. Tsai, Entropy, 2016, 18, 252.
+9 M.-H. Tsai, R.-C. Tsai, T. Chang and W.-F. Huang, Metals,
+2019, 9, 247.
+10 W. Huang, P. Martin and H. L. Zhuang, Acta Mater., 2019,
+169, 225–236.
+11 Z. Rao, P.-Y. Tung, R. Xie, Y. Wei, H. Zhang, A. Ferrari,
+T. Klaver, F. Körmann, P. T. Sukumar, A. K. da Silva, Y. Chen,
+Z. Li, D. Ponge, J. Neugebauer, O. Gutfleisch, S. Bauer and
+D. Raabe, Science, 2022, 378, 78–85.
+12 J. Roberts, B. Rijal, S. Divilov, J.-P. Maria, W. G. Fahrenholtz,
+D. E. Wolfe, D. W. Brenner, S. Curtarolo and E. Zurek, npj
+Computational Materials, 2024, 10, 142.
+13 D. Alman, Entropy, 2013, 15, 4504–4519.
+14 S. Curtarolo, W. Setyawan, G. L. Hart, M. Jahnatek, R. V.
+Chepulskii, R. H. Taylor, S. Wang, J. Xue, K. Yang, O. Levy,
+M. J. Mehl, H. T. Stokes, D. O. Demchenko and D. Morgan,
+Computational Materials Science, 2012, 58, 218–226.
+12 |
+1–13
+Journal Name, [year], [vol.],
+
+
+===== PAGE 13/26 =====
+15 F. Zhang, C. Zhang, S. Chen, J. Zhu, W. Cao and U. Kattner,
+Calphad, 2014, 45, 1 – 10.
+16 C. Toher and S. Curtarolo, Journal of Phase Equilibria and Dif-
+fusion, 2024, 45, 219–227.
+17 G. L. W. Hart, T. Mueller, C. Toher and S. Curtarolo, Nature
+Reviews Materials, 2021, 6, 730–755.
+18 D.-N. Nguyen, H. Kino, T. Miyake and H.-C. Dam, MRS Bul-
+letin, 2023, 48, 31–44.
+19 M.-Q. Ha, D.-N. Nguyen, V.-C. Nguyen, T. Nagata, T. Chikyow,
+H. Kino, T. Miyake, T. Denœux, V.-N. Huynh and H.-C. Dam,
+Nature Computational Science, 2021, 1, 470–478.
+20 E. Hüllermeier and W. Waegeman, Machine Learning, 2021,
+110, 457–506.
+21 E. Hüllermeier and K. Brinker, Fuzzy Sets and Systems, 2008,
+159, 2337–2352.
+22 E. P. George, D. Raabe and R. O. Ritchie, Nat. Rev. Mater.,
+2019, 4, 515–534.
+23 T. Konno, H. Kurokawa, F. Nabeshima, Y. Sakishita, R. Ogawa,
+I. Hosako and A. Maeda, Phys. Rev. B, 2021, 103, 014509.
+24 A. P. Dempster, Journal of the Royal Statistical Society: Series
+B (Methodological), 1968, 30, 205–232.
+25 G. Shafer, A Mathematical Theory of Evidence, Princeton Uni-
+versity Press, 1976.
+26 T. Denœux, D. Dubois and H. Prade, A Guided Tour of Artificial
+Intelligence Research, Springer Verlag, 2020, vol. 1, ch. 4, pp.
+119–150.
+27 M.-Q. Ha, D.-N. Nguyen, V.-C. Nguyen, H. Kino, Y. Ando,
+T. Miyake, T. Denœux, V.-N. Huynh and H.-C. Dam, Journal
+of Applied Physics, 2023, 133, 053904.
+28 N. Nu Thanh Ton, M.-Q. Ha, T. Ikenaga, A. Thakur, H.-C. Dam
+and T. Taniike, 2D Materials, 2020, 8, 015019.
+29 E. O. Pyzer-Knapp, J. W. Pitera, P. W. J. Staar, S. Takeda,
+T. Laino, D. P. Sanders, J. Sexton, J. R. Smith and A. Curi-
+oni, npj Computational Materials, 2022, 8, 84.
+30 D. H. Cook, P. Kumar, M. I. Payne, C. H. Belcher, P. Borges,
+W. Wang, F. Walsh, Z. Li, A. Devaraj, M. Zhang, M. Asta, A. M.
+Minor, E. J. Lavernia, D. Apelian and R. O. Ritchie, Science,
+2024, 384, 178–184.
+31 S. Liu, T. Wen, A. S. Pattamatta and D. J. Srolovitz, Materials
+Today, 2024, 80, 240–249.
+32 A. Tversky, Psychological Review, 1977, 84, 327–352.
+33 P. Smets, International Journal of Approximate Reasoning,
+1993, 9, 1–35.
+34 W. Chen, A. Hilhorst, G. Bokas, S. Gorsse, P. J. Jacques and
+G. Hautier, Nature Communications, 2023, 14, 2856.
+35 A. Takeuchi and A. Inoue, MATERIALS TRANSACTIONS, 2005,
+46, 2817–2829.
+36 A. Takeuchi and A. Inoue, Intermetallics, 2010, 18, 1779–
+1789.
+37 T. Fukushima, H. Akai, T. Chikyow and H. Kino, Phys. Rev.
+Materials, 2022, 6, 023802.
+38 M. P. LaValley, Circulation, 2008, 117, 2395–2399.
+Journal Name, [year], [vol.],
+1–13 | 13
+
+
+===== PAGE 14/26 =====
+Supplementary Information
+AIP/123-QED
+Supplementary Information
+Minh-Quyet Ha,1 Dinh-Khiet Le,1 Duc-Anh Dao,1 Tien-Sinh Vu,1 Duong-Nguyen
+Nguyen,1 Viet-Cuong Nguyen,2 Hiori Kino,3 Thierry Denœux,4 Van-Nam Huynh,1 and
+Hieu-Chi Dam1
+1)Japan Advanced Institute of Science and Technology, 1-1 Asahidai, Nomi,
+Ishikawa 923-1292, Japan
+2)HPC SYSTEMS Inc., Minato, Tokyo 108-0022, Japan
+3)MaDIS, National Institute for Materials Science, 1-2-1 Sengen, Tsukuba,
+Ibaraki 305-0044, Japan
+4)Université de technologie de Compiègne, CNRS, UMR 7253 Heudiasyc,
+Compiègne, France
+(*Electronic mail: dam@jaist.ac.jp)
+(Dated: 21 February 2025)
+1
+arXiv:2502.14631v1  [cs.LG]  20 Feb 2025
+
+
+===== PAGE 15/26 =====
+Supplementary Information
+I.
+ILLUSTRATIVE EXAMPLES
+The following examples provide explanations of how the evidence theory work to learn the
+similarity and infer the HEA formation for new element combinations, identifying equiatomic
+alloys.
+Example 1: Suppose we have collected four pairs of alloys from experiments. Three of
+those pairs are alloys that both form HEA phase: pair1 = ({A1, B1, C1, D}, {A1, B1, C1, E});
+pair2 = ({A2, B2, C2, D}, {A2, B2, C2, E}); and pair3 = ({A3, B3, C3, D}, {A3, B3, C3, E}).
+The fourth pair pair4 = ({A4, B4, C4, D}, {A4, B4, C4, E}) is different from the other three,
+in which {A4, B4, C4, D} forms HEA phase while {A4, B4, C4, E} does not form HEA phase.
+We consider each pair as a source of evidence support that {D} is similar to {E} in term of
+substitutability to form the HEA phase. Each evidence is modeled using mass function as
+follows:
+m{C},{D}
+pair1
+({similar}) = 0.1,
+m{C},{D}
+pair1
+({dissimilar}) = 0,
+m{C},{D}
+pair1
+({similar, dissimilar}) = 0.9
+m{C},{D}
+pair2
+({similar}) = 0.1,
+m{C},{D}
+pair2
+({dissimilar}) = 0,
+m{C},{D}
+pair2
+({similar, dissimilar}) = 0.9
+m{C},{D}
+pair3
+({similar}) = 0.1,
+m{C},{D}
+pair3
+({dissimilar}) = 0,
+m{C},{D}
+pair3
+({similar, dissimilar}) = 0.9
+m{C},{D}
+pair4
+({similar}) = 0,
+m{C},{D}
+pair4
+({dissimilar}) = 0.1,
+m{C},{D}
+pair4
+({similar, dissimilar}) = 0.9
+The three pieces of evidence are combined using the Dempster’ rule of combination to
+accumulate the believe that {D} is similar to {E}:
+2
+
+
+===== PAGE 16/26 =====
+Supplementary Information
+m{C},{D}({similar}) = 0.25,
+m{C},{D}({dissimilar}) = 0.075,
+m{C},{D}({similar, dissimilar}) = 0.675
+Next, if we observed (included in the data) that the HEA phase exists for alloy {G, H, I, D},
+the ERS (which focuses on finding some chance for discovering new combination of elements
+that the HEA phase exist and ignores the belief regarding ¬HEA) will consider that there
+is some believe that the HEA phase also exists for {G, H, I, E} (by substituting {D} with
+{E}). The evidence is modeled using mass function as follows:
+m{G,H,I,E}
+{G,H,I,D},{D}←{E}({¬HEA}) = 0,
+m{G,H,I,E}
+{G,H,I,D},{D}←{E}({HEA}) = mC,D({similar}) = 0.25,
+m{G,H,I,E}
+{G,H,I,D},{D}←{E}({HEA, ¬HEA}) = 1 −mC,D({similar}) = 0.75
+Example 2: In a same manner but for an extrapolative recommendation: if the HEA
+phases exist for all the alloys in the three following pairs: pair1 = ({A1, B1, C}, {A1, B1, D, E}),
+pair2 = ({A2, B2, C}, {A2, B2, D, E}), pair3 = ({A3, B3, C}, {A3, B3, D, E}).
+In the
+fourth pair pair4 = ({A4, B4, C}, {A4, B4, D, E}), {A4, B4, C} forms HEA phase while
+{A4, B4, D, E} does not form HEA phase. The algorithm will accumulate the believe that
+{C} is similar to {D, E} as follows:
+m{C},{D,E}({similar}) = 0.25,
+m{C},{D,E}({dissimilar}) = 0.075,
+m{C},{D,E}({similar, dissimilar}) = 0.675
+Consequently, if we observed (included in the data) that the HEA phase exists for
+{G, H, I, C}, the algorithm (which focuses on finding some chance for discovering new com-
+bination of elements that the HEA phase exist and ignores the belief regarding ¬HEA) will
+consider that there is some believe that the HEA phase also exists for {G, H, I, D, E} (by
+substituting {C} with {D, E}).
+m{G,H,I,D,E}
+{G,H,I,C},{C}←{D,E}({¬HEA}) = 0,
+m{G,H,I,D,E}
+{G,H,I,C},{C}←{D,E}({HEA}) = mC,D({similar}) = 0.25,
+m{G,H,I,D,E}
+{G,H,I,C},{C}←{D,E}({HEA, ¬HEA}) = 1 −mC,D({similar}) = 0.75
+3
+
+
+===== PAGE 17/26 =====
+Supplementary Information
+II.
+COMBINING PIECES OF EVIDENCE USING DEMPSTER’S RULE
+OF COMBINATION
+We assume that we can collect q pieces of evidence from D to compare a specific pair
+of element combinations, Ct and Cv. If no evidence is found, the mass function mCt,Cv
+none is
+initialized, which assigns a probability mass of 1 to subset {similar, dissimilar}. mCt,Cv
+none
+models the condition under which no information about the similarity (or dissimilarity)
+between Ct and Cv is available. Any two pieces of evidence a and b modeled by the cor-
+responding mass functions mCt,Cv
+a
+and mCt,Cv
+b
+can be combined using the Dempster rule1
+to assign the joint mass mCt,Cv
+a,b
+to each subset ω of Ωsim (i.e. {similar}, {dissimilar}, or
+{similar, dissimilar}) as follows:
+mCt,Cv
+a,b
+(ω) =
+
+mCt,Cv
+a
+⊕mCt,Cv
+b
+
+(ω)
+=
+P
+∀ωk∩ωh=ω
+mCt,Cv
+a
+(ωk) × mCt,Cv
+b
+(ωh)
+1 −
+P
+∀ωk∩ωh=∅
+mCt,Cv
+a
+(ωk) × mCt,Cv
+b
+(ωh)
+,
+(1)
+where ω, ωk and ωh are subsets of Ωsim. Note that the Dempster rule is commutative and
+yields the same result by changing the order of mCt,Cv
+a
+and mCt,Cv
+b
+. All the q obtained mass
+functions corresponding to the q collected pieces of evidence from available sources are then
+combined using the Dempster rule to assign the final mass mCt,Cv as follows:
+mCt,Cv
+D
+(ω) =
+
+mCt,Cv
+1
+⊕mCt,Cv
+2
+⊕· · · ⊕mCt,Cv
+q
+
+(ω).
+(2)
+III.
+MATERIALS DESCRIPTORS
+Descriptors, which are the representation of alloys, play a crucial role in building a rec-
+ommender system to explore potential new HEAs. In this research, the raw data of alloys is
+represented in the form of elements combination. Several descriptors have been studied in
+materials informatics to represent the compounds2. To employ the data-driven approaches
+for this work, we applied compositional descriptor3.
+Compositional descriptor represents an alloy by a set of 135 features composed of means,
+standard deviations, and covariance of established atomic representations that form the alloy.
+The descriptor can be applied not only to crystalline systems but also to molecular system.
+We adopted 15 atomic representations: (1) atomic number, (2) atomic mass,(3) period and
+4
+
+
+===== PAGE 18/26 =====
+Supplementary Information
+(4) group in the periodic table, (5) first ionization energy, (6) second ionization energy,
+(7) Pauling electronegativity, (8) Allen electronegativity, (9) van der Waals radius, (10)
+covalentradius, (11) atomic radius, (12) melting point, (13) boiling point, (14) density, and
+(15) specific heat. However, the compositional descriptor hardly distinguishes compounds
+which have different numbers of the atom because it is to regard the atomic representations
+of a compound as distributions of data. Therefore, the compositional descriptor cannot be
+applied in the case of having extrapolation in the number of components.
+IV.
+TUNING HYPER-PARAMETER OF THE PREDICTIVE MODELS
+Because the datasets used in this study are derived from calculation-based prediction
+methods, we introduce a degree of uncertainty α into the mass function that models sub-
+stitutability evidence from material datasets. For each dataset, a grid search is performed
+to determine the optimal α, which best reproduces the alloy labels by achieving the high-
+est cross-validation score. The cross-validation scheme employs a 10-fold cross-validation
+repeated three times. The search space for α ranges from 0.01 to 0.5, with increments of
+0.01.
+In contrast, the degree of uncertainty β in the mass function representing substitutability
+evidence from domain knowledge is assigned a fixed value of 1/Ndomains, where Ndomains
+denotes the number of knowledge domains applied in the study.
+This ensures balanced
+weighting of evidence across multiple sources.
+Additionally, the grid search parameter tuning is also applied to other traditional models.
+The parameter grid for logistic regression is as follows:
+• Penalty: l1, l2
+• Solver:
+– l1 penalty: [liblinear, saga]
+– l2 penalty:
+∗dual=True: [liblinear]
+∗dual=False: [newton-cg, lbfgs, sag, saga, liblinear]
+• Regularization Parameter C: [0.01, 0.1, 1, 10, 100]
+5
+
+
+===== PAGE 19/26 =====
+Supplementary Information
+V.
+HYBRID DISTANCE MEASUREMENT FOR ALLOYS
+To identify the subgroup to which unobserved alloys belong, we propose an approach
+that constructs an embedding space for both observed and unobserved alloys based on a
+combined distance matrix M. This matrix is computed as the element-wise product of the
+distance matrix obtained from our proposed substitutability-based similarity measurement
+and the distance matrix derived using the Jaccard index for the binary descriptors of the
+alloys.
+For any pair of alloys Ai and Aj, the combined distance is defined as follows:
+M[i, j] =
+
+mCt,Cv({dissimilar}) + mCt,Cv({similar, dissimilar})
+2
+
+× (1 −J(Ai, Aj)).
+(3)
+Here, mCt,Cv represents the substitutability between the two element combinations, Ct =
+Ai \ (Ai ∩Aj)
+and
+Cv = Aj \ (Ai ∩Aj), obtained through our method, while J(Ai, Aj)
+denotes the Jaccard similarity coefficient between the element sets of the two alloys.
+If one of the alloys in the pair is unobserved in the dataset, our method assigns no
+similarity information between the alloys, resulting in mCt,Cv({similar, dissimilar}) = 1 and
+mCt,Cv({dissimilar}) = 0. In this case, the combined distance simplifies to:
+M[i, j] = 1 −J(Ai, Aj)
+2
+(4)
+This approach allows for the effective grouping of unobserved alloys by leveraging both
+compositional similarity and substitutability information.
+6
+
+
+===== PAGE 20/26 =====
+Supplementary Information
+Supplementary Table 1. Classification report of our proposed framework for extrapolation experi-
+ment of Os-based alloys on the dataset D0.9Tm.
+precision
+recall
+f1-score
+support
+Single-phase
+0.90
+0.78
+0.84
+882 alloys
+Multi-phase
+0.88
+0.95
+0.91
+1, 418 alloys
+Accuracy
+0.88
+2, 300 alloys
+Macro average
+0.89
+0.87
+0.87
+2, 300 alloys
+Micro average
+0.89
+0.88
+0.88
+2, 300 alloys
+7
+
+
+===== PAGE 21/26 =====
+Supplementary Information
+a
+b
+d
+c
+Magnetic
+Ferrimagnetic
+Non-zero 𝑇!
+Zero 𝑇!
+HEAs
+Non-HEAs
+HEAs
+Non-HEAs
+Supplementary Figure 1. Proportions of constituent elements in the four alloys datasets DMag (a),
+DTC(b), D0.9Tm (c), and D1350K (d).
+8
+
+
+===== PAGE 22/26 =====
+Supplementary Information
+𝒟!!
+𝒟".$!"
+𝒟%&'"(
+𝒟)*+
+Area under the ROC curve
+Area under the ROC curve
+Area under the ROC curve
+Area under the ROC curve
+Supplementary Figure 2. The area under the ROC curve (AUC) for extrapolation experiments on
+constituent elements across the four alloy datasets: DMag, DTC, D0.9Tm, and D1350K.
+9
+
+
+===== PAGE 23/26 =====
+Supplementary Information
+Corrosion
+Materials
+Mechanical
+Solid-state
+Metallurgist
+Degree of belief on similarity
+0
+1
+Corrosion
+Materials
+Mechanical
+Solid-state
+Metallurgist
+Supplementary Figure 3.
+(Top) Heatmap illustrating similarity matrices derived from domain
+knowledge distilled by GPT-4o. The heatmap visualizes the pairwise similarity between elements,
+based on substitutability evidence extracted from domain-specific knowledge using GPT-4o. The
+color intensity indicates the degree of similarity, with higher values representing stronger substi-
+tutability relationships.
+(Bottom) Circular hierarchical clustering (HAC) of elements based on
+substitutability between elements.The circular dendrogram displays the hierarchical clustering of
+all constituent elements, constructed using hierarchical agglomerative clustering (HAC) with the
+"complete" linkage criterion. The substitutability information is derived from LLM-based knowl-
+edge. Blue labels represent early transition metals, orange labels indicate late transition metals,
+and red labels denote coinage metals, including copper (Cu), silver (Ag), and gold (Au).
+10
+
+
+===== PAGE 24/26 =====
+Supplementary Information
+Group C
+Group D
+Group B
+Group A
+Unknown
+Estimated phase
+HEAs
+Non-HEAs
+Embedding space 2
+Embedding space 1
+E
+F
+G
+H
+Supplementary Figure 4. Updated map after integrating Os-based alloys into the dataset. The
+visualization highlights structural changes and reorganization in alloy clusters following the inclusion
+of Os-based alloys.
+11
+
+
+===== PAGE 25/26 =====
+Supplementary Information
+a
+b
+HEAs
+Non-HEAs
+HEAs rate
+1.0
+0.8
+Supplementary Figure 5. Analysis of synthesized effects between transition metals in E and other
+elements. (a) Summary of the number of single-phase and multi-phase alloys formed by combining
+transition metals in E with other elements. (b) Heatmap showing the stability rate (proportion
+of single-phase alloys) for alloys formed exclusively from modified sets of E, where one element is
+replaced by silicon (Si), palladium (Pd), tantalum (Ta), niobium (Nb), or titanium (Ti).
+12
+
+
+===== PAGE 26/26 =====
+Supplementary Information
+REFERENCES
+1A. P. Dempster, Journal of the Royal Statistical Society: Series B (Methodological), 1968,
+30, 205–232.
+2A. Seko, A. Togo and I. Tanaka, in Descriptors for Machine Learning of Materials Data,
+ed. I. Tanaka, Springer Singapore, Singapore, 2018, pp. 3–23.
+3A. Seko, H. Hayashi, K. Nakayama, A. Takahashi and I. Tanaka, Phys. Rev. B, 2017, 95,
+144110.
+13

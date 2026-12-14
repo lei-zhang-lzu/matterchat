@@ -1,0 +1,36 @@
+<view class="container">
+  <view class="header">
+    <text class="title">MatterChat 材料问答</text>
+    <text class="meta" wx:if="{{formula}}">当前: {{formula}} · {{spaceGroup}}</text>
+  </view>
+
+  <view class="fetch-row">
+    <input class="fetch-input" placeholder="化学式或 mp-id，如 Fe2O3 / mp-149" value="{{mpQuery}}" bindinput="onMpInput" />
+    <button class="fetch-btn" bindtap="onFetchMp" loading="{{loading}}" disabled="{{loading}}">加载</button>
+  </view>
+
+  <scroll-view class="suggestions" scroll-x="true" enable-flex="true">
+    <view class="suggestion-chip" bindtap="onSuggest" data-q="该材料的熔点是多少？">熔点</view>
+    <view class="suggestion-chip" bindtap="onSuggest" data-q="该材料的带隙是多少？">带隙</view>
+    <view class="suggestion-chip" bindtap="onSuggest" data-q="该材料的形成能是多少？">形成能</view>
+    <view class="suggestion-chip" bindtap="onSuggest" data-q="该材料的吉布斯自由能是多少？">自由能</view>
+  </scroll-view>
+
+  <scroll-view class="chat" scroll-y="true" scroll-into-view="msg-{{messages.length - 1}}">
+    <block wx:for="{{messages}}" wx:key="index">
+      <view id="msg-{{index}}" class="msg {{item.role}}">
+        <text>{{item.content}}</text>
+      </view>
+    </block>
+    <view wx:if="{{inferring}}" class="msg system infer-status">
+      <text>{{inferStatus || '推理中，请稍候…'}}</text>
+      <button class="stop-btn" size="mini" bindtap="onCancelInfer">停止</button>
+    </view>
+  </scroll-view>
+
+  <view class="input-row">
+    <input class="question-input" placeholder="例如：该材料的带隙是多少" value="{{input}}" bindinput="onInput" confirm-type="send" bindconfirm="onSend" />
+    <button wx:if="{{inferring}}" class="stop-btn-main" bindtap="onCancelInfer">停止</button>
+    <button wx:else class="send-btn" bindtap="onSend" loading="{{loading}}" disabled="{{loading || !sessionId}}">发送</button>
+  </view>
+</view>

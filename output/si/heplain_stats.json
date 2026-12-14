@@ -1,0 +1,429 @@
+{
+  "works_n": 58186,
+  "doi_n": 57668,
+  "year_le_2020": 24913,
+  "year_2021_2023": 15120,
+  "year_ge_2024": 18153,
+  "year_na": 0,
+  "id_openalex": 7066,
+  "id_wos": 2102,
+  "id_other": 49018,
+  "in_he8995_snapshot": 8995,
+  "snapshot_n": 8995,
+  "backup_n": 9453,
+  "in_backup": 9453,
+  "new_after_backup": 48733,
+  "source_id_top": {
+    "(empty)": 49079,
+    "S106928643": 475,
+    "S67716761": 341,
+    "S158447136": 250,
+    "S53162366": 233,
+    "S18714766": 203,
+    "S135204980": 171,
+    "S99352657": 149
+  },
+  "raw_tags": {
+    "n": 49191,
+    "mean": 15.23,
+    "empty": 37,
+    "median": 15.0
+  },
+  "clean_tags": {
+    "n": 49191,
+    "mean": 12.56,
+    "empty": 53,
+    "median": 13.0
+  },
+  "graph_nodes": 17269,
+  "graph_edges": 1146497,
+  "degree_min": 2,
+  "degree_max": 26173,
+  "degree_mode": 36,
+  "degree_mode_n": 306,
+  "max_concept": "mechanical property",
+  "max_degree_count": 3616,
+  "top_count_concept": "mechanical property",
+  "top": [
+    {
+      "concept": "mechanical property",
+      "count": 3616,
+      "degree": 26173
+    },
+    {
+      "concept": "scanning electron microscopy",
+      "count": 2454,
+      "degree": 18833
+    },
+    {
+      "concept": "Al2O3",
+      "count": 2335,
+      "degree": 16558
+    },
+    {
+      "concept": "x ray diffraction",
+      "count": 2178,
+      "degree": 18041
+    },
+    {
+      "concept": "SiC",
+      "count": 1693,
+      "degree": 11194
+    },
+    {
+      "concept": "thermal conductivity",
+      "count": 1684,
+      "degree": 11717
+    },
+    {
+      "concept": "SiO2",
+      "count": 1313,
+      "degree": 9876
+    },
+    {
+      "concept": "CO2",
+      "count": 1277,
+      "degree": 8418
+    },
+    {
+      "concept": "compressive strength",
+      "count": 1190,
+      "degree": 8412
+    },
+    {
+      "concept": "high entropy alloy",
+      "count": 1108,
+      "degree": 8154
+    },
+    {
+      "concept": "thermal stability",
+      "count": 1093,
+      "degree": 8345
+    },
+    {
+      "concept": "high entropy oxide",
+      "count": 1091,
+      "degree": 7514
+    },
+    {
+      "concept": "sintering temperature",
+      "count": 1070,
+      "degree": 7840
+    },
+    {
+      "concept": "TiO2",
+      "count": 1050,
+      "degree": 7768
+    },
+    {
+      "concept": "fracture toughness",
+      "count": 1030,
+      "degree": 8003
+    },
+    {
+      "concept": "ZrO2",
+      "count": 985,
+      "degree": 7323
+    },
+    {
+      "concept": "flexural strength",
+      "count": 948,
+      "degree": 7093
+    },
+    {
+      "concept": "dielectric property",
+      "count": 910,
+      "degree": 6840
+    },
+    {
+      "concept": "ceramic material",
+      "count": 864,
+      "degree": 4819
+    },
+    {
+      "concept": "dielectric constant",
+      "count": 790,
+      "degree": 6083
+    },
+    {
+      "concept": "spark plasma sintering",
+      "count": 756,
+      "degree": 5678
+    },
+    {
+      "concept": "physical property",
+      "count": 755,
+      "degree": 5335
+    },
+    {
+      "concept": "electrical conductivity",
+      "count": 754,
+      "degree": 5534
+    },
+    {
+      "concept": "scanning electron microscope",
+      "count": 751,
+      "degree": 5421
+    },
+    {
+      "concept": "mechanical strength",
+      "count": 707,
+      "degree": 4865
+    }
+  ],
+  "concentration_p10": [
+    {
+      "year": 2016,
+      "nodes": 9853,
+      "edges": 104539,
+      "share": 0.5229
+    },
+    {
+      "year": 2018,
+      "nodes": 12939,
+      "edges": 197651,
+      "share": 0.5534
+    },
+    {
+      "year": 2020,
+      "nodes": 15966,
+      "edges": 435260,
+      "share": 0.5792
+    },
+    {
+      "year": 2023,
+      "nodes": 17028,
+      "edges": 734173,
+      "share": 0.5825
+    },
+    {
+      "year": 2025,
+      "nodes": 17262,
+      "edges": 998107,
+      "share": 0.5783
+    }
+  ],
+  "concentration_p20": [
+    {
+      "year": 2016,
+      "nodes": 9853,
+      "edges": 104539,
+      "share": 0.6587
+    },
+    {
+      "year": 2018,
+      "nodes": 12939,
+      "edges": 197651,
+      "share": 0.683
+    },
+    {
+      "year": 2020,
+      "nodes": 15966,
+      "edges": 435260,
+      "share": 0.7048
+    },
+    {
+      "year": 2023,
+      "nodes": 17028,
+      "edges": 734173,
+      "share": 0.7052
+    },
+    {
+      "year": 2025,
+      "nodes": 17262,
+      "edges": 998107,
+      "share": 0.7001
+    }
+  ],
+  "containment": {
+    "hit": 198682,
+    "miss": 99423,
+    "rate": 0.666,
+    "papers_all_miss": 2565
+  },
+  "aerogel_nodes": [
+    {
+      "concept": "carbon aerogel",
+      "count": 381,
+      "degree": 2438
+    },
+    {
+      "concept": "silica aerogel",
+      "count": 380,
+      "degree": 2170
+    },
+    {
+      "concept": "graphene aerogel",
+      "count": 342,
+      "degree": 2133
+    },
+    {
+      "concept": "composite aerogel",
+      "count": 199,
+      "degree": 1410
+    },
+    {
+      "concept": "cellulose aerogel",
+      "count": 166,
+      "degree": 1058
+    },
+    {
+      "concept": "aerogel material",
+      "count": 101,
+      "degree": 597
+    },
+    {
+      "concept": "polyimide aerogel",
+      "count": 80,
+      "degree": 559
+    },
+    {
+      "concept": "porous aerogel",
+      "count": 77,
+      "degree": 522
+    }
+  ],
+  "neighbors": [
+    {
+      "query": "high entropy oxide",
+      "present": true,
+      "neighbors": [
+        {
+          "concept": "high entropy material",
+          "distance": 1.358
+        },
+        {
+          "concept": "metal element",
+          "distance": 1.403
+        },
+        {
+          "concept": "high entropy metal oxide",
+          "distance": 1.464
+        },
+        {
+          "concept": "high entropy perovskite oxide",
+          "distance": 1.465
+        },
+        {
+          "concept": "high entropy engineering",
+          "distance": 1.47
+        }
+      ]
+    },
+    {
+      "query": "high entropy ceramic",
+      "present": true,
+      "neighbors": [
+        {
+          "concept": "high entropy oxide ceramic",
+          "distance": 1.607
+        },
+        {
+          "concept": "high entropy carbide",
+          "distance": 1.862
+        },
+        {
+          "concept": "high entropy concept",
+          "distance": 1.964
+        },
+        {
+          "concept": "high entropy boride",
+          "distance": 2.018
+        },
+        {
+          "concept": "high entropy ceramic material",
+          "distance": 2.094
+        }
+      ]
+    },
+    {
+      "query": "aerogel",
+      "present": false,
+      "neighbors": []
+    },
+    {
+      "query": "ceramic aerogel",
+      "present": true,
+      "neighbors": [
+        {
+          "concept": "ceramic fiber aerogel",
+          "distance": 6.089
+        },
+        {
+          "concept": "alumina aerogel",
+          "distance": 6.67
+        },
+        {
+          "concept": "organic aerogel",
+          "distance": 6.905
+        },
+        {
+          "concept": "fibrous aerogel",
+          "distance": 7.331
+        },
+        {
+          "concept": "polymer aerogel",
+          "distance": 7.419
+        }
+      ]
+    },
+    {
+      "query": "thermal barrier coating",
+      "present": true,
+      "neighbors": [
+        {
+          "concept": "thermal barrier coating material",
+          "distance": 2.723
+        },
+        {
+          "concept": "ceramic thermal barrier coating",
+          "distance": 2.996
+        },
+        {
+          "concept": "environmental barrier coating",
+          "distance": 2.996
+        },
+        {
+          "concept": "thermal barrier material",
+          "distance": 3.494
+        },
+        {
+          "concept": "thermal barrier coating system",
+          "distance": 3.781
+        }
+      ]
+    },
+    {
+      "query": "alumina",
+      "present": false,
+      "neighbors": []
+    },
+    {
+      "query": "Al2O3",
+      "present": true,
+      "neighbors": [
+        {
+          "concept": "al2o3 ceramic",
+          "distance": 5.801
+        },
+        {
+          "concept": "Al2O3SiC",
+          "distance": 6.797
+        },
+        {
+          "concept": "al2o3 layer",
+          "distance": 6.821
+        },
+        {
+          "concept": "Y2O3",
+          "distance": 7.317
+        },
+        {
+          "concept": "al2o3 content",
+          "distance": 7.395
+        }
+      ]
+    }
+  ],
+  "emb_n": 17270
+}

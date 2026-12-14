@@ -1,0 +1,21 @@
+# MatterChat 推理配置（无 RAG）
+# 运行目录必须是 MatterChat_code/，以下均为相对路径。
+
+# 计算设备；无 GPU 时可改为 "cpu"（会很慢）
+device: "cuda:0"
+
+# 验证集 pickle（批量评测用）；CIF 演示脚本也会打开它
+data_path: "./data_sample/Material_data_postprocess1_out_correct_val.pkl"
+
+# 桥接等权重（Lightning ckpt；Zenodo 发布为 .ckpt，不是 .pkl）
+ckpt_path: "./model_weight/model_weights.ckpt"
+
+# 冻结的基座 LLM 本地目录
+llm_model_path: "./model_weight/Mistral-7B-Instruct-v0.3"
+
+# Q-Former 查询 token 数（须与训练时一致）
+num_query_token: 32
+
+# 问题 / 答案最大长度
+max_txt_len: 512
+max_output_txt_len: 1024

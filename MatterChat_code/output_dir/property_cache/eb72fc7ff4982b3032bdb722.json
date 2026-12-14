@@ -1,0 +1,23 @@
+{
+"what is the formation energy value for this material?|rag=1": {
+"en_prompt": "What is the formation energy value for this material?",
+"mapped": true,
+"answer": "The formation energy of this material is 1.47012 eV/atom.\n[RAG 参考相似材料: Lu2Fe17C3(sim=0.72)，Fe4P(sim=0.69)]",
+"model_answer": "The formation energy value for this material is 0.35879.",
+"rag_used": true,
+"rag_property": "formation_energy",
+"rag_neighbors": [
+{
+"index": 50100,
+"formula": "Lu2Fe17C3",
+"score": 0.719832181930542
+},
+{
+"index": 3205,
+"formula": "Fe4P",
+"score": 0.6910415291786194
+}
+],
+"cached_at": 1786604792.5372972
+}
+}

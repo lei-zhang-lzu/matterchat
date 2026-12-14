@@ -1,0 +1,23 @@
+{
+"what is the formation energy value for this material?|rag=1": {
+"en_prompt": "What is the formation energy value for this material?",
+"mapped": true,
+"answer": "The formation energy of this material is -0.11539 eV/atom.\n[RAG 参考相似材料: VFe(sim=0.93)，V3Fe(sim=0.92)]",
+"model_answer": "The formation energy value for this material is -0.07142.",
+"rag_used": true,
+"rag_property": "formation_energy",
+"rag_neighbors": [
+{
+"index": 38671,
+"formula": "VFe",
+"score": 0.9283114671707153
+},
+{
+"index": 124357,
+"formula": "V3Fe",
+"score": 0.9247817993164062
+}
+],
+"cached_at": 1790566956.8062682
+}
+}

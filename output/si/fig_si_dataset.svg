@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="183mm" height="92mm" viewBox="0 0 519 261" role="img" aria-labelledby="title desc">
+  <title id="title">Dataset assembly for the 8995-paper modeling table</title>
+  <desc id="desc">OpenAlex, Web of Science, and other records are merged, then restricted to the tagged 8995-paper snapshot.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.6 L7.2,4 L0,7.4 Z" fill="#1F4E79"/>
+    </marker>
+  </defs>
+  <rect width="519" height="261" fill="#FFFFFF"/>
+
+  <!-- (a) collect -->
+  <text id="n:panel-a" x="8" y="16" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" fill="#1A1A1A">(a)</text>
+
+  <g id="n:openalex">
+    <ellipse cx="58" cy="34" rx="20" ry="6.5" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M38,34 V52 A20,6.5 0 0 0 78,52 V34" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <ellipse cx="58" cy="34" rx="20" ry="6.5" fill="none" stroke="#1F4E79" stroke-width="1"/>
+    <text x="58" y="70" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">OpenAlex</text>
+  </g>
+  <line id="e:fetch-oa" x1="80" y1="46" x2="112" y2="46" stroke="#1F4E79" stroke-width="1.15" marker-end="url(#arrow)"/>
+  <text x="96" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">Fetch</text>
+  <g id="n:oa-count">
+    <rect x="116" y="30" width="92" height="32" rx="3" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+    <text x="162" y="44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">6,791 W-id works</text>
+    <text x="162" y="55" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">with an abstract</text>
+  </g>
+
+  <g id="n:wos">
+    <ellipse cx="58" cy="96" rx="20" ry="6.5" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M38,96 V114 A20,6.5 0 0 0 78,114 V96" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <ellipse cx="58" cy="96" rx="20" ry="6.5" fill="none" stroke="#1F4E79" stroke-width="1"/>
+    <text x="58" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">Web of Science</text>
+  </g>
+  <line id="e:fetch-wos" x1="80" y1="108" x2="112" y2="108" stroke="#1F4E79" stroke-width="1.15" marker-end="url(#arrow)"/>
+  <text x="96" y="102" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">Fetch</text>
+  <g id="n:wos-count">
+    <rect x="116" y="92" width="92" height="32" rx="3" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+    <text x="162" y="106" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">2,102 works</text>
+    <text x="162" y="117" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">with an abstract</text>
+  </g>
+
+  <g id="n:other">
+    <ellipse cx="58" cy="158" rx="20" ry="6.5" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M38,158 V176 A20,6.5 0 0 0 78,176 V158" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <ellipse cx="58" cy="158" rx="20" ry="6.5" fill="none" stroke="#1F4E79" stroke-width="1"/>
+    <text x="58" y="194" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">Other records</text>
+  </g>
+  <line id="e:fetch-other" x1="80" y1="170" x2="112" y2="170" stroke="#1F4E79" stroke-width="1.15" marker-end="url(#arrow)"/>
+  <text x="96" y="164" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">Fetch</text>
+  <g id="n:other-count">
+    <rect x="116" y="154" width="92" height="32" rx="3" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+    <text x="162" y="168" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">102 works</text>
+    <text x="162" y="179" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">with an abstract</text>
+  </g>
+
+  <!-- bus into the merged table -->
+  <line id="e:bus-oa" x1="208" y1="46" x2="248" y2="46" stroke="#1F4E79" stroke-width="1.15"/>
+  <line id="e:bus-wos" x1="208" y1="108" x2="248" y2="108" stroke="#1F4E79" stroke-width="1.15"/>
+  <line id="e:bus-other" x1="208" y1="170" x2="248" y2="170" stroke="#1F4E79" stroke-width="1.15"/>
+  <line id="e:bus-vert" x1="248" y1="46" x2="248" y2="170" stroke="#1F4E79" stroke-width="1.15"/>
+  <line id="e:store" x1="248" y1="108" x2="318" y2="108" stroke="#1F4E79" stroke-width="1.35" marker-end="url(#arrow)"/>
+  <text x="283" y="100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">Store</text>
+
+  <g id="n:works">
+    <ellipse cx="368" cy="96" rx="28" ry="8" fill="#1F4E79" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M340,96 V122 A28,8 0 0 0 396,122 V96" fill="#1F4E79" stroke="#1F4E79" stroke-width="1"/>
+    <ellipse cx="368" cy="96" rx="28" ry="8" fill="#2E6A9A" stroke="#1F4E79" stroke-width="1"/>
+    <text x="368" y="112" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#FFFFFF">8,995</text>
+    <text x="368" y="142" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">works.csv</text>
+  </g>
+
+  <!-- (b) and (c) -->
+  <text id="n:panel-b" x="8" y="230" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" fill="#1A1A1A">(b)</text>
+  <g id="n:works-b">
+    <ellipse cx="58" cy="222" rx="20" ry="6.5" fill="#1F4E79" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M38,222 V236 A20,6.5 0 0 0 78,236 V222" fill="#1F4E79" stroke="#1F4E79" stroke-width="1"/>
+    <ellipse cx="58" cy="222" rx="20" ry="6.5" fill="#2E6A9A" stroke="#1F4E79" stroke-width="1"/>
+    <text x="58" y="254" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">works.csv</text>
+  </g>
+  <line id="e:keep" x1="80" y1="230" x2="118" y2="230" stroke="#1F4E79" stroke-width="1.15" marker-end="url(#arrow)"/>
+  <text x="99" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">Keep</text>
+  <g id="n:filter">
+    <rect x="122" y="214" width="118" height="32" rx="3" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+    <text x="181" y="227" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">One row per id</text>
+    <text x="181" y="238" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">concept tag present</text>
+  </g>
+
+  <text id="n:panel-c" x="296" y="208" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" fill="#1A1A1A">(c)</text>
+  <line id="e:exclude" x1="240" y1="230" x2="292" y2="230" stroke="#1F4E79" stroke-width="1.15" marker-end="url(#arrow)"/>
+  <text x="266" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">Hold</text>
+  <g id="n:snapshot">
+    <rect x="296" y="214" width="128" height="32" rx="3" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+    <text x="360" y="227" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">Plain library excluded</text>
+    <text x="360" y="238" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">DOI kept on 8,898</text>
+  </g>
+  <line id="e:to-model" x1="424" y1="230" x2="452" y2="230" stroke="#1F4E79" stroke-width="1.35" marker-end="url(#arrow)"/>
+  <g id="n:model-table">
+    <ellipse cx="486" cy="222" rx="22" ry="6.5" fill="#1F4E79" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M464,222 V236 A22,6.5 0 0 0 508,236 V222" fill="#1F4E79" stroke="#1F4E79" stroke-width="1"/>
+    <ellipse cx="486" cy="222" rx="22" ry="6.5" fill="#2E6A9A" stroke="#1F4E79" stroke-width="1"/>
+    <text x="486" y="254" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">8,995 rows</text>
+  </g>
+</svg>

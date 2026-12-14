@@ -1,0 +1,23 @@
+{
+"is this material stable?|rag=1": {
+"en_prompt": "Is this material stable?",
+"mapped": true,
+"answer": "This material is not stable.\n[RAG 参考相似材料: Lu2Fe17C3(sim=0.80)，V(FeSe2)2(sim=0.78)]",
+"model_answer": "This material is not stable.",
+"rag_used": true,
+"rag_property": "stable",
+"rag_neighbors": [
+{
+"index": 50100,
+"formula": "Lu2Fe17C3",
+"score": 0.8027841448783875
+},
+{
+"index": 37656,
+"formula": "V(FeSe2)2",
+"score": 0.7764112949371338
+}
+],
+"cached_at": 1786596727.417821
+}
+}

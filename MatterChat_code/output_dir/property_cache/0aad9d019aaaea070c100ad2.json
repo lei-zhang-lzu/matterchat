@@ -1,0 +1,32 @@
+{
+"what is the melting point of this material?|rag=0": {
+"en_prompt": "What is the melting point of this material?",
+"mapped": true,
+"answer": "该材料（MgO）估算熔点 T_m ≈ 3351 K（3078 °C）。\n【参数】M–O 平均键长 d = 2.097 Å；键密度 N_b = 0.325 Å⁻³；Phillips 离子性 f_i = 0.733（6 条 M–O 键 / 18.44 Å³）。\n[半经验模型（Chu et al., Adv. Funct. Mater. 2026）；基于 M–O 键长 d、键密度 N_b 与 Phillips 离子性 f_i 求解 Eq.(8)。典型平均误差约 2.4%（立方简单氧化物）。 注意：非立方晶系，模型在 23 种立方简单氧化物上标定，结果仅供参考。]",
+"model_answer": "该材料（MgO）估算熔点 T_m ≈ 3351 K（3078 °C）。\n【参数】M–O 平均键长 d = 2.097 Å；键密度 N_b = 0.325 Å⁻³；Phillips 离子性 f_i = 0.733（6 条 M–O 键 / 18.44 Å³）。\n[半经验模型（Chu et al., Adv. Funct. Mater. 2026）；基于 M–O 键长 d、键密度 N_b 与 Phillips 离子性 f_i 求解 Eq.(8)。典型平均误差约 2.4%（立方简单氧化物）。 注意：非立方晶系，模型在 23 种立方简单氧化物上标定，结果仅供参考。]",
+"rag_used": false,
+"rag_property": "melting_point",
+"rag_neighbors": [],
+"cached_at": 1793685667.684447
+},
+"what is the lattice thermal conductivity of this material at 300 k?|rag=0": {
+"en_prompt": "What is the lattice thermal conductivity of this material at 300 K?",
+"mapped": true,
+"answer": "该材料（MgO）在 300 K 的估算晶格热导率 κ_L ≈ 25.78 W/m·K。\n无定形下限 κ_min ≈ 1.50 W/m·K（Cahill–Pohl）。\n【中间量】T_m ≈ 3351 K；θ_D ≈ 842 K；γ ≈ 1.79；原胞原子数 n = 2；V/atom = 9.22 Å³；平均原子质量 = 20.15 u。\n[半经验晶格热导：Lindemann θ_D + Slack（Morelli & Slack 2006），并给出 Cahill–Pohl 无定形下限 κ_min。未含电子热导，金属会明显偏低；复杂晶胞的 n 会压低 κ。只作数量级，不能代替实验或声子玻尔兹曼计算。]",
+"model_answer": "该材料（MgO）在 300 K 的估算晶格热导率 κ_L ≈ 25.78 W/m·K。\n无定形下限 κ_min ≈ 1.50 W/m·K（Cahill–Pohl）。\n【中间量】T_m ≈ 3351 K；θ_D ≈ 842 K；γ ≈ 1.79；原胞原子数 n = 2；V/atom = 9.22 Å³；平均原子质量 = 20.15 u。\n[半经验晶格热导：Lindemann θ_D + Slack（Morelli & Slack 2006），并给出 Cahill–Pohl 无定形下限 κ_min。未含电子热导，金属会明显偏低；复杂晶胞的 n 会压低 κ。只作数量级，不能代替实验或声子玻尔兹曼计算。]",
+"rag_used": false,
+"rag_property": "thermal_conductivity",
+"rag_neighbors": [],
+"cached_at": 1793685667.719569
+},
+"what is the lattice thermal conductivity of this material at 600 k?|rag=0": {
+"en_prompt": "What is the lattice thermal conductivity of this material at 600 K?",
+"mapped": true,
+"answer": "该材料（MgO）在 600 K 的估算晶格热导率 κ_L ≈ 12.89 W/m·K。\n无定形下限 κ_min ≈ 1.50 W/m·K（Cahill–Pohl）。\n【中间量】T_m ≈ 3351 K；θ_D ≈ 842 K；γ ≈ 1.79；原胞原子数 n = 2；V/atom = 9.22 Å³；平均原子质量 = 20.15 u。\n[半经验晶格热导：Lindemann θ_D + Slack（Morelli & Slack 2006），并给出 Cahill–Pohl 无定形下限 κ_min。未含电子热导，金属会明显偏低；复杂晶胞的 n 会压低 κ。只作数量级，不能代替实验或声子玻尔兹曼计算。]",
+"model_answer": "该材料（MgO）在 600 K 的估算晶格热导率 κ_L ≈ 12.89 W/m·K。\n无定形下限 κ_min ≈ 1.50 W/m·K（Cahill–Pohl）。\n【中间量】T_m ≈ 3351 K；θ_D ≈ 842 K；γ ≈ 1.79；原胞原子数 n = 2；V/atom = 9.22 Å³；平均原子质量 = 20.15 u。\n[半经验晶格热导：Lindemann θ_D + Slack（Morelli & Slack 2006），并给出 Cahill–Pohl 无定形下限 κ_min。未含电子热导，金属会明显偏低；复杂晶胞的 n 会压低 κ。只作数量级，不能代替实验或声子玻尔兹曼计算。]",
+"rag_used": false,
+"rag_property": "thermal_conductivity",
+"rag_neighbors": [],
+"cached_at": 1793685667.7496731
+}
+}

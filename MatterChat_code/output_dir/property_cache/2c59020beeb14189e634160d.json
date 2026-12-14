@@ -1,0 +1,12 @@
+{
+"what is the melting point of this material?|rag=1": {
+"en_prompt": "What is the melting point of this material?",
+"mapped": true,
+"answer": "该材料（HfO2）估算熔点 T_m ≈ 2960 K（2686 °C）。\n【参数】M–O 平均键长 d = 2.135 Å；键密度 N_b = 0.205 Å⁻³；Phillips 离子性 f_i = 0.736（28 条 M–O 键 / 136.52 Å³）。\n[半经验模型（Chu et al., Adv. Funct. Mater. 2026）；基于 M–O 键长 d、键密度 N_b 与 Phillips 离子性 f_i 求解 Eq.(8)。典型平均误差约 2.4%（立方简单氧化物）。 注意：非立方晶系，模型在 23 种立方简单氧化物上标定，结果仅供参考。]",
+"model_answer": "该材料（HfO2）估算熔点 T_m ≈ 2960 K（2686 °C）。\n【参数】M–O 平均键长 d = 2.135 Å；键密度 N_b = 0.205 Å⁻³；Phillips 离子性 f_i = 0.736（28 条 M–O 键 / 136.52 Å³）。\n[半经验模型（Chu et al., Adv. Funct. Mater. 2026）；基于 M–O 键长 d、键密度 N_b 与 Phillips 离子性 f_i 求解 Eq.(8)。典型平均误差约 2.4%（立方简单氧化物）。 注意：非立方晶系，模型在 23 种立方简单氧化物上标定，结果仅供参考。]",
+"rag_used": false,
+"rag_property": "melting_point",
+"rag_neighbors": [],
+"cached_at": 1793685781.011921
+}
+}

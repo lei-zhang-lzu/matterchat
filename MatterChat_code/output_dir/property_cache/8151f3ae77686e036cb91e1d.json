@@ -1,0 +1,23 @@
+{
+"is this material stable?|rag=1": {
+"en_prompt": "Is this material stable?",
+"mapped": true,
+"answer": "This material is not stable.\n[RAG 参考相似材料: SiO2(sim=1.00)，SiO2(sim=1.00)]",
+"model_answer": "This material is not stable.",
+"rag_used": true,
+"rag_property": "stable",
+"rag_neighbors": [
+{
+"index": 43986,
+"formula": "SiO2",
+"score": 1.0
+},
+{
+"index": 32873,
+"formula": "SiO2",
+"score": 0.9999993443489075
+}
+],
+"cached_at": 1786596501.806891
+}
+}

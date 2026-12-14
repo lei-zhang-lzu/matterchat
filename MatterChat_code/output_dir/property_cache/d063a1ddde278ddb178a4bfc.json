@@ -1,0 +1,23 @@
+{
+"what is the formation energy value for this material?|rag=1": {
+"en_prompt": "What is the formation energy value for this material?",
+"mapped": true,
+"answer": "The formation energy of this material is 0.03097 eV/atom.\n[RAG 参考相似材料: CrRh(sim=0.95)，Cr3Rh(sim=0.90)]",
+"model_answer": "The formation energy value for this material is 0.05243.",
+"rag_used": true,
+"rag_property": "formation_energy",
+"rag_neighbors": [
+{
+"index": 24798,
+"formula": "CrRh",
+"score": 0.946361243724823
+},
+{
+"index": 36339,
+"formula": "Cr3Rh",
+"score": 0.898716926574707
+}
+],
+"cached_at": 1795070811.3242092
+}
+}

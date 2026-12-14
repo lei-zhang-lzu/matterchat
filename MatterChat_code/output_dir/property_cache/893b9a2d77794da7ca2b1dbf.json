@@ -1,0 +1,23 @@
+{
+"what is the gibbs free energy of formation for this material?|rag=1": {
+"en_prompt": "What is the Gibbs free energy of formation for this material?",
+"mapped": true,
+"answer": "该材料的吉布斯自由能为 0.00000 eV/atom。",
+"model_answer": "The Gibbs free energy of formation for this material is 0.",
+"rag_used": false,
+"rag_property": null,
+"rag_neighbors": [
+{
+"index": 51143,
+"formula": "CoRu",
+"score": 0.9464397430419922
+},
+{
+"index": 42005,
+"formula": "VRu4",
+"score": 0.9092944264411926
+}
+],
+"cached_at": 1786507350.9122434
+}
+}

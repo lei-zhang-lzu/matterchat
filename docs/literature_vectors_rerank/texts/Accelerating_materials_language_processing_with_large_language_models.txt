@@ -1,0 +1,1064 @@
+
+
+===== PAGE 1/11 =====
+communications materials
+Article
+https://doi.org/10.1038/s43246-024-00449-9
+Accelerating materials language
+processing with large language models
+Check for updates
+Jaewoong Choi
+1 & Byungju Lee
+1
+Materials language processing (MLP) can facilitate materials science research by automating the
+extraction of structured data from research papers. Despite the existence of deep learning models for
+MLP tasks, there are ongoing practical issuesassociated with complex model architectures, extensive
+ﬁne-tuning, and substantial human-labelled datasets. Here, we introduce the use of large language
+models, such as generative pretrained transformer (GPT), to replace the complex architectures of prior
+MLP models with strategic designs of prompt engineering. We ﬁnd that in-context learning of GPT
+models with few or zero-shots can provide high performance text classiﬁcation, named entity
+recognition and extractive question answering with limited datasets, demonstrated for various classes
+of materials. These generative models can also help identify incorrect annotated data. Our GPT-based
+approach can assist material scientists in solving knowledge-intensive MLP tasks, even if they lack
+relevant expertise, by offering MLP guidelines applicable to any materials science domain. In addition,
+the outcomes of GPT models are expected to reduce the workload of researchers, such as manual
+labelling, by producing an initial labelling set and verifying human-annotations.
+Materials language processing (MLP) has emerged as a powerful tool in the
+realm of materials science research that aims to facilitate the extraction of
+valuable informationfromalargenumberofpapersand thedevelopmentof
+knowledgebase1–5. MLP leverages natural language processing (NLP) tech-
+niques to analyse and understand the language used in materials science
+texts, enabling the identiﬁcation of key materials and properties and their
+relationships6–9.Someresearchersreportedthatthelearningoftext-inherent
+chemical/physical knowledge is enabled by MLP, showing interesting
+examples that text embedding of chemical elements is aligned with the
+periodic table1,2,9–11. Despite signiﬁcant advancements in MLP, challenges
+remain that hinder its practical applicability and performance. One key
+challenge lies in the availability of labelled datasets for training deep
+learning-based MLP models, as creating such datasets can be time-
+consuming and labour-intensive4,7,9,12,13. Additionally, developing deep
+learning models for knowledge-intensive MLP tasks requires exhaustive
+ﬁne-tuning with a large number of labelled datasets to achieve satisfactory
+performance, limiting their effectiveness in scenarios with limited label-
+led data.
+In this study, we suggest generative pretrained transformer (GPT)
+models14-enabled MLP guidelines for materials scientists to employ the
+power of large language models (LLMs) for solving such knowledge-
+intensive tasks effectively. Recently, GPT-3, and GPT-3.5 models, the
+powerful LLMs, have demonstrated remarkable performance in various
+NLP tasks,such as text generation,translation, and comprehension, and has
+garnered growing interest even in the materials science ﬁeld15–17. We aim to
+show how to use these GPT models (e.g., embeddings, few-shot learning or
+ﬁne-tuning) for solving MLP tasks and investigate their characteristics, such
+as reliability, and generative property, beyond the comparison of perfor-
+mance with existing models. Our study focuses on two key MLP tasks: text
+classiﬁcation, and information extraction, and the latter involves two sub-
+tasks, i.e., named entity recognition (NER), and extractive question
+answering (QA).
+First, regarding a text classiﬁcation task, we present a paper ﬁltering
+method that leverages the strengths ofzero-shot (without training data) and
+few-shot (with few training data) learning models, which show promising
+performance even with limited training data. This approach demonstrates
+the potential to achieve high accuracy in ﬁltering relevant documents
+without ﬁne-tuning based on a large-scale dataset. With regard to infor-
+mation extraction, we propose an entity-centric prompt engineering
+method for NER, the performance of which surpasses that of previous ﬁne-
+tuned models on multiple datasets. By carefully constructing prompts that
+guide the GPT models towards recognising and tagging materials-related
+entities, we enhance the accuracy and efﬁciency of entity recognition in
+materials science texts. Also, we introduce a GPT-enabled extractive QA
+model that demonstrates improved performance in providing precise and
+informativeanswerstoquestionsrelatedtomaterialsscience.Byﬁne-tuning
+1Computational Science Research Center, Korea Institute of Science and Technology, Seoul, Republic of Korea.
+e-mail: blee89@kist.re.kr
+Communications Materials | (2024)5:13
+1
+1234567890():,;
+1234567890():,;
+
+
+===== PAGE 2/11 =====
+theGPTmodelonmaterials-science-speciﬁcQAdata,weenhanceitsability
+to comprehend and extract relevant information from the scientiﬁc
+literature.
+Throughourexperimentsandevaluations,wevalidatetheeffectiveness
+of GPT-enabled MLP models, analysing their cost, reliability, and accuracy
+to advance materials science research. Furthermore, we discuss the impli-
+cationsofGPT-enabledmodelsforpracticaltasks,suchasentitytaggingand
+annotation evaluation, shedding light on the efﬁcacy and practicality of this
+approach. In summary, our research presents a signiﬁcant advancement in
+MLP through the integration of GPT models. By leveraging the capabilities
+of GPT, we aim to overcome limitations in its practical applicability and
+performance, opening new avenues for extracting knowledge from mate-
+rials science literature.
+Results and Discussion
+General workﬂow of MLP
+Figure 1 presents a general workﬂow of MLP, which consists of data col-
+lection, pre-processing, text classiﬁcation, information extraction and data
+mining18. In Fig. 1, data collection and pre-processing are close to data
+engineering, while text classiﬁcation and information extraction can be
+aided by natural language processing. Lastly, data mining such as recom-
+mendations basedon text-mined data2,10,19,20canbe conducted after the text-
+mined datasets have been sufﬁciently veriﬁed and accumulated. Most MLP
+studies proceed in a similar ﬂow. This process is actually similar to the
+process of actual materials scientists obtaining desired information from
+papers. For example, if they want to get information about the synthesis
+method of a certain material, they search based on some keywords in a
+paper search engine and get information retrieval results (a set of papers).
+Then, valid papers (papers that are likely to contain the necessary infor-
+mation) are selectedbased on information suchas title,abstract, author, and
+journal. Next, they can read the main text of the paper, locate paragraphs
+that may contain the desired information (e.g., synthesis), and organize the
+information at the sentence or word level. Here, the process of selecting
+papers or ﬁnding paragraphs can be conducted through a text classiﬁcation
+model, while the process of recognising, extracting, and organising infor-
+mation can be done through an information extraction model. Therefore,
+this study mainly deals with how text classiﬁcation and information
+extraction can be performed through LLMs.
+Text classiﬁcation in MLP
+Text classiﬁcation, a fundamental task in NLP, involves categorising textual
+data into predeﬁned classes or categories21. This process enables efﬁcient
+organisation and analysis of textual data, offering valuable insights across
+diverse domains. With wide-ranging applications in sentiment analysis,
+spam ﬁltering, topic classiﬁcation, and document organisation, text classi-
+ﬁcation plays a vital role in information retrieval and analysis. Traditionally,
+manual feature engineering coupled with machine-learning algorithms
+were employed; however, recent developments in deep learning and pre-
+trained LLMs, such as GPT series models, have revolutionised the ﬁeld. By
+ﬁne-tuning these models on labelled data, they automatically extract fea-
+turesandpatternsfromtext,obviatingtheneedforlaboriousmanualfeature
+engineering.
+Intheﬁeldofmaterialsscience,textclassiﬁcationhasbeenactivelyused
+for ﬁltering valid documents from the retrieval results of search engines or
+identifyingparagraphscontaining information of interest9,12,13.For example,
+some researchers have attempted to classify the abstracts of battery-related
+papers from the results of searching with keywords such as ‘battery’ or
+‘battery materials’, which is the starting point of extracting battery-device
+information from the literature22. Furthermore, paragraph-level classiﬁca-
+tion models have been developed to ﬁnd paragraphs of interest using a
+statistical model such as Latent Dirichlet allocation or machine-learning
+models such as random forest or BERT classiﬁer13,23,24, e.g., for solid-state
+synthesis, gold-nanoparticle synthesis, multiclass of solution synthesis.
+Information extraction in MLP
+InformationextractionisanNLP taskthatinvolvesautomaticallyextracting
+structured information from unstructured text25–28. The goal of information
+extraction is to convert text data into a more organized and structured form
+that can be used for analysis, search, or further processing. Information
+extraction plays a crucial role in various applications, including text mining,
+knowledge graph construction, and question-answering systems29–33. Key
+aspects of information extraction in NLP include NER, relation extraction,
+event extraction, open information extraction, coreference resolution, and
+extractive question answering.
+Named entity recognition in MLP. First, NER is one of the representative
+NLP techniques for information extraction34. NER aims to identify and
+classify named entities within text. Here, named entities refer to real-world
+objects such as persons, organisations, locations, dates, and quantities35. The
+task of NER involves analysing text and identifying spans of words that
+correspond to named entities. NER algorithms typically use machine
+learning such as recurrent neural networks or transformers to automatically
+learn patterns and features from labelled training data. NER models are
+trained on annotated datasets where human annotators label entities in text.
+These annotations serve as the ground truth for training the model. The
+model learns to recognise patterns and contextual cues to make predictions
+on unseen text, identifying and classifying named entities. The output of
+NER is typically a structured representation of the recognised entities,
+including their type or category.
+In the ﬁeld of materials science, many researchers have developed NER
+models for extracting structured summary-level data from unstructured
+text. For example, domain-speciﬁc pretrained language models such as
+SciBERT36, MatBERT8, MatSciBERT30, and MaterialsBERT37 were used to
+extract specialised information from materials science literature, thereby
+extracting entities on solid-state materials, doping, gold nanoparticles
+(AuNPs),polymers,electrocatalyticCO2reduction,andsolidoxidefuelcells
+from a large number of papers8,9,37–39.
+Fig. 1 | General workﬂow of MLP. The process of MLP consists of ﬁve steps; data
+collection, pre-processing, text classiﬁcation, information extraction and data
+mining. Data collection involves the web crawling or bulk download of papers with
+open API services and sometime requires parsing of mark-up languages such as
+HTML. Pre-processing is an essential step, and includes preserving and managing
+the text encoding, identifying the characteristics of the text to be analysed (length,
+language, etc.), and ﬁltering through additional data. Data collection and pre-
+processing steps are pre-requisite for MLP, requiring some programming techniques
+and database knowledge for effective data engineering. Text classiﬁcation and
+information extraction steps are of our main focus, and their details are addressed in
+Section 3,4, and 5. Data mining step aims to solve the prediction, classiﬁcation or
+recommendation problems from the patterns or relationships of text-mined dataset.
+After the data set extracted from the paper has been sufﬁciently veriﬁed and accu-
+mulated, the data mining step can be performed for purposes such as material
+discovery.
+https://doi.org/10.1038/s43246-024-00449-9
+Article
+Communications Materials | (2024)5:13
+2
+
+
+===== PAGE 3/11 =====
+Extractive question answering in MLP. Extractive QA is a type of QA
+system that retrieves answers directly from a given passage of text rather
+than generating answers based on external knowledge or language
+understanding40. It focuses on selecting and extracting the most relevant
+information from the passage to provide concise and accurate answers to
+speciﬁc questions. Extractive QA systems are commonly built using
+machine-learning techniques, including both supervised and unsupervised
+methods. Supervised learning approaches often require human-labelled
+training data, where questions and their corresponding answer spans in the
+passage are annotated. These models learn to generalise from the labelled
+examples to predict answer spans for new unseen questions. Extractive QA
+systems have been widely used in various domains, including information
+retrieval, customer support, and chatbot applications. Although they pro-
+vide direct and accurate answers based on the available text, they may
+struggle with questions that require a deeper understanding of context or
+the ability to generate answers beyond the given passage.
+In the materials science ﬁeld, the extractive QA task has received less
+attentionasitspurposeissimilartotheNERtaskforinformationextraction,
+although battery-device-related QA models have been proposed22. Never-
+theless, by enabling accurate information retrieval, advancing research in
+the ﬁeld, enhancing search engines, and contributing to various domains
+within materials science, extractive QA holds the potential for signiﬁcant
+impact.
+Paper classiﬁcation with LLMs
+To explain how to classify papers with LLMs, we used the binary classiﬁ-
+cation dataset from a previous MLP study to construct a battery database
+using NLP techniques applied to research papers22.
+Text classiﬁcation dataset description. The authors reported a dataset
+speciﬁcally designed for ﬁltering papers relevant to battery materials
+research22. Speciﬁcally, 46,663 papers are labelled as ‘battery’ or ‘non-
+battery’, depending on journal information (Supplementary Fig. 1a).
+Here, the ground truth refers to the papers published in the journals
+related to battery materials among the results of information retrieval
+based on several keywords such as ‘battery’ and ‘battery materials’. The
+original dataset consists of training set (70%; 32,663), validation set (20%;
+9333) and test set (10%; 4667), and its speciﬁc examples can be found in
+Supplementary Table 4. The dataset was manually annotated and a
+classiﬁcation model was developed through painstaking ﬁne-tuning
+processes of pre-trained BERT-based models.
+Despite the reported SOTA performance is an accuracy of 97.5%,
+precision of 96.6%, and recall of 99.5%, such models require extensive
+training data and complex structures, and thus, we attempted to develop a
+simple, GPT-enabledmodelthat can achieve high performance using only a
+small dataset. Speciﬁcally, we tested zero-shot learning with GPT Embed-
+dings model. For few-shot learning models, both GPT 3.5 and GPT-4 were
+tested, while we also evaluated the performance of ﬁne-tuning model of
+GPT-3 for the classiﬁcation task (Supplementary Table 1). In these
+experiments, we focused on the accuracy to enhance the balanced perfor-
+mance in improving the true and false accuracy rates. The choice of metrics
+to prioritize in text classiﬁcation tasks varies based on the speciﬁc context
+and analytical goals. For example, if the goal is to maximize the retrieval of
+relevant papers for a speciﬁc category, emphasizing recall becomes crucial.
+Conversely, in document ﬁltering, where reducing false positives and
+ensuringhighpurityisvital,prioritizingprecisionbecomesmoresigniﬁcant.
+When striving for comprehensive classiﬁcation performance, employing
+accuracy metrics might be more appropriate.
+Zero-shot learning with LLMs for text classiﬁcation. Zero-shot
+learning with embedding41,42 allows models to make predictions or per-
+form tasks without ﬁne-tuning with human-labelled data. The zero-shot
+model works based on the embedding value of a given text, which is
+provided by GPT embedding modules. Using the distance between a
+given paragraph and predeﬁned labels in the embedding space, which
+numerically represent their semantic similarity, paragraphs are classiﬁed
+with labels (Fig. 2a). For example, if one uses the model to classify an
+unseen text with the label of either ‘batteries’ or ‘solar cells’, the model will
+calculate the distance between the embedding value of the text and that of
+‘batteries’ or ‘solar cells’, selecting the label with higher similarity in the
+embedding space.
+Below are the results of the zero-shottext classiﬁcation modelusing the
+text-embedding-ada-002 model of GPT Embeddings. First, we tested the
+original label pair of the dataset22, that is, ‘battery’ vs. ‘non-battery’ (‘original
+labels’ of Fig. 2b). The performance of the existing label-based model was
+low, with an accuracy and precision of 63.2%, because the difference
+between the embedding value of two labels was small. Considering that the
+true label should indicate battery-related papers and the false label would
+result in the complementary dataset, we designed the label pair as ‘battery
+materials’ vs. ‘diverse domains’ (‘crude labels’ of Fig. 2b). We successfully
+improved the performance, achieving an accuracy of 87.3%, precision of
+84.5%, and recall of 97.9%, by specifying the meaning of the false label.
+To further reduce the number of false positives, we designed the labels
+in an explicit manner, i.e., ‘battery materials’ vs. ‘medical and psychological
+research’ (‘designated labels’ of Fig. 2b). Here, the false label was selected by
+checking the titles of randomly sampled papers from the non-battery set
+(refer to Supplementary Table 4). Interestingly, we obtained slightly
+improved performance (accuracy, recall, and precisionof 91.0%, 88.6%, and
+98.3%). We were able to achieve even higher performance (ACC: 93.0, PRE:
+90.8,REC:98.9)ifthelabelsweremadeevenmoreverbose:‘papersrelatedto
+battery energy materials’ vs. ‘medical and psychological research’ (‘verbose
+labels’ofFig.2b).Althoughthesevaluesarerelativelylowerthanthoseofthe
+SOTA model, it is noteworthy that acceptable text-classiﬁcation perfor-
+mance was achieved without exhaustive human labelling, as the proposed
+model is based on zero-shot learning with embeddings. These results imply
+that classifying a speciﬁc set among the paper data set in materials science
+can be achieved without labelling with zero-shot methods if a proper label
+corresponding to a representative embedding value for each category is
+selected. When utilizing our label descriptions for zero-shot learning, some
+papers may exactly ﬁt into neither the positive nor negative labels, that is,
+outliers. Nevertheless, they will be assigned to a label that is relatively similar
+to one of the given categories.
+Few-shot learning and ﬁne-tuning of LLMs for text classiﬁcation.
+Next, the improved performance of few-shot text classiﬁcation models is
+demonstrated in Fig. 2c. In few-shot learning models, we provide the
+limited number of labelled datasets to the model. We tested 2-way 1-shot
+and 2-way 5-shot models, which means that there are two labels and one/
+ﬁve labelled data for each label are granted to the GPT-3.5 models (‘text-
+davinci-003’). The example prompt is given in Fig. 2d. The 2-way 1-shot
+models resulted in an accuracy of 95.7%, which indicates that providing
+just one example for each category has a signiﬁcant effect on the pre-
+diction. Furthermore, increasing the number of examples (2-way 5-shots
+models) leads to improved performance, where the accuracy, precision,
+and recall are 96.1%, 95.0%, and 99.1%. Particularly, we were able to ﬁnd
+the slightly improved performance in using GPT-4 (‘gpt-4-0613’) than
+GPT-3.5 (‘text-davinci-003’); the precision and accuracy increased from
+0.95 to 0.954 and from 0.961 to 0.963, respectively.
+In addition, we used the ﬁne-tuning module of the davinci model of
+GPT-3 with 1000 prompt–completion examples. The ﬁne-tuning model
+performs a general binary classiﬁcation of texts by learning the examples
+while no longer using the embeddings of the labels, in contrast to few-shot
+learning.Inourtest,theﬁne-tuningmodelyieldedhighperformance,thatis,
+anaccuracyof96.6%,precisionof95.8%,andrecallof98.9%,whichareclose
+to those of the SOTA model. Here, we emphasise that the GPT-enabled
+models can achieve acceptable performance even with the small number of
+datasets, although they slightly underperformed the BERT-based model
+trained with a large dataset. The summary of our results comparing the
+GPT-based models against the SOTA models on three tasks are reported in
+Supplementary Table 1.
+https://doi.org/10.1038/s43246-024-00449-9
+Article
+Communications Materials | (2024)5:13
+3
+
+
+===== PAGE 4/11 =====
+Fig. 2 | Results of GPT-enabled text classiﬁcation models. a Overall process of our
+zero-shot learning for text classiﬁcation. b Results of zero-shot learning with GPT
+embedding. The accuracy, precision, and recall are reported. c Comparison of zero-
+shot learning (GPT Embeddings), few-shot learning (GPT-3.5 and GPT-4), and
+ﬁne-tuning (GPT-3) results. The horizontal and vertical axes are the precision and
+recall of each model, respectively. The node colour and size are based on the rank of
+accuracy and the dataset size, respectively. d Example of prompt engineering for
+2-way 1-shot learning, where the task description, one example for each category,
+and input abstract are given.
+https://doi.org/10.1038/s43246-024-00449-9
+Article
+Communications Materials | (2024)5:13
+4
+
+
+===== PAGE 5/11 =====
+Understanding the calibration of LLMs in text classiﬁcation. In
+addition to the accuracy, we investigated the reliability of our GPT-based
+models and the SOTA models in terms of calibration. The reliability can
+be evaluated by measuring the expected calibration error (ECE) score43
+with 10 bins. A lower ECE score indicates that the model’s predictions are
+closer to being well-calibrated, ensuring that the conﬁdence of a model in
+its prediction is similar to the actual accuracy of the model44,45 (Refer to
+Methods section). The log probabilities of GPT-enabled models were
+used to compare the accuracy and conﬁdence. The ECE score of the
+SOTA (‘BatteryBERT-cased’) model is 0.03, whereas those of the 2-way
+1-shot model, 2-way 5-shot model, and ﬁne-tuned model were 0.05, 0.07,
+and 0.07, respectively. Considering a well-calibrated model typically
+exhibits an ECE of less than 0.1, we conclude that our GPT-enabled text
+classiﬁcation models provide high performance in terms of both accuracy
+and reliability with less cost. The lowest ECE score of the SOTA model
+shows that the BERT classiﬁer ﬁne-tuned for the given task was well-
+trained and not overconﬁdent, potentially owing to the large and
+unbiased training set. The GPT-enabled models also show acceptable
+reliability scores, which is encouraging when considering the amount of
+training data or training costs required. In summary, we expect the GPT-
+enabled text-classiﬁcation models to be valuable tools for materials sci-
+entists with less machine-learning knowledge while providing high
+accuracy and reliability comparable to BERT-based ﬁne-tuned models.
+Extraction of named entities with LLMs
+To explainhow to extract named entities frommaterialsscience papers with
+GPT, we prepared three open datasets, which include human-labelled
+entities on solid-state materials, doped materials, and AuNPs (Supple-
+mentary Table 2).
+Extracting solid-state materials entities with LLMs. The solid-state
+materials dataset includes 800 annotated abstracts with the following cate-
+gories: inorganic materials (MAT), symmetry/phase labels (SPL), sample
+descriptors (DSC), material properties (PRO), material applications (APL),
+synthesis methods (SMT), and characterisation methods (CMT)38. For
+example, MAT indicates inorganics solid/alloy materials or non-gaseous
+elements such as ‘BaTiO3,’ ‘titania,’ or ‘Fe’. SPL indicates the name for crystal
+structures and phases such as ‘tetragonal’ or a symmetry label such as ‘Pbnm’
+(Supplementary Fig. 1b). The original dataset consists of training/validation/
+test at a ratio of 6:2:2, which is used for ﬁne-tuning of GPT models.
+Because the ﬁne-tuning model requires prompt–completion examples
+as a training set, the NER datasets are pre-processed as follows: the anno-
+tations for each category are marked with the special tokens46, and then, the
+raw text and marked text are used as the prompt and completion, respec-
+tively. For example, if the input text is “LiCoO2 and LiFePO4 are used as
+cathodes of secondary batteries”, the prompt is the same as the input text,
+and the completion for each category is as follows:
+MAT model →Completion: “LiCoO2 and LiFePO4 are used as
+cathodes of secondary batteries” / completion: “@@LiCoO2## and
+@@LiFePO4## are used as cathodes of secondary batteries.”
+APL model →Completion: “LiCoO2 and LiFePO4 are used as cath-
+odes of secondary batteries” / completion: “LiCoO2 and LiFePO4 are
+used as @@cathodes of secondary batteries##.”
+One of the examples used in the training set is shown in Fig. 3d. After
+pre-processing, we tested ﬁne-tuning modules of GPT-3 (‘davinci’) models.
+The performanceof our GPT-enabled NER models wascompared with that
+of the SOTA model in terms of recall, precision, and F1 score. Figure 3a
+shows that the GPT model exhibits a higher recall value in the categories of
+CMT, SMT, and SPL and a slightly lower value in the categories of DSC,
+MAT, and PRO compared to the SOTA model. However, for the F1 score,
+our GPT-based model outperforms the SOTA model for all categories
+because of the superior precision of the GPT-enabled model (Fig. 3b, c). The
+high precision of the GPT-enabled model can be attributedto the generative
+nature of GPT models, which allows coherent and contextually appropriate
+output to be generated. Excluding categories such as SMT, CMT, and SPL,
+BERT-based models exhibited slightly higher recall in other categories. The
+lower recall values could be attributed to fundamental differences in model
+architectures and their abilities to manage data consistency, ambiguity, and
+diversity, impacting how each model comprehends text and predicts sub-
+sequent tokens. BERT-based models effectively identify lengthy and intri-
+cate entities through CRF layers, enabling sequence labelling, contextual
+prediction,andpatternlearning.The use ofCRF layersinpriorNERmodels
+has notably improved entity boundary recognition by considering token
+labels and interactions. In contrast, GPT-based models focus on generating
+text containing labelling information derived from the original text. As a
+generative model, GPT doesn’t explicitly label text sections but implicitly
+embeds labelling details within the generated text. This approach might
+hinder GPT models in fully grasping complex contexts, such as ambiguous,
+lengthy, or intricate entities, leading to lower recall values.
+Extracting doped materials entities with LLMs. The doped materials
+entity dataset8 includes 450 annotations on the base material (BASE-
+MAT), the doping agent (DOPANT), and quantities associated with the
+doped material such as the doping density or the charge carrier density
+(DOPMODQ), with speciﬁc examples provided in Supplementary
+Fig. 1c. The original dataset consists of training/validation/test set at a
+ratio of 8:1:1. The SOTA model (‘MatBERT-uncased’) for this dataset had
+F1 scores of 72, 82, and 62 for BASEMANT, DOPANT, and DOPMODQ,
+respectively. We analysed this dataset using ﬁne-tuning modules of GPT-
+3 such as the ‘davinci’ model with the same data composition.
+The prompt–completion sets were constructed similarly to the previous
+NER task. As reported in Fig. 4a, the ﬁne-tuning of ‘davinci’ model showed
+high precision of 93.4, 95.6, and 92.7 for the three categories, BASEMAT,
+DOPANT, and DOPMODQ, respectively, while yielding relatively lower
+recallof62.0,64.4,and59.4,respectively(Fig.4a).Theseresultsimplythatthe
+doped materials entity dataset may have diverse entities for each category but
+that there is not enough data for training to cover the diversity. In addition,
+the GPT-based model’s F1 scores of 74.6, 77.0, and 72.4 surpassed or closely
+approached those of the SOTA model (‘MatBERT-uncased’), which were
+recorded as 72, 82, and 62, respectively (Fig. 4b).
+Extracting AuNPs entities with LLMs. The AuNPs entity dataset
+annotates the descriptive entities (DES) and the morphological entities
+(MOR)23, where DES includes ‘dumbbell-like’ or ‘spherical’ and MOR
+includes noun phrases such as ‘nanoparticles’ or ‘AuNRs’. More speciﬁc
+examples are provided in Supplementary Fig. 1d. The SOTA model for
+this dataset is reported as the MatBERT-based model whose F1 scores for
+DES and MOR are 0.67 and 0.92, respectively8.
+Instead of adopting ﬁne-tuning, we used the few-shot learning47 of the
+GPT-3.5 model (‘text-davinci-003’) for the AuNPs entities dataset, as there
+are not sufﬁcient datasets (N = 85). Similar to the previous NER task, we
+designed three prompts such as random retrieval, task-informed random
+retrieval and kNN retrieval (Fig. 4 and Supplementary Table 2). First, we
+randomly select the three ground-truth examples (i.e., pair of text and the
+text with named entities) from the original training and validation set when
+extracting the named entities from the given text in the test set (random
+retrieval). These simple methods yield high recall performance of 63% and
+97% for the DES and MOR categories, respectively. Here, it is noteworthy
+that prompts with the ground-truth examples can provide improved results
+on DES and MOR entity recognition, considering the recall values of 52%
+and 64% reported in prior works23 (Supplementary Fig. 2). However, the
+F1 score of this few-shot learning model was lower than that of the SOTA
+model (‘random retrieval’ of Fig. 4c). Furthermore, we tested the effect of
+adding a phrase that directly speciﬁes the task to the existing prompt; e.g.,
+‘The task is to extract the descriptive entities of materials in the given text’
+(‘task-informed random retrieval’ of Fig. 4c). The example prompt is shown
+in Fig. 4d. Some performance improvements, namely a 1%–2% increase in
+recall and a 6%–11% increase in precision, were observed.
+https://doi.org/10.1038/s43246-024-00449-9
+Article
+Communications Materials | (2024)5:13
+5
+
+
+===== PAGE 6/11 =====
+Finally, to more elaborately perform the few-shot learning, ‘similar’
+ground-truth examples to each test set, that is, the examples for which the
+document embedding value are similar to that of each test set, were selected
+for the NER extraction in the test set (‘kNN retrieval’ of Fig. 4c). Interest-
+ingly, compared to the performance of the previous method (i.e., task-
+informed random retrieval), we conﬁrmed that the recall value of the kNN
+method was the same or slightly lower and that the precision increased by
+15%–20% (Supplementary Table 2 and Supplementary Fig. 2). Particularly,
+the recall of DES was relatively low compared to its precision, which indi-
+cates that providing similar ground-truth examples enables more tight
+recognition of DES entities. In addition, the recall of MOR is relatively
+higher than the precision, implying that giving k-nearest examplesresults in
+the recognition of more permissive MOR entities. In summary, we con-
+ﬁrmed the potential of the few-shot NER model through GPT prompt
+engineering and found that providing similar examples rather than ran-
+domly sampled examples and informing tasks had a signiﬁcant effect on
+performance improvement. In terms of the F1 score, few-shot learning with
+the GPT-3.5 (‘text-davinci-003’) model results in comparable MOR entity
+recognition performance as that of the SOTA model and improved DES
+recognition performance (Fig. 4c). In addition, we applied the same
+prompting strategy for GPT-4 model (gpt-4-0613), and obtained the
+improved performance in capturing MOR and DES entities.
+Extraction of answers to questions with LLMs
+To explain how to extract answer to questions with GPT, we prepared
+battery device-related question answering dataset22.
+Few-shot learning and ﬁne-tuning of GPT models for extractive QA.
+This dataset consists of questions, contexts, and answers, and the ques-
+tions are related to the principal components of battery systems, i.e.,
+‘What is the anode?’, ‘What is the cathode?’, and ‘What is the electrolyte?’.
+For example, the context is the raw text such as “The blended slurry was
+then cast onto a clean current collector (Al foil for the cathode and Cu foil
+for the anode) and dried at 90 °C under vacuum overnight” and the
+answer to the question what a cathode is can be ‘Al foil’. This dataset was
+proposed to train the deep learning models to identify the battery system
+component, which can be extended based on battery literature48–50. The
+publicly available dataset includes 427 annotations, which is generated by
+battery experts but requires several pre-processing22. We also found
+redundant or incorrect annotations, e.g., when there is no mention of the
+anode in the given context, the question is about the anode and the
+answer is about the cathode. In the end, we reﬁned the given dataset into
+331 QA data (anode: 90; cathode: 161; electrolyte: 80) based on the
+outcomes of GPT-enabled models.
+Also, we reproduced the results of prior QA models including the SOTA
+model, ‘BatteryBERT (cased)’, to compare the performances between our
+GPT-enabled models and prior models with the same measure. The per-
+formances of the models were newly evaluated with the average values of
+token-level precision and recall, which are usually used in QA model eva-
+luation. In this way, the prior models were re-evaluated, and the SOTA model
+turned out to be ‘BatteryBERT (cased)’, identical to that reported (Fig. 5a).
+We tested the zero-shot QA model using the GPT-3.5 model (‘text-
+davinci-003’), yielding a precision of 60.92%, recall of 79.96%, and F1 score
+of 69.15% (Fig. 5b and Supplementary Table 3). These relatively low
+Fig. 3 | Performance of GPT-enabled NER models on solid-state materials
+compared to the SOTA model (‘MatBERT-uncased’). The proposed models are
+based on ﬁne-tuning modules based on prompt–completion examples. a–c
+Comparison of recall, precision, and F1 score between our GPT-enabled model and
+the SOTA model for each category. d Example of prompt–completion for MAT
+entity recognition.
+https://doi.org/10.1038/s43246-024-00449-9
+Article
+Communications Materials | (2024)5:13
+6
+
+
+===== PAGE 7/11 =====
+performance values can be derived from the domain-speciﬁc dataset, from
+which it is difﬁcult for a vanilla model to ﬁnd the answer from the given
+scientiﬁc literature text. Therefore, we added a task-informing phrase such
+as ‘The task is to extract answers from the given text.’ to the existing prompt
+consistingofthequestion,context,andanswer.Surprisingly,weobservedan
+increase in performance, particularly in precision, which increased from
+60.92% to 72.89%. By specifying that the task was to extract rather than
+generateanswers,theaccuracyoftheanswersappearedtoincrease.Next,we
+tested a ﬁne-tuning module of GPT-3 models (‘davinci’). We achieved
+higherperformancewithanF1scoreof88.21%(compared tothatof74.48%
+for the SOTA model).
+Understanding the generative property of GPT. In addition to the
+improved performance, we were able to examine the possibility of cor-
+recting the existing annotations with our GPT-based models. As
+mentioned earlier, we modiﬁed and used the open QA data set. Here, in
+addition to removing duplicates or deleting unanswered data, ﬁnding
+data with incorrect answers was based on the results of the GPT model
+(Fig. 5c). For example, there is an incorrect question–answer pair: the
+anode materials are not mentioned in the given context and ‘nano-
+meshed’ is mentioned as the cathode material; however, the annotated
+question is ‘what is the anode material?’, and the corresponding answer is
+‘nano-meshed’. For this case, most BERT-based models yield the answer
+‘nano-meshed’ similar to the annotation, whereas the GPT models
+provide the answer ‘the anode is not mentioned in the given text’. In
+addition, there were annotations that could increase the confusion of the
+model by making each question–answer pair for the answer in which the
+two tokens were combined by OR. For example, GPT models answered
+“sulfur or air cathode”, but the original annotations annotate ‘sulfur’ and
+‘air’ as different answers.
+Fig. 4 | Performance of GPT-enabled NER models on doped materials and
+AuNPs, compared to the SOTA model. a Doped materials entity recognition
+performance of ﬁne-tuning of GPT-3 (davinci), b doped materials entity recognition
+performance (F1 score) comparison between SOTA (‘MatBERT-uncased’) and ﬁne-
+tuning of GPT-3 (davinci), c AuNPs entity recognition performance (F1-score)
+comparisons between GPT 3.5 davinci (random retrieval, task-informed random
+retrieval, kNN retrieval) and SOTA (‘MatBERT-uncased’) model, d Example of
+prompt for DES entity recognition (task informed random retrieval).
+https://doi.org/10.1038/s43246-024-00449-9
+Article
+Communications Materials | (2024)5:13
+7
+
+
+===== PAGE 8/11 =====
+Conclusion
+This work presents a GPT-enabled pipeline for MLP tasks, providing
+guidelines for text classiﬁcation, NER, and extractive QA. Through an
+empiricalstudy,wedemonstrated theadvantagesand disadvantagesofGPT
+models in MLP tasks compared to the prior ﬁne-tuned models based
+on BERT.
+In text classiﬁcation, we conclude that the GPT-enabled models
+exhibited high reliability and accuracy comparable to that of the BERT-
+based ﬁne-tuned models. This GPT-based method for text classiﬁcation is
+expected to reduce the burden of materials scientists in preparing a large
+training set by manually classifying papers. Next, in NER tasks, we found
+that providing similar examples improves the entity-recognition perfor-
+mance in few-shot GPT-enabled NER models. These ﬁndings indicate that
+the GPT-enabled NER models are expected to replace the complex tradi-
+tional NERmodels, which requiresa relativelylarge amount of training data
+and elaborate ﬁne-tuning tasks. Lastly, regarding extractive QA models for
+battery-device information extraction, we achieved an improved F1 score
+compared with prior models and conﬁrmed the possibility of using GPT
+models for correcting incorrect QA pairs. Recently, several pioneering
+studies have showed the possibility of using LLMs such as chatGPT for
+extracting information from materials science texts15,51–53. In this regard, our
+novelty lies in comparing the characteristics of GPT series models with the
+BERT-based ﬁne-tuned models in depth as well as introducing various
+strategies such as embedding, zero-shot/few-shot learning, and ﬁne-tuning
+for each MLP task.
+We note the potential limitations and inherent characteristics of GPT-
+enabled MLP models, which materials scientists should consider when
+analysing literature using GPT models. First, considering that GPT series
+models are generative, the additional step of examining whether the results
+are faithful to the original text would be necessary in MLP tasks, particularly
+information-extraction tasks15,16. In contrast, general MLP models based on
+ﬁne-tuned LLMs do not provide unexpected prediction values because they
+are classiﬁed into predeﬁned categories through cross entropy function.
+Given that GPT is a closed model that does not disclose the training details
+and the response generated carries an encoded opinion, the resultsare likely
+to be overconﬁdent and inﬂuenced by the biases in the given training data54.
+Therefore, it is necessary to evaluate the reliability as well as accuracy of the
+results when using GPT-guided results for the subsequent analysis. In a
+similar vein, as GPT is a proprietary model that will be updatedover time by
+openAI, the absolute value of performance can be changed and thus con-
+tinuous monitoring is required for the subsequent uses55. Finally, the GPT-
+enabled model would face challenges in more domain-speciﬁc, complex,
+and challenging tasks (e.g., relation extraction, event detection, and event
+extraction) than those presented in this study, as it is difﬁcult to explain the
+tasks in the prompt. For example, extracting the relations of entities would
+be challenging as it is necessary to explain well the complicated patterns or
+relationships as text, which are inferred through black-box models in gen-
+eral NLP models15,16,56. Nonetheless, GPT models will be effective MLP tools
+by allowing material scientists to more easily analyse literature effectively
+withoutknowledgeofthecomplexarchitectureofexistingNLPmodels17.As
+LLM technologies advance, creating quality prompts that consist of speciﬁc
+and clear task descriptions, appropriate input text for the task, and con-
+sistently labelled results (i.e., classiﬁcation categories) will become more
+important for materials scientists.
+Fig. 5 | Performance of GPT-enabled QA model. a Reproduced results of BERT-
+based model performances, b comparison between the SOTA and ﬁne-tuning of
+GPT-3 (davinci), c correction of wrong annotations in QA dataset, and pre-
+diction result comparison of each model. Here, the difference in the cased/
+uncased version of the BERT series model is the processing of capitalisation of
+tokens or accent markers, which inﬂuenced the size of vocabulary, pre-pro-
+cessing, and training cost.
+https://doi.org/10.1038/s43246-024-00449-9
+Article
+Communications Materials | (2024)5:13
+8
+
+
+===== PAGE 9/11 =====
+Methods
+Data processing
+We used the python library ‘openai’ to implement the GPT-enabled MLP
+pipeline. We mainly used the prompt–completion module of GPT models
+for training examples for text classiﬁcation, NER, or extractive QA. We used
+zero-shotlearning,few-shotlearningorﬁne-tuningofGPTmodelsforMLP
+task. Herein, the performance is evaluated on the same test set used in prior
+studies, while small number of training data are sampled from the training
+set and validation set and used for few-shot learning or ﬁne-tuning of GPT
+models.
+Given a sufﬁcient dataset of prompt–completion pairs, a ﬁne-tuning
+module of GPT-3 models such as ‘davinci’ or ‘curie’ can be used. The
+prompt–completion pairs are lists of independent and identically dis-
+tributed training examples concatenated together with one test input.
+Herein, as open datasets used in this study had training/validation/test
+separately, we used parts of training/validation for training ﬁne-tuning
+modelsand the whole testsetto conﬁrmthegeneralperformanceof models.
+Otherwise, for few-shot learning which makes the prompt consisting of the
+task-informing phrase, several examples and the input of interest, can be
+alternatives. Here, which examples to provide is important in designing
+effective few-shot learning. Similar examples can be obtained by calculating
+the similarity between the training set for each test set. That is, given a
+paragraphfromatestset,fewexamplessimilartotheparagrapharesampled
+from training set and used for generating prompts. Speciﬁcally, our kNN
+method for similar example retrieval is based on TF-IDF similarity (refer to
+Supplementary Fig. 3). Lastly, in case of zero-shot learning, the model is
+tested on the same test set of prior models.
+Regarding the preparation of prompt–completion examples for ﬁne-
+tuning or few-shot learning, we suggest some guidelines. Sufﬁx characters in
+thepromptsuchas‘→’arerequiredtoclarifytotheﬁne-tunedmodelwhere
+the completion should begin. In addition, sufﬁx characters in the prompt
+such as ‘ \n\n###\n\n’ are required to specify the end of the prediction. This
+is important when a trained model decides on the end of its prediction for a
+given input, given that GPT is one of the autoregressive models that con-
+tinuously predicts the following text from the preceding text. That is, in
+prediction, the same sufﬁx should be placed at the end of the input. In
+addition, preﬁx characters are usually unnecessary as the prompt and
+completion are distinguished. Rather than using the preﬁx characters,
+simply starting the completion with a whitespace character would produce
+better results due to the tokenisation of GPT models. In addition, this
+method can be economical as it reduces the number of unnecessary tokens
+in the GPT model, where fees are charged based on the number of tokens.
+We
+note
+that
+the
+maximum
+number
+of
+tokens
+in
+a
+single
+prompt–completion is 4097, and thus, counting tokens is important for
+effectivepromptengineering;e.g.,weused thepythonlibrary ‘titoken’totest
+the tokenizer of GPT series models.
+GPT model usage guidelines
+After pre-processing, the splitting process of train, validation, and test set
+was conducted with the same random seed and ratio used in previous
+studies, that is, the training/validation set is used for ﬁne-tuning GPT
+models and test set for conﬁrming their general performances. In the ﬁne-
+tuning of GPT models, there are some hyperparameters such as the base
+model, batch size, number of epochs, learning rate multiplier, and prompt
+loss weight. The base models for which ﬁne-tuning is available are GPT-3
+models such as ‘ada’, ‘babbage’, ‘curie’, and ‘davinci’, which can be tested
+using the web service provided by OpenAI (https://gpttools.com/
+comparisontool). For a simple prompt–completion task such as zero-shot
+learning and few-shot learning, GPT-3.5 models such as ‘text-davinci-003’
+canbeused.Thebatchsizecanbedynamicallyconﬁguredanditsmaximum
+is 256; however, we recommend 1% or 0.2% of the training set. The learning
+rate multiplier adjusts the models’ weights during training, and a high
+learning rate leads to a sub-optimal solution, whereas a low one causes the
+model to converge too slowly or ﬁnd a local minimum. The default values
+are 0.05–0.2 depending on the batch size, and we set the learning rate
+multiplier as 0.01. The prompt loss weight is the weight to use for loss on the
+prompt tokens, which should be reduced when prompts are relatively long
+to the corresponding completions to avoid giving undue priority to prompt
+learning over the completion learning. We set the prompt loss
+weight as 0.01.
+With the ﬁne-tuned GPT models, we can infer the completion for a
+given unseen dataset that ends with the pre-deﬁned sufﬁx, which are not
+included in training set. Here, some parameters such as the temperature,
+maximum number of tokens, and top P can be determined according to the
+purpose of analysis. First, temperature determines the randomness of the
+completion generated by the model, ranging from 0 to 1. For example,
+higher temperature leads to more randomness in the generated output,
+which can be useful for exploring creative or new completions (e.g., gen-
+erative QA). In addition, lower temperature leads to more focused and
+deterministic generations, which is appropriate to obtain more common
+and probable results, potentially sacriﬁcing novelty. We set the temperature
+as 0, as our MLP tasks concern the extraction of information rather than the
+creation of new tokens. The maximum number of tokens determines how
+many tokens to generate in the completion. If the ideal completion is longer
+than the maximum number, the completion result may be truncated; thus,
+we recommend setting this hyperparameter to the maximum number of
+tokens of completions in the training set (e.g., 256 in our cases). In practice,
+the reason the GPT model stops producing results is ideally because a sufﬁx
+has been found; however, it could be that the maximum length is exceeded.
+The top P is a hyperparameter about the top-p sampling, i.e., nucleus
+sampling, where the model selects the next word based on the most likely
+candidates, limited to a dynamic subset determined by a probability
+threshold (p). This parameter promotes diversity in generated text while
+allowing control over randomness.
+Performance evaluation
+We evaluated the performance of text classiﬁcation, NER, and QA models
+using different measures. The ﬁne-tuning module provides the results of
+accuracy, actually the exact-matching accuracy. Therefore, post-processing
+of the prediction results was required to compare the performance of our
+GPT-based models and the reported SOTA models. For the text classiﬁ-
+cation, the predictions refer to one of the pre-deﬁned categories. By com-
+paring the category mentioned in each prediction and the ground truth, the
+accuracy, precision, and recall can be measured. For the NER, the perfor-
+mance such as the precision and recall can be measured by comparing the
+index of ground-truth entities and predicted entities. Here, the performance
+canbeevaluatedstrictlybyusinganexact-matchingmethod,whereboththe
+start index and end index of the ground-truth answer and prediction result
+match. The boundaries of named entities are likely to be subjective or
+ambiguous in practice, and thus, we recommend the boundary-relaxation
+method to generously evaluate the performance,where a case that either the
+start or end index is correct is considered as a true positive57,58. For the
+extractive QA, the performanceis evaluated by measuring the precision and
+recall for each answer at the token level and averaging them. Similar to the
+NER performance, the answers are evaluated by measuring the number of
+tokens overlapping the actual correct answers.
+ECE score calculation
+To compare the reliability of text classiﬁcation models in this study, we used
+ECE score, which assesses the calibration of probabilistic predictions of
+models. To calculate the ECE score, the following steps are typically taken.
+First, predictions and true labels are collected. These predictions are class
+probabilities, not just labels. For each data point, the predicted probability
+distribution over the possible classes and the true class label are required.
+Second, based on the predeﬁned number of bins (i.e., M, typically 10-20
+bins), similar predicted probabilities are grouped together to analyse cali-
+bration within each bin. Next, for each bin, expected accuracy and average
+conﬁdence are calculated. The expected accuracy is the average of the true
+accuracyfor alldata points in each bin; forexample,thetrue accuracywould
+be1ifthepredictedclassmatchesthetrueclassand0otherwise.Theaverage
+https://doi.org/10.1038/s43246-024-00449-9
+Article
+Communications Materials | (2024)5:13
+9
+
+
+===== PAGE 10/11 =====
+conﬁdenceistheconﬁdencelevelofthemodel’spredictionswithineachbin.
+Also, the relative frequency of data points should be calculated for each bin,
+bydividingthenumberofdatapointsineachbinbythetotalnumberofdata
+points. Finally, the ECE score is calculated as the weighted average of the
+absolute difference between the expected accuracy and the average con-
+ﬁdence within each bin:
+ECE ¼
+X
+M
+m¼1
+Bm
+
+
+n
+acc Bm
+
+
+ conf ðBmÞ
+
+;
+where the dataset is divided into M interval bins based on conﬁdence, and
+Bm is the set of indices of samples of which the conﬁdence scores fall into
+each interval, while accðBmÞ and conf ðBmÞ are the average accuracy and
+conﬁdence for each bin, respectively.
+The ECE score is a measure of calibration error, and a lower ECE score
+indicatesbettercalibration. IftheECE score isclosetozero,itmeans that the
+model’s predicted probabilities are well-calibrated, meaning they accurately
+reﬂect the true likelihood of the observations. Conversely, a higher ECE
+score suggests that the model’s predictions are poorly calibrated. To sum-
+marise, the ECE score quantiﬁes the difference between predicted prob-
+abilities and actual outcomes across different bins of predicted probabilities.
+Data availability
+Data
+used
+in
+this
+study
+are
+available
+in
+https://github.com/
+AIHubForScience/GPT_MLP.
+Code availability
+Source codes used in this study are available in https://github.com/
+AIHubForScience/GPT_MLP.
+Received: 19 October 2023; Accepted: 15 January 2024;
+Published online: 15 February 2024
+References
+1.
+Tshitoyan, V. et al. Unsupervised word embeddings capture latent
+knowledge from materials science literature. Nature 571,
+95–98 (2019).
+2.
+He, T. et al. Precursor recommendation for inorganic synthesis by
+machine learning materials similarity from scientiﬁc literature. Sci.
+Adv. 9, eadg8180 (2023).
+3.
+Choudhary, K. & Kelley, M. L. ChemNLP: A Natural Language-
+Processing-Based Library for Materials Chemistry Text Data. J. Phys.
+Chem. C 127, 17545–17555 (2023).
+4.
+Hatakeyama-Sato, K. & Oyaizu, K. Integrating multiple materials
+science projects in a single neural network. Commun. Mater. 1,
+49 (2020).
+5.
+Choi, J., & Lee, B. Quantitative topic analysis of materials science
+literature using natural language processing. ACS Appl Mater
+Interfaces 16, 1957–1968 (2024).
+6.
+Olivetti, E. A. et al. Data-driven materials research enabled by natural
+language processing and information extraction. Appl. Phys. Rev. 7,
+041317 (2020).
+7.
+Huo, H. et al. Semi-supervised machine-learning classiﬁcation of
+materials synthesis procedures. npj Comput. Mater. 5, 62 (2019).
+8.
+Trewartha, A. et al. Quantifying the advantage of domain-speciﬁc pre-
+training on named entity recognition tasks in materials science.
+Patterns 3, 100488 (2022).
+9.
+Choi, J. et al. Deep Learning of Electrochemical CO2 Conversion
+Literature Reveals Research Trends and Directions. J. Mater. Chem. A
+11, 17628–17643 (2023).
+10. Pei, Z., Yin, J., Liaw, P. K. & Raabe, D. Toward the design of ultrahigh-
+entropyalloysvia miningsix million texts.Nat. Commun. 14, 54(2023).
+11. Fujinuma, N., DeCost,B., Hattrick-Simpers,J. & Loﬂand,S. E. Whybig
+data and compute are not necessarily the path to big materials
+science. Commun. Mater. 3, 59 (2022).
+12. Wang, L. et al. A corpus of CO2 electrocatalytic reduction process
+extracted from the scientiﬁc literature. Sci. Data 10, 175 (2023).
+13. Kononova, O. et al. Text-mined dataset of inorganic materials
+synthesis recipes. Sci. Data 6, 203 (2019).
+14. Brown, T. et al. Language models are few-shot learners. Adv. Neural
+Inform. Process. Syst. 33, 1877–1901 (2020).
+15. Walker, N. et al. Extracting structured seed-mediated gold nanorod
+growth procedures from scientiﬁc text with LLMs. Digi. Discov. 2,
+1768–1782 (2023).
+16. Zheng, Z., Zhang, O., Borgs, C., Chayes, J. T. & Yaghi, O. M. ChatGPT
+Chemistry Assistant for Text Mining and the Prediction of MOF
+Synthesis. J. Am. Chem. Soc. 145, 18048–18062 (2023).
+17. Zheng, Z. et al. A GPT‐4 Reticular Chemist for Guiding MOF
+Discovery. Angewandte Chemie Int. Edit. 62, e202311983 (2023).
+18. Kononova, O. et al. Opportunities and challenges of text mining in
+materials research. Iscience 24, 102155 (2021).
+19. Keith, J. A. et al. Combining machine learning and computational
+chemistry for predictive insights into chemical systems. Chem. Rev.
+121, 9816–9872 (2021).
+20. Zhao, S. & Birbilis, N. Searching for chromate replacements using
+natural language processing and machine learning algorithms. npj
+Mater. Degrad. 7, 2 (2023).
+21. Kim, J., Jang, S., Park, E. & Choi, S. Text classiﬁcation using capsules.
+Neurocomputing 376, 214–221 (2020).
+22. Huang, S. & Cole, J. M. BatteryBERT: A Pretrained Language Model
+for Battery Database Enhancement. J. Chem. Inform. Model. 62,
+6365–6377 (2022).
+23. Cruse, K. et al. Text-mined dataset of gold nanoparticle synthesis
+procedures, morphologies, and size entities. Sci. Data 9, 234 (2022).
+24. Wang, Z. et al. Dataset of solution-based inorganic materials
+synthesis procedures extracted from the scientiﬁc literature. Sci. Data
+9, 231 (2022).
+25. Huang, S. & Cole, J. M. A database of battery materials auto-
+generated using ChemDataExtractor. Sci. Data 7, 260 (2020).
+26. Huang, S. & Cole, J. M. BatteryDataExtractor: battery-aware text-
+mining software embedded with BERT models. Chem. Sci. 13,
+11487–11495 (2022).
+27. Wilary, D. M. & Cole, J. M. ReactionDataExtractor 2.0: A deep learning
+approach for data extraction from chemical reaction schemes. J.
+Chem. Inform. Model. 63, 6053–6067 (2023).
+28. Swain, M. C. & Cole, J. M. ChemDataExtractor: a toolkit for automated
+extraction of chemical information from the scientiﬁc literature. J.
+Chem. Inform. Model. 56, 1894–1904 (2016).
+29. Manica, M. et al. An information extraction and knowledge graph
+platform for accelerating biochemical discoveries. arXiv preprint
+arXiv:1907.08400 (2019).
+30. Gupta, T., Zaki, M., Krishnan, N. A. & Mausam. MatSciBERT: A
+materials domain language model for text mining and information
+extraction. npj Comput. Mater. 8, 102 (2022).
+31. Shetty, P. & Ramprasad, R. Automated knowledge extraction from
+polymer literature using natural language processing. Iscience 24,
+101922 (2021).
+32. Gao, Y., Wang, L., Chen, X., Du, Y. & Wang, B. Revisiting
+Electrocatalyst Design by a Knowledge Graph of Cu-Based Catalysts
+for CO2 Reduction. ACS Catal. 13, 8525–8534 (2023).
+33. Nie, Z. et al. Automating materials exploration with a semantic
+knowledge graph for Li‐ion battery cathodes. Adv. Funct. Mater. 32,
+2201437 (2022).
+34. Li, J., Sun, A., Han, J. & Li, C. A survey on deep learning for named
+entity recognition. IEEE Trans. Knowledge Data Engineer. 34,
+50–70 (2020).
+35. Yadav, V. & Bethard, S. A survey on recent advances in named
+entity recognition from deep learning models. In Proceedings of
+the 27th International Conference on Computational Linguistics
+pp. 2145–2158 (2018).
+https://doi.org/10.1038/s43246-024-00449-9
+Article
+Communications Materials | (2024)5:13
+10
+
+
+===== PAGE 11/11 =====
+36. Beltagy, I., Lo, K. & Cohan, A. SciBERT: A pretrained language model
+for scientiﬁc text. In Proceedings of the 2019 Conference on Empirical
+Methods in Natural Language Processing and the 9th International
+Joint Conference on Natural Language Processing (EMNLP-IJCNLP)
+3615–3620 (2019).
+37. Shetty, P. et al. A general-purpose material property data extraction
+pipeline from large polymer corpora using natural language
+processing. npj Comput. Mater. 9, 52 (2023).
+38. Weston, L. et al. Named entity recognition and normalization applied
+to large-scale information extraction from the materials science
+literature. J. Chem. Inform. Model 59, 3692–3702 (2019).
+39. Shetty, P. & Ramprasad, R. Machine-guided polymer knowledge
+extraction using natural language processing: The example of named
+entity normalization. J. Chem. Inform. Model. 61, 5377–5385 (2021).
+40. Lewis, P., Oguz, B., Rinott, R., Riedel, S. & Schwenk, H. In
+Proceedings of the 58th Annual Meeting of the Association for
+Computational Linguistics. 7315–7330.
+41. Zhang, Z. & Saligrama, V. In Proceedings of the IEEE international
+conference on computer vision. 4166–4174.
+42. Yin, W., Hay, J. & Roth, D. In Proceedings of the 2019 Conference on
+Empirical Methods in Natural Language Processing and the 9th
+International Joint Conference on Natural Language Processing
+(EMNLP-IJCNLP). 3914–3923.
+43. Guo, C., Pleiss, G., Sun, Y. & Weinberger, K. Q. In International
+conference on machine learning. 1321–1330 (PMLR).
+44. Hendrycks, D., Mu, N., Cubuk, E. D., Zoph, B., Gilmer, J., &
+Lakshminarayanan, B. Augmix: A simple data processing method to
+improve robustness and uncertainty. In International Conference on
+Learning Representations (2019).
+45. Desai, S. & Durrett, G. In Proceedings of the 2020 Conference on
+Empirical Methods in Natural Language Processing (EMNLP).
+295–302.
+46. Wang, S. et al. Gpt-ner: Named entity recognition via large language
+models. arXiv preprint arXiv:2304.10428 (2023).
+47. Yang, Y. & Katiyar, A. Simple and effective few-shot named entity
+recognition with structured nearest neighbor learning. In Proceedings
+of the 2020 Conference on Empirical Methods in Natural Language
+Processing (EMNLP) 6365–6375 (2020).
+48. Xu, K. Navigating the mineﬁeld of battery literature. Commun. Mater.
+3, 31 (2022).
+49. Duan, S. et al. Three-dimensional reconstruction and computational
+analysis of a structural battery composite electrolyte. Commun.
+Mater. 4, 49 (2023).
+50. Dai, F. & Cai, M. Best practices in lithium battery cell preparation and
+evaluation. Commun.s Mater. 3, 64 (2022).
+51. Xie, T. et al. Large Language Models as Master Key: Unlocking the
+Secrets of Materials Science with GPT. arXiv preprint
+arXiv:2304.02213 (2023).
+52. Polak, M. P. & Morgan, D. Extracting Accurate Materials Data from
+Research Papers with Conversational Language Models and Prompt
+Engineering--Example of ChatGPT. arXiv preprint
+arXiv:2303.05352 (2023).
+53. Polak, M. P. et al. Flexible, Model-Agnostic Method for Materials Data
+Extraction from Text Using General Purpose Language Models. arXiv
+preprint arXiv:2302.04914 (2023).
+54. Li, B. et al. Evaluating ChatGPT’s Information Extraction Capabilities:
+An Assessment of Performance, Explainability, Calibration, and
+Faithfulness. arXiv preprint arXiv:2304.11633 (2023).
+55. Chen, L., Zaharia, M. & Zou, J. Analyzing ChatGPT’s Behavior Shifts
+Over Time. In R0-FoMo: Robustness of Few-shot and Zero-shot
+Learning in Large Foundation Models (2023).
+56. Kumar, S. A survey of deep learning methods for relation extraction.
+arXiv preprint arXiv:1705.03645 (2017).
+57. Tsai, R. T.-H. et al. In BMC bioinformatics. 1–14 (BioMed Central).
+58. Tsai, R. T.-H. et al. Various criteria in the evaluation of biomedical
+named entity recognition. BMC Bioinform. 7, 1–8 (2006).
+Acknowledgements
+This work was supported by the National Research Foundation of Korea
+funded by the Ministry of Science and ICT (NRF-2021M3A7C2089739) and
+Institutional Projects at the Korea Institute of Science and Technology
+(2E31742 and 2E32533).
+Author contributions
+Jaewoong Choi: Conceptualisation, Methodology, Programming, Data
+analysis,Visualisation,Interpretation,Writing–originaldraft,Writing–review
+& editing. Byungju Lee: Conceptualisation, Interpretation, Writing – review &
+editing, Supervision, Resources, Funding acquisition.
+Competing interests
+The authors declare no competing interests.
+Additional information
+Supplementary information The online version contains
+supplementary material available at
+https://doi.org/10.1038/s43246-024-00449-9.
+Correspondence and requests for materials should be addressed to
+Byungju Lee.
+PeerreviewinformationCommunicationsMaterialsthanksShuHuangand
+the other, anonymous, reviewer(s) for their contribution to the peer review of
+this work. Primary Handling Editors: Milica Todorović and Aldo Isidori.
+Reprints and permissions information is available at
+http://www.nature.com/reprints
+Publisher’s note Springer Nature remains neutral with regard to
+jurisdictional claims in published maps and institutional afﬁliations.
+Open Access This article is licensed under a Creative Commons
+Attribution 4.0 International License, which permits use, sharing,
+adaptation, distribution and reproduction in any medium or format, as long
+as you give appropriate credit to the original author(s) and the source,
+provide a link to the Creative Commons license, and indicate if changes
+were made. The images or other third party material in this article are
+included in the article’s Creative Commons license, unless indicated
+otherwise in a credit line to the material. If material is not included in the
+article’s Creative Commons license and your intended use is not permitted
+by statutory regulation or exceeds the permitted use, you will need to
+obtain permission directly from the copyright holder. To view a copy of this
+license, visit http://creativecommons.org/licenses/by/4.0/.
+© The Author(s) 2024
+https://doi.org/10.1038/s43246-024-00449-9
+Article
+Communications Materials | (2024)5:13
+11

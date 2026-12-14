@@ -1,0 +1,12 @@
+{
+"what is the gibbs free energy of formation for this material?|rag=1": {
+"en_prompt": "What is the Gibbs free energy of formation for this material?",
+"mapped": true,
+"answer": "化合物吉布斯自由能估算失败：No module named 'pymatgen.analysis.compatibility'\n流程：先 MatterChat 计算形成能 → 再 SISSO 估算 ΔGf。",
+"model_answer": null,
+"rag_used": false,
+"rag_property": "gibbs_free_energy",
+"rag_neighbors": [],
+"cached_at": 1786518193.606331
+}
+}

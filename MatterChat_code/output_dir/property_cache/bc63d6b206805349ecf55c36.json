@@ -1,0 +1,12 @@
+{
+"what is the melting point of this material?|rag=1": {
+"en_prompt": "What is the melting point of this material?",
+"mapped": true,
+"answer": "该材料（GdMgN）估算熔点 T_m ≈ 1254 K（981 °C）。\n[氧化物模型未用（结构中未找到金属–氧键（距离 ≤ 2.6 Å），无法估算氧化物熔点）。组成加权元素熔点（混合物规则），不是化合物实测熔点，只给数量级。用到：Gd:1585 K, Mg:923 K；未计入气体/低熔点非金属 N。]",
+"model_answer": "该材料（GdMgN）估算熔点 T_m ≈ 1254 K（981 °C）。\n[氧化物模型未用（结构中未找到金属–氧键（距离 ≤ 2.6 Å），无法估算氧化物熔点）。组成加权元素熔点（混合物规则），不是化合物实测熔点，只给数量级。用到：Gd:1585 K, Mg:923 K；未计入气体/低熔点非金属 N。]",
+"rag_used": false,
+"rag_property": "melting_point",
+"rag_neighbors": [],
+"cached_at": 1793687469.8672688
+}
+}

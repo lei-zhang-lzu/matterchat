@@ -1,0 +1,65 @@
+{
+"is this material stable or not?|rag=1": {
+"en_prompt": "Is this material stable or not?",
+"mapped": true,
+"answer": "This material is not stable.\n[RAG 参考相似材料: NdInPd(sim=0.87)，NdInPd(sim=0.87)]",
+"model_answer": "This material is not stable.",
+"rag_used": true,
+"rag_property": "stable",
+"rag_neighbors": [
+{
+"index": 58505,
+"formula": "NdInPd",
+"score": 0.8670229315757751
+},
+{
+"index": 15401,
+"formula": "NdInPd",
+"score": 0.8669557571411133
+}
+],
+"cached_at": 1786438486.93359
+},
+"what is the formation energy value for this material?|rag=1": {
+"en_prompt": "What is the formation energy value for this material?",
+"mapped": true,
+"answer": "The formation energy of this material is -0.55861 eV/atom.\n[RAG 参考相似材料: NdInPd(sim=0.87)，NdInPd(sim=0.87)]",
+"model_answer": "The formation energy value for this material is -0.62143.",
+"rag_used": true,
+"rag_property": "formation_energy",
+"rag_neighbors": [
+{
+"index": 58505,
+"formula": "NdInPd",
+"score": 0.8670229315757751
+},
+{
+"index": 15401,
+"formula": "NdInPd",
+"score": 0.8669559359550476
+}
+],
+"cached_at": 1786438582.046157
+},
+"what is the energy above the hull for this material?|rag=1": {
+"en_prompt": "What is the energy above the hull for this material?",
+"mapped": true,
+"answer": "The energy above the hull for this material is 0.19212 eV/atom.\n[RAG 参考相似材料: NdInPd(sim=0.87)，NdInPd(sim=0.87)]",
+"model_answer": "The energy above the hull for this material is 0.07254.",
+"rag_used": true,
+"rag_property": "energy_above_hull",
+"rag_neighbors": [
+{
+"index": 58505,
+"formula": "NdInPd",
+"score": 0.8670229911804199
+},
+{
+"index": 15401,
+"formula": "NdInPd",
+"score": 0.8669559359550476
+}
+],
+"cached_at": 1786438751.0029912
+}
+}

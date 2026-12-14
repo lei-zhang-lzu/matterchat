@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="183mm" height="72mm" viewBox="0 0 519 204" role="img" aria-labelledby="title desc">
+  <title id="title">One QLoRA fine-tune of Qwen2.5-3B</title>
+  <desc id="desc">Official 200 labelled abstracts fine-tune Qwen2.5-3B once. The adapter then extracts concepts from 8995 high-entropy abstracts.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.6 L7.2,4 L0,7.4 Z" fill="#1F4E79"/>
+    </marker>
+  </defs>
+  <rect width="519" height="204" fill="#FFFFFF"/>
+  <line x1="173" y1="26" x2="173" y2="192" stroke="#D0D5DD" stroke-width="0.8"/>
+  <line x1="346" y1="26" x2="346" y2="192" stroke="#D0D5DD" stroke-width="0.8"/>
+
+  <text x="86" y="18" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" fill="#1A1A1A">Labelled data</text>
+  <text x="259" y="18" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" fill="#1A1A1A">Fine-tuning</text>
+  <text x="432" y="18" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" fill="#1A1A1A">Inference</text>
+
+  <g id="n:train-doc">
+    <rect x="69" y="32" width="34" height="40" rx="1.5" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M90,32 H103 V44 H90 Z" fill="#F4F7FA" stroke="#1F4E79" stroke-width="0.8"/>
+    <line x1="75" y1="52" x2="96" y2="52" stroke="#9FB6C9" stroke-width="1"/>
+    <line x1="75" y1="58" x2="96" y2="58" stroke="#9FB6C9" stroke-width="1"/>
+    <line x1="75" y1="64" x2="88" y2="64" stroke="#9FB6C9" stroke-width="1"/>
+    <text x="86" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">Abstract</text>
+  </g>
+  <g id="n:gold-tags">
+    <rect x="62" y="94" width="14" height="8" rx="1.5" fill="#1F4E79"/>
+    <rect x="80" y="94" width="14" height="8" rx="1.5" fill="#5E86A6"/>
+    <rect x="98" y="94" width="14" height="8" rx="1.5" fill="#9FB6C9"/>
+  </g>
+  <line id="e:to-trainset" x1="86" y1="104" x2="86" y2="122" stroke="#1F4E79" stroke-width="1.15" marker-end="url(#arrow)"/>
+  <g id="n:train-xxl">
+    <ellipse cx="86" cy="132" rx="22" ry="6.5" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M64,132 V148 A22,6.5 0 0 0 108,148 V132" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <ellipse cx="86" cy="132" rx="22" ry="6.5" fill="none" stroke="#1F4E79" stroke-width="1"/>
+    <text x="86" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">200 abstracts</text>
+    <text x="86" y="182" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">train_xxl</text>
+  </g>
+
+  <g id="n:base-llm">
+    <rect x="214" y="32" width="108" height="30" rx="3" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+    <text x="268" y="44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">Base LLM</text>
+    <text x="268" y="56" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">Qwen2.5-3B</text>
+  </g>
+  <line id="e:from-base" x1="268" y1="62" x2="268" y2="99" stroke="#1F4E79" stroke-width="1.15" marker-end="url(#arrow)"/>
+  <text x="278" y="82" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">QLoRA</text>
+
+  <g id="n:labelled-input">
+    <ellipse cx="196" cy="108" rx="16" ry="5.5" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M180,108 V120 A16,5.5 0 0 0 212,120 V108" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <ellipse cx="196" cy="108" rx="16" ry="5.5" fill="none" stroke="#1F4E79" stroke-width="1"/>
+    <text x="196" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">200</text>
+  </g>
+  <line id="e:add-labels" x1="214" y1="108" x2="258" y2="108" stroke="#1F4E79" stroke-width="1.15" marker-end="url(#arrow)"/>
+  <g id="n:plus">
+    <circle cx="268" cy="108" r="7" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+    <line x1="268" y1="104" x2="268" y2="112" stroke="#1F4E79" stroke-width="1"/>
+    <line x1="264" y1="108" x2="272" y2="108" stroke="#1F4E79" stroke-width="1"/>
+  </g>
+  <line id="e:down-tuned" x1="268" y1="115" x2="268" y2="146" stroke="#1F4E79" stroke-width="1.35" marker-end="url(#arrow)"/>
+  <g id="n:tuned-3b">
+    <rect x="212" y="150" width="112" height="26" rx="3" fill="#1F4E79" stroke="#1F4E79" stroke-width="1"/>
+    <text x="268" y="167" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#FFFFFF">Fine-tuned 3B</text>
+  </g>
+
+  <g id="n:he-doc">
+    <rect x="415" y="32" width="34" height="40" rx="1.5" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M436,32 H449 V44 H436 Z" fill="#F4F7FA" stroke="#1F4E79" stroke-width="0.8"/>
+    <line x1="421" y1="52" x2="442" y2="52" stroke="#9FB6C9" stroke-width="1"/>
+    <line x1="421" y1="58" x2="442" y2="58" stroke="#9FB6C9" stroke-width="1"/>
+    <line x1="421" y1="64" x2="434" y2="64" stroke="#9FB6C9" stroke-width="1"/>
+    <text x="432" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">Abstract</text>
+  </g>
+  <line id="e:use-model" x1="324" y1="163" x2="368" y2="163" stroke="#1F4E79" stroke-width="1.15"/>
+  <line id="e:use-model-up" x1="368" y1="100" x2="368" y2="163" stroke="#1F4E79" stroke-width="1.15"/>
+  <line id="e:extract" x1="368" y1="100" x2="426" y2="100" stroke="#1F4E79" stroke-width="1.35" marker-end="url(#arrow)"/>
+  <text x="368" y="92" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">Extract</text>
+  <line id="e:from-abstract" x1="432" y1="90" x2="432" y2="106" stroke="#1F4E79" stroke-width="1.15" marker-end="url(#arrow)"/>
+  <g id="n:pred-tags">
+    <rect x="408" y="112" width="14" height="8" rx="1.5" fill="#1F4E79"/>
+    <rect x="426" y="112" width="14" height="8" rx="1.5" fill="#5E86A6"/>
+    <rect x="444" y="112" width="14" height="8" rx="1.5" fill="#9FB6C9"/>
+  </g>
+  <line id="e:to-output" x1="432" y1="122" x2="432" y2="138" stroke="#1F4E79" stroke-width="1.15" marker-end="url(#arrow)"/>
+  <g id="n:he-output">
+    <ellipse cx="432" cy="148" rx="26" ry="7" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <path d="M406,148 V164 A26,7 0 0 0 458,164 V148" fill="#F4F7FA" stroke="#1F4E79" stroke-width="1"/>
+    <ellipse cx="432" cy="148" rx="26" ry="7" fill="none" stroke="#1F4E79" stroke-width="1"/>
+    <text x="432" y="186" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1A1A1A">8,995 abstracts</text>
+  </g>
+</svg>

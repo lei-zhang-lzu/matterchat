@@ -1,0 +1,75 @@
+{
+"is this material stable?|rag=1": {
+"en_prompt": "Is this material stable?",
+"mapped": true,
+"answer": "This material is not stable.\n[RAG 参考相似材料: Y2AlFe3(sim=0.90)，Y3(AlFe2)2(sim=0.90)]",
+"model_answer": "This material is not stable.",
+"rag_used": true,
+"rag_property": "stable",
+"rag_neighbors": [
+{
+"index": 112724,
+"formula": "Y2AlFe3",
+"score": 0.9049067497253418
+},
+{
+"index": 120626,
+"formula": "Y3(AlFe2)2",
+"score": 0.8995670080184937
+}
+],
+"cached_at": 1786597353.6897466
+},
+"what is the gibbs free energy of formation for this material?|rag=1": {
+"en_prompt": "What is the Gibbs free energy of formation for this material?",
+"mapped": true,
+"answer": "【步骤1】形成能 ΔHf = -0.21291 eV/atom（MatterChat+RAG 融合）\n【步骤2】SISSO @ 300 K → 吉布斯生成自由能 ΔGf = -0.22279 eV/atom\n[形成能来源 MatterChat+RAG 融合，再经 SISSO 估算（300 K）；典型误差约 ±50 meV/atom。]",
+"model_answer": "The formation energy of this material is -0.21291 eV/atom.",
+"rag_used": true,
+"rag_property": "gibbs_free_energy",
+"rag_neighbors": [],
+"cached_at": 1786597457.1766045
+},
+"what is the energy above the hull for this material?|rag=1": {
+"en_prompt": "What is the energy above the hull for this material?",
+"mapped": true,
+"answer": "The energy above the hull for this material is 0.10511 eV/atom.\n[RAG 参考相似材料: Y2AlFe3(sim=0.90)，Y3(AlFe2)2(sim=0.90)]",
+"model_answer": "The energy above the hull for this material is 0.28317.",
+"rag_used": true,
+"rag_property": "energy_above_hull",
+"rag_neighbors": [
+{
+"index": 112724,
+"formula": "Y2AlFe3",
+"score": 0.9049066305160522
+},
+{
+"index": 120626,
+"formula": "Y3(AlFe2)2",
+"score": 0.8995668888092041
+}
+],
+"cached_at": 1786597687.8031356
+},
+"帮我推断下合成路径|rag=1": {
+"en_prompt": "帮我推断下合成路径",
+"mapped": false,
+"answer": ".0.290000.0.0.040000.0.030000",
+"model_answer": ".0.290000.0.0.040000.0.030000",
+"rag_used": false,
+"rag_property": null,
+"rag_neighbors": [
+{
+"index": 112724,
+"formula": "Y2AlFe3",
+"score": 0.9049067497253418
+},
+{
+"index": 120626,
+"formula": "Y3(AlFe2)2",
+"score": 0.8995670080184937
+}
+],
+"cached_at": 1786602962.2910035
+}
+}

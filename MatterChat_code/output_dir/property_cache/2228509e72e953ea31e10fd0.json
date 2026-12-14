@@ -1,0 +1,23 @@
+{
+"what is the formation energy value for this material?|rag=1": {
+"en_prompt": "What is the formation energy value for this material?",
+"mapped": true,
+"answer": "The formation energy of this material is 1.15018 eV/atom.\n[RAG 参考相似材料: TbFe2(sim=0.82)，Ho2FeSi2(sim=0.82)]",
+"model_answer": "The formation energy value for this material is 0.94172.",
+"rag_used": true,
+"rag_property": "formation_energy",
+"rag_neighbors": [
+{
+"index": 123133,
+"formula": "TbFe2",
+"score": 0.8206374645233154
+},
+{
+"index": 38633,
+"formula": "Ho2FeSi2",
+"score": 0.8167451620101929
+}
+],
+"cached_at": 1786770010.5158002
+}
+}

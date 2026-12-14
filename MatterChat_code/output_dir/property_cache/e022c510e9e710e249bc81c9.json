@@ -1,0 +1,12 @@
+{
+"what is the energy above the hull for this material?|rag=0": {
+"en_prompt": "What is the energy above the hull for this material?",
+"mapped": true,
+"answer": "该材料离凸包的距离（energy above hull）为 0.62157 eV/atom。",
+"model_answer": "The energy above the hull for this material is 0.62157.",
+"rag_used": false,
+"rag_property": null,
+"rag_neighbors": [],
+"cached_at": 1787835363.556141
+}
+}

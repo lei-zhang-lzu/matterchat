@@ -1,0 +1,23 @@
+{
+"is this material stable?|rag=1": {
+"en_prompt": "Is this material stable?",
+"mapped": true,
+"answer": "This material is not stable.\n[RAG 参考相似材料: Fe4P(sim=0.86)，Fe(sim=0.85)]",
+"model_answer": "This material is not stable.",
+"rag_used": true,
+"rag_property": "stable",
+"rag_neighbors": [
+{
+"index": 3205,
+"formula": "Fe4P",
+"score": 0.8645691275596619
+},
+{
+"index": 54322,
+"formula": "Fe",
+"score": 0.8506859540939331
+}
+],
+"cached_at": 1786597029.2726505
+}
+}

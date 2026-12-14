@@ -1,0 +1,23 @@
+{
+"is this material stable?|rag=1": {
+"en_prompt": "Is this material stable?",
+"mapped": true,
+"answer": "This material is not stable.\n[RAG 参考相似材料: Al8Fe5(sim=0.90)，AlFe(sim=0.90)]",
+"model_answer": "This material is not stable.",
+"rag_used": true,
+"rag_property": "stable",
+"rag_neighbors": [
+{
+"index": 81006,
+"formula": "Al8Fe5",
+"score": 0.9031651020050049
+},
+{
+"index": 2547,
+"formula": "AlFe",
+"score": 0.8966591358184814
+}
+],
+"cached_at": 1786597176.2548363
+}
+}

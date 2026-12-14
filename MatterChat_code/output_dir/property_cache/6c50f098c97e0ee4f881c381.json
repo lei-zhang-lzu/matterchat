@@ -1,0 +1,33 @@
+{
+"what is the melting point of this material?|rag=1": {
+"en_prompt": "What is the melting point of this material?",
+"mapped": true,
+"answer": "该材料（Gd2Zr2O7）估算熔点 T_m ≈ 2765 K（2492 °C）。\n【参数】M–O 平均键长 d = 1.975 Å；键密度 N_b = 0.116 Å⁻³；Phillips 离子性 f_i = 0.726（32 条 M–O 键 / 276.87 Å³）。\n[半经验模型（Chu et al., Adv. Funct. Mater. 2026）；基于 M–O 键长 d、键密度 N_b 与 Phillips 离子性 f_i 求解 Eq.(8)。典型平均误差约 2.4%（立方简单氧化物）。 注意：非立方晶系，模型在 23 种立方简单氧化物上标定，结果仅供参考。]",
+"model_answer": "该材料（Gd2Zr2O7）估算熔点 T_m ≈ 2765 K（2492 °C）。\n【参数】M–O 平均键长 d = 1.975 Å；键密度 N_b = 0.116 Å⁻³；Phillips 离子性 f_i = 0.726（32 条 M–O 键 / 276.87 Å³）。\n[半经验模型（Chu et al., Adv. Funct. Mater. 2026）；基于 M–O 键长 d、键密度 N_b 与 Phillips 离子性 f_i 求解 Eq.(8)。典型平均误差约 2.4%（立方简单氧化物）。 注意：非立方晶系，模型在 23 种立方简单氧化物上标定，结果仅供参考。]",
+"rag_used": false,
+"rag_property": "melting_point",
+"rag_neighbors": [],
+"cached_at": 1793690944.7238255
+},
+"what is the formation energy value for this material?|rag=1": {
+"en_prompt": "What is the formation energy value for this material?",
+"mapped": true,
+"answer": "The formation energy of this material is -0.17788 eV/atom.\n[RAG 参考相似材料: SrCaV(PO4)2(sim=0.78)，Y11Ta5O28(sim=0.77)]",
+"model_answer": "The formation energy value for this material is -0.56243.",
+"rag_used": true,
+"rag_property": "formation_energy",
+"rag_neighbors": [
+{
+"index": 90141,
+"formula": "SrCaV(PO4)2",
+"score": 0.7765751481056213
+},
+{
+"index": 96103,
+"formula": "Y11Ta5O28",
+"score": 0.7712330222129822
+}
+],
+"cached_at": 1793691063.6478345
+}
+}

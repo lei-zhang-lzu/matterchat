@@ -1,0 +1,23 @@
+{
+"what crystal structure family is this oxide? is cation coordination closer to fluorite ao2 (cn=8) or c-type re2o3? which materials project materials are most similar?|rag=1": {
+"en_prompt": "What crystal structure family is this oxide? Is cation coordination closer to fluorite AO2 (CN=8) or C-type RE2O3? Which Materials Project materials are most similar?",
+"mapped": true,
+"answer": "The material most resembled is AO2(CN=8). The second most resembled is C-type RE2O3.",
+"model_answer": "The material most resembled is AO2(CN=8). The second most resembled is C-type RE2O3.",
+"rag_used": false,
+"rag_property": null,
+"rag_neighbors": [
+{
+"index": 39320,
+"formula": "Dy2Zr2O7",
+"score": 0.9862176179885864
+},
+{
+"index": 25888,
+"formula": "Dy2Zr2O7",
+"score": 0.9821598529815674
+}
+],
+"cached_at": 1788165594.2953913
+}
+}

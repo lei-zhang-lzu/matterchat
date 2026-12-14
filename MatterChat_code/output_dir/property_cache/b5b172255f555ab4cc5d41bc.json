@@ -1,0 +1,12 @@
+{
+"what is the gibbs free energy of formation for this material?|rag=1": {
+"en_prompt": "What is the Gibbs free energy of formation for this material?",
+"mapped": true,
+"answer": "【步骤1】形成能 ΔHf = 1.74676 eV/atom（MatterChat+RAG 融合）\n【步骤2】SISSO @ 300 K → 吉布斯生成自由能 ΔGf = 1.70967 eV/atom\n[形成能来源 MatterChat+RAG 融合，再经 SISSO 估算（300 K）；典型误差约 ±50 meV/atom。]",
+"model_answer": "The formation energy of this material is 1.74676 eV/atom.",
+"rag_used": true,
+"rag_property": "gibbs_free_energy",
+"rag_neighbors": [],
+"cached_at": 1786521028.8788295
+}
+}

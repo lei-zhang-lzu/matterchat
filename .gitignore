@@ -1,0 +1,22 @@
+# secrets
+.env
+**/.env
+!.env.example
+
+# Python / editor caches
+__pycache__/
+*.py[cod]
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+
+# datasets and weights — too large for git
+Dataset_MatterChat/
+Dataset_MatterChat.zip
+data/hec_abstracts/
+MatterChat_code/model_weight/
+MatterChat_code/inference_log/
+MatterChat_code/data_sample/mat2vec/
+MatterChat_code/data_sample/*.pkl
+MatterChat_code/data_sample/*.npz

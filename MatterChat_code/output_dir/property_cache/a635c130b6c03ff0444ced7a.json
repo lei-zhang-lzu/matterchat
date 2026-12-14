@@ -1,0 +1,44 @@
+{
+"这个材料的热导率|rag=1": {
+"en_prompt": "这个材料的热导率",
+"mapped": false,
+"answer": "0.70000.",
+"model_answer": "0.70000.",
+"rag_used": false,
+"rag_property": null,
+"rag_neighbors": [
+{
+"index": 41065,
+"formula": "GaAu(I4N)2",
+"score": 0.9587927460670471
+},
+{
+"index": 58571,
+"formula": "InAu(I4N)2",
+"score": 0.9576511383056641
+}
+],
+"cached_at": 1790585728.2292967
+},
+"what is the formation energy value for this material?|rag=1": {
+"en_prompt": "What is the formation energy value for this material?",
+"mapped": true,
+"answer": "The formation energy of this material is 0.28478 eV/atom.\n[RAG 参考相似材料: GaAu(I4N)2(sim=0.96)，InAu(I4N)2(sim=0.96)]",
+"model_answer": "The formation energy value for this material is -0.07189.",
+"rag_used": true,
+"rag_property": "formation_energy",
+"rag_neighbors": [
+{
+"index": 41065,
+"formula": "GaAu(I4N)2",
+"score": 0.9587926864624023
+},
+{
+"index": 58571,
+"formula": "InAu(I4N)2",
+"score": 0.9576510787010193
+}
+],
+"cached_at": 1790585845.269036
+}
+}
